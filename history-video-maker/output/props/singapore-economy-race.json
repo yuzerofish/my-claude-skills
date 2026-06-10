@@ -1,0 +1,2172 @@
+{
+  "slug": "singapore-economy-race",
+  "data": {
+    "slug": "singapore-economy-race",
+    "title": "新加坡经济奇迹：人均GDP排位赛",
+    "titleEn": "Singapore Economic Miracle: GDP Per Capita Race",
+    "summary": "从1965年独立时人均$517到2025年约$99,365，看新加坡如何在60年间从港口小岛跃升为全球最高收入经济体之一。",
+    "summaryEn": "From $517 per capita at independence in 1965 to about $99,365 in 2025 — watch Singapore rise into one of the world's highest-income economies.",
+    "sourceLabel": "世界银行 · IMF WEO 2026-04 · SingStat · 中国城市统计公报 · 1965-2025",
+    "sourceLabelEn": "World Bank · IMF WEO Apr 2026 · SingStat · China city statistical communiques · 1965-2025",
+    "sourceUrl": "https://www.imf.org/external/datamapper/api/v1/NGDPDPC",
+    "sourceNote": "1965-2024人均GDP序列以世界银行WDI和既有整理数据为主；2025新加坡与主要经济体最新值采用IMF WEO 2026-04现价美元口径。行业占比采用SingStat/data.gov.sg 2025现价增加值。中国一线城市倍数采用2025官方统计公报，深圳因暂无2025官方人均值，使用2024统计公报。",
+    "sourceNoteEn": "1965-2024 GDP per capita series primarily uses World Bank WDI and compiled historical data; 2025 values use IMF WEO April 2026 current U.S. dollar data. Industry shares use 2025 current-price value added from SingStat/data.gov.sg. Chinese first-tier city ratios use 2025 official statistical communiques, except Shenzhen where the latest official per-capita figure is 2024.",
+    "sourcePages": [
+      {
+        "year": 2025,
+        "title": "IMF WEO API: GDP per capita, current prices",
+        "url": "https://www.imf.org/external/datamapper/api/v1/NGDPDPC"
+      },
+      {
+        "year": 2025,
+        "title": "IMF WEO API: GDP, current prices",
+        "url": "https://www.imf.org/external/datamapper/api/v1/NGDPD"
+      },
+      {
+        "year": 2025,
+        "title": "SingStat / data.gov.sg: GDP by Industry",
+        "url": "https://data.gov.sg/datasets/d_d0db56a7c201c9a1e42c846d4fe6da8f/view"
+      },
+      {
+        "year": 2025,
+        "title": "SingStat: Singapore Economy 2025",
+        "url": "https://www.singstat.gov.sg/modules/infographics/-/media/Files/visualising_data/infographics/Economy/singapore-economy03032026.pdf"
+      },
+      {
+        "year": 2025,
+        "title": "北京市2025年国民经济和社会发展统计公报",
+        "url": "https://tjj.beijing.gov.cn/zxfbu/202603/t20260324_4564401.html"
+      },
+      {
+        "year": 2025,
+        "title": "上海市2025年国民经济和社会发展统计公报",
+        "url": "https://tjj.sh.gov.cn/tjgb/20260330/e0772941e8e041eaaad2df850b44ef98.html"
+      },
+      {
+        "year": 2025,
+        "title": "广州市2025年国民经济和社会发展统计公报",
+        "url": "https://tjj.gz.gov.cn/stats_newtjyw/tjsj/tjgb/qstjgb/content/post_10800227.html"
+      },
+      {
+        "year": 2024,
+        "title": "深圳市2024年国民经济和社会发展统计公报",
+        "url": "https://www.sz.gov.cn/zfgb/2025/gb1374/content/post_12212437.html"
+      }
+    ],
+    "unit": "美元",
+    "unitShort": "USD",
+    "valueKind": "per-capita-usd",
+    "referenceData": {
+      "label": "2025折人民币人均GDP",
+      "values": {
+        "2025": 710761
+      },
+      "format": "wan",
+      "color": "#8a6546"
+    },
+    "startYear": 1965,
+    "endYear": 2025,
+    "entities": [
+      {
+        "code": "SGP",
+        "iso2": "SG",
+        "name": "新加坡",
+        "nameEn": "Singapore",
+        "region": "东亚与太平洋"
+      },
+      {
+        "code": "USA",
+        "iso2": "US",
+        "name": "美国",
+        "nameEn": "United States",
+        "region": "北美"
+      },
+      {
+        "code": "GBR",
+        "iso2": "GB",
+        "name": "英国",
+        "nameEn": "United Kingdom",
+        "region": "欧洲与中亚"
+      },
+      {
+        "code": "JPN",
+        "iso2": "JP",
+        "name": "日本",
+        "nameEn": "Japan",
+        "region": "东亚与太平洋"
+      },
+      {
+        "code": "KOR",
+        "iso2": "KR",
+        "name": "韩国",
+        "nameEn": "South Korea",
+        "region": "东亚与太平洋"
+      },
+      {
+        "code": "CHN",
+        "iso2": "CN",
+        "name": "中国",
+        "nameEn": "China",
+        "region": "东亚与太平洋"
+      },
+      {
+        "code": "HKG",
+        "iso2": "HK",
+        "name": "香港",
+        "nameEn": "Hong Kong SAR",
+        "region": "东亚与太平洋"
+      },
+      {
+        "code": "CHE",
+        "iso2": "CH",
+        "name": "瑞士",
+        "nameEn": "Switzerland",
+        "region": "欧洲与中亚"
+      },
+      {
+        "code": "NOR",
+        "iso2": "NO",
+        "name": "挪威",
+        "nameEn": "Norway",
+        "region": "欧洲与中亚"
+      },
+      {
+        "code": "DEU",
+        "iso2": "DE",
+        "name": "德国",
+        "nameEn": "Germany",
+        "region": "欧洲与中亚"
+      },
+      {
+        "code": "TWN",
+        "iso2": "TW",
+        "name": "台湾",
+        "nameEn": "Taiwan",
+        "region": "东亚与太平洋"
+      }
+    ],
+    "frames": [
+      {
+        "year": 1965,
+        "total": 15054,
+        "items": [
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 3818,
+            "rank": 1,
+            "share": 0.25362,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 2865,
+            "rank": 2,
+            "share": 0.190315,
+            "rankDelta": 0
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 2164,
+            "rank": 3,
+            "share": 0.143749,
+            "rankDelta": 0
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 1874,
+            "rank": 4,
+            "share": 0.124485,
+            "rankDelta": 0
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 1774,
+            "rank": 5,
+            "share": 0.117842,
+            "rankDelta": 0
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 929,
+            "rank": 6,
+            "share": 0.061711,
+            "rankDelta": 0
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 677,
+            "rank": 7,
+            "share": 0.044971,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 517,
+            "rank": 8,
+            "share": 0.034343,
+            "rankDelta": 0
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 229,
+            "rank": 9,
+            "share": 0.015212,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 109,
+            "rank": 10,
+            "share": 0.007241,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 98,
+            "rank": 11,
+            "share": 0.00651,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 1970,
+        "total": 22134,
+        "items": [
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 5234,
+            "rank": 1,
+            "share": 0.236469,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 3865,
+            "rank": 2,
+            "share": 0.174618,
+            "rankDelta": 0
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 3164,
+            "rank": 3,
+            "share": 0.142948,
+            "rankDelta": 0
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 2774,
+            "rank": 4,
+            "share": 0.125328,
+            "rankDelta": 1
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 2370,
+            "rank": 5,
+            "share": 0.107075,
+            "rankDelta": -1
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 2056,
+            "rank": 6,
+            "share": 0.092889,
+            "rankDelta": 0
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 960,
+            "rank": 7,
+            "share": 0.043372,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 926,
+            "rank": 8,
+            "share": 0.041836,
+            "rankDelta": 0
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 393,
+            "rank": 9,
+            "share": 0.017755,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 279,
+            "rank": 10,
+            "share": 0.012605,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 113,
+            "rank": 11,
+            "share": 0.005105,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 1975,
+        "total": 45894,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 8650,
+            "rank": 1,
+            "share": 0.188478,
+            "rankDelta": 1
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 7801,
+            "rank": 2,
+            "share": 0.169979,
+            "rankDelta": -1
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 7164,
+            "rank": 3,
+            "share": 0.156099,
+            "rankDelta": 0
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 6874,
+            "rank": 4,
+            "share": 0.14978,
+            "rankDelta": 0
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 4680,
+            "rank": 5,
+            "share": 0.101974,
+            "rankDelta": 1
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 4220,
+            "rank": 6,
+            "share": 0.091951,
+            "rankDelta": -1
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 2490,
+            "rank": 7,
+            "share": 0.054255,
+            "rankDelta": 1
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 2200,
+            "rank": 8,
+            "share": 0.047937,
+            "rankDelta": -1
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 1020,
+            "rank": 9,
+            "share": 0.022225,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 617,
+            "rank": 10,
+            "share": 0.013444,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 178,
+            "rank": 11,
+            "share": 0.003879,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 1980,
+        "total": 94579,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 19394,
+            "rank": 1,
+            "share": 0.205056,
+            "rankDelta": 0
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 15772,
+            "rank": 2,
+            "share": 0.16676,
+            "rankDelta": 1
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 12575,
+            "rank": 3,
+            "share": 0.132958,
+            "rankDelta": -1
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 12183,
+            "rank": 4,
+            "share": 0.128813,
+            "rankDelta": 0
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 10032,
+            "rank": 5,
+            "share": 0.10607,
+            "rankDelta": 1
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 9669,
+            "rank": 6,
+            "share": 0.102232,
+            "rankDelta": -1
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 5700,
+            "rank": 7,
+            "share": 0.060267,
+            "rankDelta": 1
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 4928,
+            "rank": 8,
+            "share": 0.052105,
+            "rankDelta": -1
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 2385,
+            "rank": 9,
+            "share": 0.025217,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 1746,
+            "rank": 10,
+            "share": 0.018461,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 195,
+            "rank": 11,
+            "share": 0.002062,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 1985,
+        "total": 106632,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 19385,
+            "rank": 1,
+            "share": 0.181793,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 18237,
+            "rank": 2,
+            "share": 0.171027,
+            "rankDelta": 1
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 16084,
+            "rank": 3,
+            "share": 0.150837,
+            "rankDelta": -1
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 11465,
+            "rank": 4,
+            "share": 0.107519,
+            "rankDelta": 2
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 10650,
+            "rank": 5,
+            "share": 0.099876,
+            "rankDelta": 0
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 10122,
+            "rank": 6,
+            "share": 0.094925,
+            "rankDelta": -2
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 7500,
+            "rank": 7,
+            "share": 0.070335,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 7002,
+            "rank": 8,
+            "share": 0.065665,
+            "rankDelta": 0
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 3350,
+            "rank": 9,
+            "share": 0.031416,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 2543,
+            "rank": 10,
+            "share": 0.023848,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 294,
+            "rank": 11,
+            "share": 0.002757,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 1990,
+        "total": 199389,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 39575,
+            "rank": 1,
+            "share": 0.198481,
+            "rankDelta": 0
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 28243,
+            "rank": 2,
+            "share": 0.141648,
+            "rankDelta": 1
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 25801,
+            "rank": 3,
+            "share": 0.1294,
+            "rankDelta": 1
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 23889,
+            "rank": 4,
+            "share": 0.119811,
+            "rankDelta": -2
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 22386,
+            "rank": 5,
+            "share": 0.112273,
+            "rankDelta": 1
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 19095,
+            "rank": 6,
+            "share": 0.095768,
+            "rankDelta": -1
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 13486,
+            "rank": 7,
+            "share": 0.067637,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 11862,
+            "rank": 8,
+            "share": 0.059492,
+            "rankDelta": 0
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 8124,
+            "rank": 9,
+            "share": 0.040744,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 6610,
+            "rank": 10,
+            "share": 0.033151,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 318,
+            "rank": 11,
+            "share": 0.001595,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 1995,
+        "total": 290141,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 47623,
+            "rank": 1,
+            "share": 0.164137,
+            "rankDelta": 0
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 43335,
+            "rank": 2,
+            "share": 0.149358,
+            "rankDelta": 1
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 38481,
+            "rank": 3,
+            "share": 0.132629,
+            "rankDelta": -1
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 31696,
+            "rank": 4,
+            "share": 0.109243,
+            "rankDelta": 1
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 28691,
+            "rank": 5,
+            "share": 0.098886,
+            "rankDelta": -1
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 25200,
+            "rank": 6,
+            "share": 0.086854,
+            "rankDelta": 1
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 24915,
+            "rank": 7,
+            "share": 0.085872,
+            "rankDelta": 1
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 23925,
+            "rank": 8,
+            "share": 0.08246,
+            "rankDelta": -2
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 13100,
+            "rank": 9,
+            "share": 0.04515,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 12565,
+            "rank": 10,
+            "share": 0.043307,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 610,
+            "rank": 11,
+            "share": 0.002102,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "total": 282382,
+        "items": [
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 39169,
+            "rank": 1,
+            "share": 0.138709,
+            "rankDelta": 1
+          },
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 38865,
+            "rank": 2,
+            "share": 0.137633,
+            "rankDelta": -1
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 38178,
+            "rank": 3,
+            "share": 0.1352,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 36330,
+            "rank": 4,
+            "share": 0.128656,
+            "rankDelta": 1
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 28384,
+            "rank": 5,
+            "share": 0.100516,
+            "rankDelta": 3
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 25757,
+            "rank": 6,
+            "share": 0.091213,
+            "rankDelta": 0
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 23926,
+            "rank": 7,
+            "share": 0.084729,
+            "rankDelta": -3
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 23853,
+            "rank": 8,
+            "share": 0.084471,
+            "rankDelta": -1
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 14704,
+            "rank": 9,
+            "share": 0.052071,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 12257,
+            "rank": 10,
+            "share": 0.043406,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 959,
+            "rank": 11,
+            "share": 0.003396,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "total": 374407,
+        "items": [
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 67820,
+            "rank": 1,
+            "share": 0.18114,
+            "rankDelta": 2
+          },
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 53550,
+            "rank": 2,
+            "share": 0.143026,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 44123,
+            "rank": 3,
+            "share": 0.117848,
+            "rankDelta": 1
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 39835,
+            "rank": 4,
+            "share": 0.106395,
+            "rankDelta": 1
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 37956,
+            "rank": 5,
+            "share": 0.101376,
+            "rankDelta": -4
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 35142,
+            "rank": 6,
+            "share": 0.09386,
+            "rankDelta": 1
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 29961,
+            "rank": 7,
+            "share": 0.080023,
+            "rankDelta": 1
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 27100,
+            "rank": 8,
+            "share": 0.072381,
+            "rankDelta": -2
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 20167,
+            "rank": 9,
+            "share": 0.053864,
+            "rankDelta": 1
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 17000,
+            "rank": 10,
+            "share": 0.045405,
+            "rankDelta": -1
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 1753,
+            "rank": 11,
+            "share": 0.004682,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "total": 466407,
+        "items": [
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 88163,
+            "rank": 1,
+            "share": 0.189026,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 76531,
+            "rank": 2,
+            "share": 0.164086,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 48651,
+            "rank": 3,
+            "share": 0.10431,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 47237,
+            "rank": 4,
+            "share": 0.101278,
+            "rankDelta": 3
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 44968,
+            "rank": 5,
+            "share": 0.096414,
+            "rankDelta": 0
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 42397,
+            "rank": 6,
+            "share": 0.090901,
+            "rankDelta": 0
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 39778,
+            "rank": 7,
+            "share": 0.085286,
+            "rankDelta": -3
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 32550,
+            "rank": 8,
+            "share": 0.069789,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 23079,
+            "rank": 9,
+            "share": 0.049483,
+            "rankDelta": 0
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 18503,
+            "rank": 10,
+            "share": 0.039671,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 4550,
+            "rank": 11,
+            "share": 0.009755,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "total": 483415,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 84576,
+            "rank": 1,
+            "share": 0.174955,
+            "rankDelta": 1
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 60469,
+            "rank": 2,
+            "share": 0.125087,
+            "rankDelta": -1
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 56863,
+            "rank": 3,
+            "share": 0.117628,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 55647,
+            "rank": 4,
+            "share": 0.115112,
+            "rankDelta": 0
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 45551,
+            "rank": 5,
+            "share": 0.094228,
+            "rankDelta": 2
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 42400,
+            "rank": 6,
+            "share": 0.087709,
+            "rankDelta": 2
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 41872,
+            "rank": 7,
+            "share": 0.086617,
+            "rankDelta": -1
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 35439,
+            "rank": 8,
+            "share": 0.07331,
+            "rankDelta": -3
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 30172,
+            "rank": 9,
+            "share": 0.062414,
+            "rankDelta": 0
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 22410,
+            "rank": 10,
+            "share": 0.046358,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 8016,
+            "rank": 11,
+            "share": 0.016582,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "total": 523339,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 85898,
+            "rank": 1,
+            "share": 0.164135,
+            "rankDelta": 0
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 68340,
+            "rank": 2,
+            "share": 0.130585,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 63207,
+            "rank": 3,
+            "share": 0.120776,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 60500,
+            "rank": 4,
+            "share": 0.115604,
+            "rankDelta": 0
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 47395,
+            "rank": 5,
+            "share": 0.090563,
+            "rankDelta": 2
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 46109,
+            "rank": 6,
+            "share": 0.088105,
+            "rankDelta": 0
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 40813,
+            "rank": 7,
+            "share": 0.077986,
+            "rankDelta": -2
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 40029,
+            "rank": 8,
+            "share": 0.076488,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 31721,
+            "rank": 9,
+            "share": 0.060613,
+            "rankDelta": 0
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 28700,
+            "rank": 10,
+            "share": 0.05484,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 10627,
+            "rank": 11,
+            "share": 0.020306,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "total": 645427,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 103998,
+            "rank": 1,
+            "share": 0.161131,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 90674,
+            "rank": 2,
+            "share": 0.140487,
+            "rankDelta": 2
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 86785,
+            "rank": 3,
+            "share": 0.134461,
+            "rankDelta": -1
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 84534,
+            "rank": 4,
+            "share": 0.130974,
+            "rankDelta": -1
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 56104,
+            "rank": 5,
+            "share": 0.086925,
+            "rankDelta": 0
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 54000,
+            "rank": 6,
+            "share": 0.083666,
+            "rankDelta": 0
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 53246,
+            "rank": 7,
+            "share": 0.082497,
+            "rankDelta": 0
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 36239,
+            "rank": 8,
+            "share": 0.056147,
+            "rankDelta": 1
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 34238,
+            "rank": 9,
+            "share": 0.053047,
+            "rankDelta": 1
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 32487,
+            "rank": 10,
+            "share": 0.050334,
+            "rankDelta": -2
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 13122,
+            "rank": 11,
+            "share": 0.020331,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "total": 700041,
+        "items": [
+          {
+            "code": "CHE",
+            "iso2": "CH",
+            "name": "瑞士",
+            "nameEn": "Switzerland",
+            "region": "欧洲与中亚",
+            "value": 115620,
+            "rank": 1,
+            "share": 0.165162,
+            "rankDelta": 0
+          },
+          {
+            "code": "SGP",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东亚与太平洋",
+            "value": 99365,
+            "rank": 2,
+            "share": 0.141942,
+            "rankDelta": 0
+          },
+          {
+            "code": "NOR",
+            "iso2": "NO",
+            "name": "挪威",
+            "nameEn": "Norway",
+            "region": "欧洲与中亚",
+            "value": 94468,
+            "rank": 3,
+            "share": 0.134946,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "United States",
+            "region": "北美",
+            "value": 89991,
+            "rank": 4,
+            "share": 0.128551,
+            "rankDelta": 0
+          },
+          {
+            "code": "DEU",
+            "iso2": "DE",
+            "name": "德国",
+            "nameEn": "Germany",
+            "region": "欧洲与中亚",
+            "value": 60439,
+            "rank": 5,
+            "share": 0.086336,
+            "rankDelta": 0
+          },
+          {
+            "code": "GBR",
+            "iso2": "GB",
+            "name": "英国",
+            "nameEn": "United Kingdom",
+            "region": "欧洲与中亚",
+            "value": 57608,
+            "rank": 6,
+            "share": 0.082292,
+            "rankDelta": 1
+          },
+          {
+            "code": "HKG",
+            "iso2": "HK",
+            "name": "香港",
+            "nameEn": "Hong Kong SAR",
+            "region": "东亚与太平洋",
+            "value": 56893,
+            "rank": 7,
+            "share": 0.081271,
+            "rankDelta": -1
+          },
+          {
+            "code": "TWN",
+            "iso2": "TW",
+            "name": "台湾",
+            "nameEn": "Taiwan",
+            "region": "东亚与太平洋",
+            "value": 39489,
+            "rank": 8,
+            "share": 0.05641,
+            "rankDelta": 1
+          },
+          {
+            "code": "KOR",
+            "iso2": "KR",
+            "name": "韩国",
+            "nameEn": "South Korea",
+            "region": "东亚与太平洋",
+            "value": 36227,
+            "rank": 9,
+            "share": 0.05175,
+            "rankDelta": -1
+          },
+          {
+            "code": "JPN",
+            "iso2": "JP",
+            "name": "日本",
+            "nameEn": "Japan",
+            "region": "东亚与太平洋",
+            "value": 35973,
+            "rank": 10,
+            "share": 0.051387,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚与太平洋",
+            "value": 13968,
+            "rank": 11,
+            "share": 0.019953,
+            "rankDelta": 0
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "export-industrialisation-1965",
+        "year": 1965,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "出口工业起跑",
+        "titleEn": "Export Industrialisation Begins",
+        "description": "独立后转向出口导向工业化，经发局招商成为起点。",
+        "descriptionEn": "After independence, Singapore pivots to export-led industrialisation and investment promotion.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": 517
+      },
+      {
+        "id": "british-withdrawal-1967",
+        "year": 1967,
+        "entityCode": "SGP",
+        "kind": "crisis",
+        "title": "英军撤离冲击",
+        "titleEn": "British Withdrawal Shock",
+        "description": "失去英军支出，倒逼国民服役、港口和工业投资。",
+        "descriptionEn": "The loss of British military spending accelerates national service, port and industrial investment.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "asian-dollar-market-1968",
+        "year": 1968,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "亚洲美元市场启动",
+        "titleEn": "Asian Dollar Market",
+        "description": "离岸美元交易启动，金融中心开始成形。",
+        "descriptionEn": "Offshore dollar trading begins, laying the foundation for a financial centre.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "container-port-1972",
+        "year": 1972,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "集装箱港起飞",
+        "titleEn": "Container Port Takes Off",
+        "description": "率先接待大型箱船，港口成为增长引擎。",
+        "descriptionEn": "Container shipping scales up and the port becomes a growth engine.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "changi-airport-1981",
+        "year": 1981,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "樟宜机场启用",
+        "titleEn": "Changi Airport Opens",
+        "description": "航空枢纽连接贸易、旅游和跨国企业总部。",
+        "descriptionEn": "The aviation hub strengthens trade, tourism and regional headquarters links.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "first-recession-1985",
+        "year": 1985,
+        "entityCode": "SGP",
+        "kind": "crisis",
+        "title": "首次经济衰退",
+        "titleEn": "First Recession",
+        "description": "GDP收缩，推动工资弹性、金融开放和产业升级。",
+        "descriptionEn": "Recession drives wage flexibility, financial opening and industrial upgrading.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": 7002
+      },
+      {
+        "id": "jurong-island-1995",
+        "year": 1995,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "裕廊岛化工成形",
+        "titleEn": "Jurong Island Cluster",
+        "description": "炼化与化工集群成形，制造业迈向高附加值。",
+        "descriptionEn": "Refining and chemicals cluster, pushing manufacturing into higher value added.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": 24915
+      },
+      {
+        "id": "asian-financial-crisis-1998",
+        "year": 1998,
+        "entityCode": "SGP",
+        "kind": "crisis",
+        "title": "亚洲金融危机",
+        "titleEn": "Asian Financial Crisis",
+        "description": "区域危机拖累出口与金融，经济短暂下行。",
+        "descriptionEn": "Regional turmoil weighs on exports and finance, causing a temporary downturn.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "biomedical-2001",
+        "year": 2001,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "生物医药加速",
+        "titleEn": "Biomedical Push",
+        "description": "Bio*One推动生物医药，制造业进入高端赛道。",
+        "descriptionEn": "Bio*One accelerates biomedical manufacturing and higher-end industry.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": 21700
+      },
+      {
+        "id": "sars-2003",
+        "year": 2003,
+        "entityCode": "SGP",
+        "kind": "crisis",
+        "title": "SARS冲击旅游",
+        "titleEn": "SARS Hits Tourism",
+        "description": "旅游、零售、航空受创，政府推出救助配套。",
+        "descriptionEn": "Tourism, retail and aviation are hit; the government launches relief support.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "integrated-resorts-2005",
+        "year": 2005,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "综合度假村获批",
+        "titleEn": "Integrated Resorts Approved",
+        "description": "MBS与圣淘沙名胜世界重塑旅游和会展吸引力。",
+        "descriptionEn": "MBS and Resorts World Sentosa reshape tourism and MICE appeal.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": 29961
+      },
+      {
+        "id": "gfc-2009",
+        "year": 2009,
+        "entityCode": "SGP",
+        "kind": "crisis",
+        "title": "全球金融危机",
+        "titleEn": "Global Financial Crisis",
+        "description": "出口与制造业下滑，政府以就业信用计划托底。",
+        "descriptionEn": "Exports and manufacturing fall; Jobs Credit helps cushion employment.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "smart-nation-2014",
+        "year": 2014,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "智慧国家启动",
+        "titleEn": "Smart Nation Begins",
+        "description": "数字政府与数字经济成为下一轮增长方向。",
+        "descriptionEn": "Digital government and the digital economy become the next growth direction.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "covid-19-2020",
+        "year": 2020,
+        "entityCode": "SGP",
+        "kind": "crisis",
+        "title": "COVID重创经济",
+        "titleEn": "COVID-19 Shock",
+        "description": "全年GDP大幅收缩，财政刺激稳定就业和企业。",
+        "descriptionEn": "GDP contracts sharply; fiscal packages stabilise jobs and businesses.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": 60500
+      },
+      {
+        "id": "manufacturing-2030-2021",
+        "year": 2021,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "制造业2030启动",
+        "titleEn": "Manufacturing 2030",
+        "description": "目标十年制造业增值提高50%，押注先进制造。",
+        "descriptionEn": "Singapore targets a 50% rise in manufacturing value added over a decade.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": 80056
+      },
+      {
+        "id": "tuas-port-2022",
+        "year": 2022,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "大士港正式启用",
+        "titleEn": "Tuas Port Opens",
+        "description": "自动化港口强化航运与供应链枢纽地位。",
+        "descriptionEn": "The automated port reinforces Singapore's shipping and supply-chain hub role.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "rie2030-2025",
+        "year": 2025,
+        "entityCode": "SGP",
+        "kind": "milestone",
+        "title": "高收入新台阶",
+        "titleEn": "New High-Income Level",
+        "description": "人均约$99,365，全球第5；金融13.2%、制造17.4%。",
+        "descriptionEn": "Per capita GDP is about $99,365, ranked 5th globally; finance is 13.2% and manufacturing 17.4% of GDP.",
+        "entityName": "新加坡",
+        "rank": null,
+        "value": 99365
+      }
+    ]
+  },
+  "copy": {
+    "platformTitle": "新加坡人均GDP全球第5：60年从$517到$99,365，约为北上广深的3到4倍",
+    "coverKicker": "1965 → 2025 · 新加坡人均GDP",
+    "coverHeadline": "新加坡60年\n冲到全球第5",
+    "coverSubline": "人均$99,365：金融13.2%，制造17.4%，约为一线城市3-4倍",
+    "coverBadge": "小岛经济奇迹",
+    "coverCompareRank": 1,
+    "hook": "新加坡60年，从$517到$99,365，怎么冲到全球人均第5？",
+    "intro": "从1965年独立时人均$517，到2025年约$99,365；GDP总量约$6,039亿，全球第28。新加坡靠的是什么？",
+    "insight": "没有资源、没有腹地，新加坡靠的是\"把自己变成全世界最有用的节点\"：港口、航空、金融、先进制造和人才政策接力。按2025年折人民币约71.1万元计算，它约为北京3.0倍、上海3.1倍、广州4.2倍；深圳暂无2025官方人均值，按2024算约3.5倍。",
+    "sourceDisclosure": "2025口径：IMF WEO 2026-04现价美元。新加坡人均GDP约$99,365，GDP总量约$6,039亿；按193个IMF经济体计，人均第5、总量第28。\n行业占比：SingStat/data.gov.sg 2025现价增加值，制造业17.4%，金融与保险13.2%。\n城市倍数：SingStat人均S$129,194按2025年均SGD/CNY折算约71.1万元；北京3.0倍、上海3.1倍、广州4.2倍、深圳(2024)3.5倍。",
+    "showInsightPanel": false,
+    "showSourcePanel": false,
+    "cta": "去 shapeof.world 查看互动数据，探索新加坡60年排名变化的完整轨迹。",
+    "siteLine": "「世界的形状 Shape of World」把动态排名、时间轴和事件节点，做成可以探索的真实世界历史。",
+    "sourceLine": "数据：World Bank、IMF、SingStat、北上广深统计公报"
+  },
+  "durationSeconds": 51,
+  "musicId": "hd235-epic-inspire",
+  "musicSrc": "/music/HD235大气震撼史诗宣传励志.mp3"
+}

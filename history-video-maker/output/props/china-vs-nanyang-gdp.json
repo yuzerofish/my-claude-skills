@@ -1,0 +1,6228 @@
+{
+  "slug": "china-vs-nanyang-gdp",
+  "data": {
+    "slug": "china-vs-nanyang-gdp",
+    "title": "中国 vs 南洋 · 东南亚人均GDP排位赛（1948-2024）",
+    "titleEn": "China vs Nanyang · SE Asia Per Capita GDP Race (1948-2024)",
+    "summary": "从1948到2024，看中国与泰国、马来西亚、印度尼西亚、越南、新加坡的人均GDP排位赛——中国从最穷到第二。",
+    "summaryEn": "From 1948 to 2024, watch China race against Thailand, Malaysia, Indonesia, Vietnam, and Singapore in per capita GDP — from poorest to #2.",
+    "sourceLabel": "世界银行 WDI · IMF WEO · AI估算补全",
+    "sourceLabelEn": "World Bank WDI · IMF WEO · AI-estimated pre-1960",
+    "sourceUrl": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD",
+    "sourceNote": "1948-1959年数据基于AI估算补全（反向外推+插值）。越南1985年前、印尼1967年前为AI估算。",
+    "sourceNoteEn": "1948-1959 data AI-estimated (backward extrapolation + interpolation). Vietnam pre-1985, Indonesia pre-1967 are AI estimates.",
+    "sourcePages": [
+      {
+        "year": 2024,
+        "title": "World Bank GDP per capita (current US$)",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+      }
+    ],
+    "unit": "美元/人",
+    "unitShort": "USD",
+    "valueKind": "per-capita-usd",
+    "showFlags": true,
+    "startYear": 1948,
+    "endYear": 2024,
+    "entities": [
+      {
+        "code": "CN",
+        "iso2": "CN",
+        "name": "中国",
+        "nameEn": "China",
+        "region": "东亚"
+      },
+      {
+        "code": "TH",
+        "iso2": "TH",
+        "name": "泰国",
+        "nameEn": "Thailand",
+        "region": "东南亚"
+      },
+      {
+        "code": "MY",
+        "iso2": "MY",
+        "name": "马来西亚",
+        "nameEn": "Malaysia",
+        "region": "东南亚"
+      },
+      {
+        "code": "ID",
+        "iso2": "ID",
+        "name": "印度尼西亚",
+        "nameEn": "Indonesia",
+        "region": "东南亚"
+      },
+      {
+        "code": "VN",
+        "iso2": "VN",
+        "name": "越南",
+        "nameEn": "Vietnam",
+        "region": "东南亚"
+      },
+      {
+        "code": "SG",
+        "iso2": "SG",
+        "name": "新加坡",
+        "nameEn": "Singapore",
+        "region": "东南亚"
+      }
+    ],
+    "frames": [
+      {
+        "year": 1948,
+        "total": 640.8551628863596,
+        "items": [
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 202.31510522277512,
+            "rank": 1,
+            "share": 0.315696,
+            "rankDelta": 0,
+            "value": 202.31510522277512
+          },
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 200,
+            "rank": 2,
+            "share": 0.312083,
+            "rankDelta": 0,
+            "value": 200
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 72.72965509081854,
+            "rank": 3,
+            "share": 0.113488,
+            "rankDelta": 0,
+            "value": 72.72965509081854
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 66.18164462379228,
+            "rank": 4,
+            "share": 0.103271,
+            "rankDelta": 0,
+            "value": 66.18164462379228
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 54.58079934329763,
+            "rank": 5,
+            "share": 0.085169,
+            "rankDelta": 0,
+            "value": 54.58079934329763
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 45.04795860567608,
+            "rank": 6,
+            "share": 0.070294,
+            "rankDelta": 0,
+            "value": 45.04795860567608
+          }
+        ]
+      },
+      {
+        "year": 1949,
+        "total": 667.5832078511706,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 219,
+            "rank": 1,
+            "share": 0.328049,
+            "rankDelta": 0,
+            "value": 219
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 205.27581154073272,
+            "rank": 2,
+            "share": 0.307491,
+            "rankDelta": 0,
+            "value": 205.27581154073272
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 74.85832929445195,
+            "rank": 3,
+            "share": 0.112133,
+            "rankDelta": 0,
+            "value": 74.85832929445195
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 67.15969970112057,
+            "rank": 4,
+            "share": 0.100601,
+            "rankDelta": 0,
+            "value": 67.15969970112057
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 54.68803079578733,
+            "rank": 5,
+            "share": 0.081919,
+            "rankDelta": 0,
+            "value": 54.68803079578733
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 46.601336519078174,
+            "rank": 6,
+            "share": 0.069806,
+            "rankDelta": 0,
+            "value": 46.601336519078174
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "total": 694.4851227135064,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 238,
+            "rank": 1,
+            "share": 0.3427,
+            "rankDelta": 0,
+            "value": 238
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 208.27985953584388,
+            "rank": 2,
+            "share": 0.299905,
+            "rankDelta": 0,
+            "value": 208.27985953584388
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 77.04930469416894,
+            "rank": 3,
+            "share": 0.110944,
+            "rankDelta": 0,
+            "value": 77.04930469416894
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 68.15220656950629,
+            "rank": 4,
+            "share": 0.098133,
+            "rankDelta": 0,
+            "value": 68.15220656950629
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 54.795472724449375,
+            "rank": 5,
+            "share": 0.078901,
+            "rankDelta": 0,
+            "value": 54.795472724449375
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 48.208279189537976,
+            "rank": 6,
+            "share": 0.069416,
+            "rankDelta": 0,
+            "value": 48.208279189537976
+          }
+        ]
+      },
+      {
+        "year": 1951,
+        "total": 721.565382214849,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 257,
+            "rank": 1,
+            "share": 0.35617,
+            "rankDelta": 0,
+            "value": 257
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 211.32783094301757,
+            "rank": 2,
+            "share": 0.292874,
+            "rankDelta": 0,
+            "value": 211.32783094301757
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 79.30440832360114,
+            "rank": 3,
+            "share": 0.109906,
+            "rankDelta": 0,
+            "value": 79.30440832360114
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 69.1593832878735,
+            "rank": 4,
+            "share": 0.095846,
+            "rankDelta": 0,
+            "value": 69.1593832878735
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 54.903126067295524,
+            "rank": 5,
+            "share": 0.076089,
+            "rankDelta": 0,
+            "value": 54.903126067295524
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 49.87063359306124,
+            "rank": 6,
+            "share": 0.069115,
+            "rankDelta": 0,
+            "value": 49.87063359306124
+          }
+        ]
+      },
+      {
+        "year": 1952,
+        "total": 748.8287165095849,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 276,
+            "rank": 1,
+            "share": 0.368576,
+            "rankDelta": 0,
+            "value": 276
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 214.42046043684562,
+            "rank": 2,
+            "share": 0.286341,
+            "rankDelta": 0,
+            "value": 214.42046043684562
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 81.62551249449106,
+            "rank": 3,
+            "share": 0.109004,
+            "rankDelta": 0,
+            "value": 81.62551249449106
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 70.18144226454896,
+            "rank": 4,
+            "share": 0.093722,
+            "rankDelta": 0,
+            "value": 70.18144226454896
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.0109906400737,
+            "rank": 5,
+            "share": 0.073463,
+            "rankDelta": 0,
+            "value": 55.0109906400737
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 51.590310673625424,
+            "rank": 6,
+            "share": 0.068895,
+            "rankDelta": 0,
+            "value": 51.590310673625424
+          }
+        ]
+      },
+      {
+        "year": 1953,
+        "total": 776.2118819919979,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 295,
+            "rank": 1,
+            "share": 0.380051,
+            "rankDelta": 0,
+            "value": 295
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 217.55830539406762,
+            "rank": 2,
+            "share": 0.280282,
+            "rankDelta": 0,
+            "value": 217.55830539406762
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 84.01455179159383,
+            "rank": 3,
+            "share": 0.108237,
+            "rankDelta": 0,
+            "value": 84.01455179159383
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 71.21860737136619,
+            "rank": 4,
+            "share": 0.091752,
+            "rankDelta": 0,
+            "value": 71.21860737136619
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.11906744055002,
+            "rank": 5,
+            "share": 0.07101,
+            "rankDelta": 0,
+            "value": 55.11906744055002
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 53.30134999442028,
+            "rank": 6,
+            "share": 0.068669,
+            "rankDelta": 0,
+            "value": 53.30134999442028
+          }
+        ]
+      },
+      {
+        "year": 1954,
+        "total": 803.6645989141051,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 314,
+            "rank": 1,
+            "share": 0.39071,
+            "rankDelta": 0,
+            "value": 314
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 220.74207903794246,
+            "rank": 2,
+            "share": 0.274669,
+            "rankDelta": 0,
+            "value": 220.74207903794246
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 86.47351437642219,
+            "rank": 3,
+            "share": 0.107599,
+            "rankDelta": 0,
+            "value": 86.47351437642219
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 72.27109945814249,
+            "rank": 4,
+            "share": 0.089927,
+            "rankDelta": 0,
+            "value": 72.27109945814249
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.22735656396927,
+            "rank": 5,
+            "share": 0.068719,
+            "rankDelta": 0,
+            "value": 55.22735656396927
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 54.95054947762883,
+            "rank": 6,
+            "share": 0.068375,
+            "rankDelta": 0,
+            "value": 54.95054947762883
+          }
+        ]
+      },
+      {
+        "year": 1955,
+        "total": 831.1912634318593,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 333,
+            "rank": 1,
+            "share": 0.40063,
+            "rankDelta": 0,
+            "value": 333
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 223.97245411129495,
+            "rank": 2,
+            "share": 0.26946,
+            "rankDelta": 0,
+            "value": 223.97245411129495
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 89.00444434812748,
+            "rank": 3,
+            "share": 0.107081,
+            "rankDelta": 0,
+            "value": 89.00444434812748
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 73.33914374506695,
+            "rank": 4,
+            "share": 0.088234,
+            "rankDelta": 0,
+            "value": 73.33914374506695
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 56.53936317378426,
+            "rank": 5,
+            "share": 0.068022,
+            "rankDelta": 0,
+            "value": 56.53936317378426
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.33585805358562,
+            "rank": 6,
+            "share": 0.066574,
+            "rankDelta": 0,
+            "value": 55.33585805358562
+          }
+        ]
+      },
+      {
+        "year": 1956,
+        "total": 864.5931586370634,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 352,
+            "rank": 1,
+            "share": 0.407128,
+            "rankDelta": 0,
+            "value": 352
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 227.25009899302074,
+            "rank": 2,
+            "share": 0.262841,
+            "rankDelta": 0,
+            "value": 227.25009899302074
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 91.60945172221945,
+            "rank": 3,
+            "share": 0.105957,
+            "rankDelta": 0,
+            "value": 91.60945172221945
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 74.4229747788837,
+            "rank": 4,
+            "share": 0.086079,
+            "rankDelta": 0,
+            "value": 74.4229747788837
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 63.866060467119546,
+            "rank": 5,
+            "share": 0.073868,
+            "rankDelta": 0,
+            "value": 63.866060467119546
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.44457267582006,
+            "rank": 6,
+            "share": 0.064128,
+            "rankDelta": 0,
+            "value": 55.44457267582006
+          }
+        ]
+      },
+      {
+        "year": 1957,
+        "total": 897.9065995014142,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 371,
+            "rank": 1,
+            "share": 0.413183,
+            "rankDelta": 0,
+            "value": 371
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 230.5757117582458,
+            "rank": 2,
+            "share": 0.256793,
+            "rankDelta": 0,
+            "value": 230.5757117582458
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 94.29070756020451,
+            "rank": 3,
+            "share": 0.105012,
+            "rankDelta": 0,
+            "value": 94.29070756020451
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 75.52282196382768,
+            "rank": 4,
+            "share": 0.08411,
+            "rankDelta": 0,
+            "value": 75.52282196382768
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 70.96385692258703,
+            "rank": 5,
+            "share": 0.079033,
+            "rankDelta": 0,
+            "value": 70.96385692258703
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.55350129654916,
+            "rank": 6,
+            "share": 0.06187,
+            "rankDelta": 0,
+            "value": 55.55350129654916
+          }
+        ]
+      },
+      {
+        "year": 1958,
+        "total": 931.1399091657394,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 390,
+            "rank": 1,
+            "share": 0.418841,
+            "rankDelta": 0,
+            "value": 390
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 233.94999046690307,
+            "rank": 2,
+            "share": 0.251251,
+            "rankDelta": 0,
+            "value": 233.94999046690307
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 97.05043520662878,
+            "rank": 3,
+            "share": 0.104228,
+            "rankDelta": 0,
+            "value": 97.05043520662878
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 77.83791801990937,
+            "rank": 4,
+            "share": 0.083594,
+            "rankDelta": 0,
+            "value": 77.83791801990937
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 76.63892181022301,
+            "rank": 5,
+            "share": 0.082307,
+            "rankDelta": 0,
+            "value": 76.63892181022301
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.66264366207522,
+            "rank": 6,
+            "share": 0.059779,
+            "rankDelta": 0,
+            "value": 55.66264366207522
+          }
+        ]
+      },
+      {
+        "year": 1959,
+        "total": 963.584614691775,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 409,
+            "rank": 1,
+            "share": 0.424457,
+            "rankDelta": 0,
+            "value": 409
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 237.37366644802168,
+            "rank": 2,
+            "share": 0.246344,
+            "rankDelta": 0,
+            "value": 237.37366644802168
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 99.89093565393448,
+            "rank": 3,
+            "share": 0.103666,
+            "rankDelta": 0,
+            "value": 99.89093565393448
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 83.77649646833986,
+            "rank": 4,
+            "share": 0.086943,
+            "rankDelta": 0,
+            "value": 83.77649646833986
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 77.77151560977391,
+            "rank": 5,
+            "share": 0.080711,
+            "rankDelta": 0,
+            "value": 77.77151560977391
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.77200051170502,
+            "rank": 6,
+            "share": 0.05788,
+            "rankDelta": 0,
+            "value": 55.77200051170502
+          }
+        ]
+      },
+      {
+        "year": 1960,
+        "total": 996.1794828001824,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 428,
+            "rank": 1,
+            "share": 0.429641,
+            "rankDelta": 0,
+            "value": 428
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 240.84741455496894,
+            "rank": 2,
+            "share": 0.241771,
+            "rankDelta": 0,
+            "value": 240.84741455496894
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 102.81457145488523,
+            "rank": 3,
+            "share": 0.103209,
+            "rankDelta": 0,
+            "value": 102.81457145488523
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 89.71507491677036,
+            "rank": 4,
+            "share": 0.090059,
+            "rankDelta": 0,
+            "value": 89.71507491677036
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 78.92084954149108,
+            "rank": 5,
+            "share": 0.079224,
+            "rankDelta": 0,
+            "value": 78.92084954149108
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.88157233206674,
+            "rank": 6,
+            "share": 0.056096,
+            "rankDelta": 0,
+            "value": 55.88157233206674
+          }
+        ]
+      },
+      {
+        "year": 1961,
+        "total": 1030.0376570668989,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 477.8,
+            "rank": 1,
+            "share": 0.463867,
+            "rankDelta": 0,
+            "value": 477.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 232.08183794410212,
+            "rank": 2,
+            "share": 0.225314,
+            "rankDelta": 0,
+            "value": 232.08183794410212
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 109.27437643501867,
+            "rank": 3,
+            "share": 0.106088,
+            "rankDelta": 0,
+            "value": 109.27437643501867
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 79.2714995301655,
+            "rank": 4,
+            "share": 0.07696,
+            "rankDelta": 0,
+            "value": 79.2714995301655
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 75.9655011127618,
+            "rank": 5,
+            "share": 0.07375,
+            "rankDelta": 0,
+            "value": 75.9655011127618
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.64444204485081,
+            "rank": 6,
+            "share": 0.054022,
+            "rankDelta": 0,
+            "value": 55.64444204485081
+          }
+        ]
+      },
+      {
+        "year": 1962,
+        "total": 1086.203888674621,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 527.6,
+            "rank": 1,
+            "share": 0.485728,
+            "rankDelta": 0,
+            "value": 527.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 237.28644875481172,
+            "rank": 2,
+            "share": 0.218455,
+            "rankDelta": 0,
+            "value": 237.28644875481172
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 115.19050089972104,
+            "rank": 3,
+            "share": 0.106049,
+            "rankDelta": 0,
+            "value": 115.19050089972104
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 79.66154176783492,
+            "rank": 4,
+            "share": 0.073339,
+            "rankDelta": 0,
+            "value": 79.66154176783492
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 71.06168459712815,
+            "rank": 5,
+            "share": 0.065422,
+            "rankDelta": 0,
+            "value": 71.06168459712815
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.403712655125126,
+            "rank": 6,
+            "share": 0.051007,
+            "rankDelta": 0,
+            "value": 55.403712655125126
+          }
+        ]
+      },
+      {
+        "year": 1963,
+        "total": 1195.583979665919,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 577.4,
+            "rank": 1,
+            "share": 0.482944,
+            "rankDelta": 0,
+            "value": 577.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 289.37774969233345,
+            "rank": 2,
+            "share": 0.242039,
+            "rankDelta": 0,
+            "value": 289.37774969233345
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 119.0797281305907,
+            "rank": 3,
+            "share": 0.0996,
+            "rankDelta": 0,
+            "value": 119.0797281305907
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 80.0969825037743,
+            "rank": 4,
+            "share": 0.066994,
+            "rankDelta": 0,
+            "value": 80.0969825037743
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 74.46815408645314,
+            "rank": 5,
+            "share": 0.062286,
+            "rankDelta": 0,
+            "value": 74.46815408645314
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 55.1613652527677,
+            "rank": 6,
+            "share": 0.046138,
+            "rankDelta": 0,
+            "value": 55.1613652527677
+          }
+        ]
+      },
+      {
+        "year": 1964,
+        "total": 1274.9010390045946,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 627.2,
+            "rank": 1,
+            "share": 0.49196,
+            "rankDelta": 0,
+            "value": 627.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 300.186663441163,
+            "rank": 2,
+            "share": 0.235459,
+            "rankDelta": 0,
+            "value": 300.186663441163
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 126.34908446626784,
+            "rank": 3,
+            "share": 0.099105,
+            "rankDelta": 0,
+            "value": 126.34908446626784
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 85.66110746454167,
+            "rank": 4,
+            "share": 0.06719,
+            "rankDelta": 0,
+            "value": 85.66110746454167
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 80.58404945162289,
+            "rank": 5,
+            "share": 0.063208,
+            "rankDelta": 0,
+            "value": 80.58404945162289
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 54.920134180999376,
+            "rank": 6,
+            "share": 0.043078,
+            "rankDelta": 0,
+            "value": 54.920134180999376
+          }
+        ]
+      },
+      {
+        "year": 1965,
+        "total": 1372.7193620504324,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 677,
+            "rank": 1,
+            "share": 0.493182,
+            "rankDelta": 0,
+            "value": 677
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 323.5412723328514,
+            "rank": 2,
+            "share": 0.235694,
+            "rankDelta": 0,
+            "value": 323.5412723328514
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 137.70136322960562,
+            "rank": 3,
+            "share": 0.100313,
+            "rankDelta": 0,
+            "value": 137.70136322960562
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 98.66816887403958,
+            "rank": 4,
+            "share": 0.071878,
+            "rankDelta": 0,
+            "value": 98.66816887403958
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 81.12644625445913,
+            "rank": 5,
+            "share": 0.059099,
+            "rankDelta": 0,
+            "value": 81.12644625445913
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 54.68211135947674,
+            "rank": 6,
+            "share": 0.039835,
+            "rankDelta": 0,
+            "value": 54.68211135947674
+          }
+        ]
+      },
+      {
+        "year": 1966,
+        "total": 1463.2460828391356,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 726.8,
+            "rank": 1,
+            "share": 0.496704,
+            "rankDelta": 0,
+            "value": 726.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 335.7758015104751,
+            "rank": 2,
+            "share": 0.229473,
+            "rankDelta": 0,
+            "value": 335.7758015104751
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 159.9711360723655,
+            "rank": 3,
+            "share": 0.109326,
+            "rankDelta": 0,
+            "value": 159.9711360723655
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 104.50646350178135,
+            "rank": 4,
+            "share": 0.071421,
+            "rankDelta": 0,
+            "value": 104.50646350178135
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 81.7397922510392,
+            "rank": 5,
+            "share": 0.055862,
+            "rankDelta": 0,
+            "value": 81.7397922510392
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 54.45288950347461,
+            "rank": 6,
+            "share": 0.037214,
+            "rankDelta": 0,
+            "value": 54.45288950347461
+          }
+        ]
+      },
+      {
+        "year": 1967,
+        "total": 1508.0274524410015,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 776.6,
+            "rank": 1,
+            "share": 0.514977,
+            "rankDelta": 0,
+            "value": 776.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 332.89951438636945,
+            "rank": 2,
+            "share": 0.220752,
+            "rankDelta": 0,
+            "value": 332.89951438636945
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 165.0971165448675,
+            "rank": 3,
+            "share": 0.109479,
+            "rankDelta": 0,
+            "value": 165.0971165448675
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 96.76144801040356,
+            "rank": 4,
+            "share": 0.064164,
+            "rankDelta": 0,
+            "value": 96.76144801040356
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 82.42921875018659,
+            "rank": 5,
+            "share": 0.05466,
+            "rankDelta": 0,
+            "value": 82.42921875018659
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 54.24015474917445,
+            "rank": 6,
+            "share": 0.035968,
+            "rankDelta": 0,
+            "value": 54.24015474917445
+          }
+        ]
+      },
+      {
+        "year": 1968,
+        "total": 1580.1282621051814,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 826.4,
+            "rank": 1,
+            "share": 0.522996,
+            "rankDelta": 0,
+            "value": 826.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 340.5031985029755,
+            "rank": 2,
+            "share": 0.215491,
+            "rankDelta": 0,
+            "value": 340.5031985029755
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 172.24725750641818,
+            "rank": 3,
+            "share": 0.109008,
+            "rankDelta": 0,
+            "value": 172.24725750641818
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 91.645458184904,
+            "rank": 4,
+            "share": 0.057999,
+            "rankDelta": 0,
+            "value": 91.645458184904
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 83.15974655428104,
+            "rank": 5,
+            "share": 0.052628,
+            "rankDelta": 0,
+            "value": 83.15974655428104
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 66.1726013566025,
+            "rank": 6,
+            "share": 0.041878,
+            "rankDelta": 0,
+            "value": 66.1726013566025
+          }
+        ]
+      },
+      {
+        "year": 1969,
+        "total": 1688.0479827813735,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 876.2,
+            "rank": 1,
+            "share": 0.519061,
+            "rankDelta": 0,
+            "value": 876.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 367.6038927781532,
+            "rank": 2,
+            "share": 0.217769,
+            "rankDelta": 0,
+            "value": 367.6038927781532
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 183.80544251742873,
+            "rank": 3,
+            "share": 0.108886,
+            "rankDelta": 0,
+            "value": 183.80544251742873
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 100.3030992810763,
+            "rank": 4,
+            "share": 0.05942,
+            "rankDelta": 0,
+            "value": 100.3030992810763
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 83.88875267662407,
+            "rank": 5,
+            "share": 0.049696,
+            "rankDelta": 0,
+            "value": 83.88875267662407
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 76.2467955280914,
+            "rank": 6,
+            "share": 0.045169,
+            "rankDelta": 0,
+            "value": 76.2467955280914
+          }
+        ]
+      },
+      {
+        "year": 1970,
+        "total": 1778.3824046308364,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 926,
+            "rank": 1,
+            "share": 0.520698,
+            "rankDelta": 0,
+            "value": 926
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 379.62676427049075,
+            "rank": 2,
+            "share": 0.213467,
+            "rankDelta": 0,
+            "value": 379.62676427049075
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 197.09790347542366,
+            "rank": 3,
+            "share": 0.11083,
+            "rankDelta": 0,
+            "value": 197.09790347542366
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 113.34624303989295,
+            "rank": 4,
+            "share": 0.063736,
+            "rankDelta": 0,
+            "value": 113.34624303989295
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 83.19267036099994,
+            "rank": 5,
+            "share": 0.04678,
+            "rankDelta": 0,
+            "value": 83.19267036099994
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 79.11882348402929,
+            "rank": 6,
+            "share": 0.044489,
+            "rankDelta": 0,
+            "value": 79.11882348402929
+          }
+        ]
+      },
+      {
+        "year": 1971,
+        "total": 2210.30394667249,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 1326.2,
+            "rank": 1,
+            "share": 0.600008,
+            "rankDelta": 0,
+            "value": 1326.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 403.97933499440535,
+            "rank": 2,
+            "share": 0.182771,
+            "rankDelta": 0,
+            "value": 403.97933499440535
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 198.91273152437196,
+            "rank": 3,
+            "share": 0.089993,
+            "rankDelta": 0,
+            "value": 198.91273152437196
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 118.84249157908941,
+            "rank": 4,
+            "share": 0.053767,
+            "rankDelta": 0,
+            "value": 118.84249157908941
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 83.66523951861029,
+            "rank": 5,
+            "share": 0.037852,
+            "rankDelta": 0,
+            "value": 83.66523951861029
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 78.70414905601262,
+            "rank": 6,
+            "share": 0.035608,
+            "rankDelta": 0,
+            "value": 78.70414905601262
+          }
+        ]
+      },
+      {
+        "year": 1972,
+        "total": 2709.4811136659014,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 1726.4,
+            "rank": 1,
+            "share": 0.63717,
+            "rankDelta": 0,
+            "value": 1726.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 462.3592127343094,
+            "rank": 2,
+            "share": 0.170645,
+            "rankDelta": 0,
+            "value": 462.3592127343094
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 213.92021042248615,
+            "rank": 3,
+            "share": 0.078952,
+            "rankDelta": 0,
+            "value": 213.92021042248615
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 132.09741043100587,
+            "rank": 4,
+            "share": 0.048754,
+            "rankDelta": 0,
+            "value": 132.09741043100587
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 90.5043282023637,
+            "rank": 5,
+            "share": 0.033403,
+            "rankDelta": 0,
+            "value": 90.5043282023637
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 84.199951875736,
+            "rank": 6,
+            "share": 0.031076,
+            "rankDelta": 0,
+            "value": 84.199951875736
+          }
+        ]
+      },
+      {
+        "year": 1973,
+        "total": 3450.16588516867,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 2126.6,
+            "rank": 1,
+            "share": 0.616376,
+            "rankDelta": 0,
+            "value": 2126.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 675.5620780405329,
+            "rank": 2,
+            "share": 0.195806,
+            "rankDelta": 0,
+            "value": 675.5620780405329
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 275.0725905030637,
+            "rank": 3,
+            "share": 0.079727,
+            "rankDelta": 0,
+            "value": 275.0725905030637
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 157.3407800937711,
+            "rank": 4,
+            "share": 0.045604,
+            "rankDelta": 0,
+            "value": 157.3407800937711
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 130.77661022194943,
+            "rank": 5,
+            "share": 0.037904,
+            "rankDelta": 0,
+            "value": 130.77661022194943
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 84.81382630935269,
+            "rank": 6,
+            "share": 0.024583,
+            "rankDelta": 0,
+            "value": 84.81382630935269
+          }
+        ]
+      },
+      {
+        "year": 1974,
+        "total": 4120.875172139633,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 2526.8,
+            "rank": 1,
+            "share": 0.613171,
+            "rankDelta": 0,
+            "value": 2526.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 807.9842631730892,
+            "rank": 2,
+            "share": 0.196071,
+            "rankDelta": 0,
+            "value": 807.9842631730892
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 337.55849754034057,
+            "rank": 3,
+            "share": 0.081914,
+            "rankDelta": 0,
+            "value": 337.55849754034057
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 202.59395637125735,
+            "rank": 4,
+            "share": 0.049163,
+            "rankDelta": 0,
+            "value": 202.59395637125735
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 160.4025468523019,
+            "rank": 5,
+            "share": 0.038924,
+            "rankDelta": 0,
+            "value": 160.4025468523019
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 85.53590820264434,
+            "rank": 6,
+            "share": 0.020757,
+            "rankDelta": 0,
+            "value": 85.53590820264434
+          }
+        ]
+      },
+      {
+        "year": 1975,
+        "total": 4550.348445054768,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 2927,
+            "rank": 1,
+            "share": 0.643247,
+            "rankDelta": 0,
+            "value": 2927
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 768.3075397520294,
+            "rank": 2,
+            "share": 0.168846,
+            "rankDelta": 0,
+            "value": 768.3075397520294
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 356.21974805639076,
+            "rank": 3,
+            "share": 0.078284,
+            "rankDelta": 0,
+            "value": 356.21974805639076
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 233.8133179965017,
+            "rank": 4,
+            "share": 0.051384,
+            "rankDelta": 0,
+            "value": 233.8133179965017
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 178.62124928208905,
+            "rank": 5,
+            "share": 0.039254,
+            "rankDelta": 0,
+            "value": 178.62124928208905
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 86.38658996775685,
+            "rank": 6,
+            "share": 0.018985,
+            "rankDelta": 0,
+            "value": 86.38658996775685
+          }
+        ]
+      },
+      {
+        "year": 1976,
+        "total": 5157.5198826784645,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 3327.2,
+            "rank": 1,
+            "share": 0.645116,
+            "rankDelta": 0,
+            "value": 3327.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 893.4753828193911,
+            "rank": 2,
+            "share": 0.173237,
+            "rankDelta": 0,
+            "value": 893.4753828193911
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 395.18909311534145,
+            "rank": 3,
+            "share": 0.076624,
+            "rankDelta": 0,
+            "value": 395.18909311534145
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 279.74362703971366,
+            "rank": 4,
+            "share": 0.05424,
+            "rankDelta": 0,
+            "value": 279.74362703971366
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 165.68098772263443,
+            "rank": 5,
+            "share": 0.032124,
+            "rankDelta": 0,
+            "value": 165.68098772263443
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 96.23079198138461,
+            "rank": 6,
+            "share": 0.018658,
+            "rankDelta": 0,
+            "value": 96.23079198138461
+          }
+        ]
+      },
+      {
+        "year": 1977,
+        "total": 5848.966203136491,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 3727.4,
+            "rank": 1,
+            "share": 0.637275,
+            "rankDelta": 0,
+            "value": 3727.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 1044.350012073283,
+            "rank": 2,
+            "share": 0.178553,
+            "rankDelta": 0,
+            "value": 1044.350012073283
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 447.69275758948226,
+            "rank": 3,
+            "share": 0.076542,
+            "rankDelta": 0,
+            "value": 447.69275758948226
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 336.44131874406696,
+            "rank": 4,
+            "share": 0.057522,
+            "rankDelta": 0,
+            "value": 336.44131874406696
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 185.72862071829604,
+            "rank": 5,
+            "share": 0.031754,
+            "rankDelta": 0,
+            "value": 185.72862071829604
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 107.35349401136226,
+            "rank": 6,
+            "share": 0.018354,
+            "rankDelta": 0,
+            "value": 107.35349401136226
+          }
+        ]
+      },
+      {
+        "year": 1978,
+        "total": 6582.745639254036,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 4127.6,
+            "rank": 1,
+            "share": 0.627033,
+            "rankDelta": 0,
+            "value": 4127.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 1279.5149054084231,
+            "rank": 2,
+            "share": 0.194374,
+            "rankDelta": 0,
+            "value": 1279.5149054084231
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 529.095012710455,
+            "rank": 3,
+            "share": 0.080376,
+            "rankDelta": 0,
+            "value": 529.095012710455
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 370.00282555700323,
+            "rank": 4,
+            "share": 0.056208,
+            "rankDelta": 0,
+            "value": 370.00282555700323
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 156.6556168508364,
+            "rank": 5,
+            "share": 0.023798,
+            "rankDelta": 0,
+            "value": 156.6556168508364
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 119.8772787273186,
+            "rank": 6,
+            "share": 0.018211,
+            "rankDelta": 0,
+            "value": 119.8772787273186
+          }
+        ]
+      },
+      {
+        "year": 1979,
+        "total": 7425.945372950916,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 4527.8,
+            "rank": 1,
+            "share": 0.609727,
+            "rankDelta": 0,
+            "value": 4527.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 1629.7434069324652,
+            "rank": 2,
+            "share": 0.219466,
+            "rankDelta": 0,
+            "value": 1629.7434069324652
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 588.0722933485622,
+            "rank": 3,
+            "share": 0.079192,
+            "rankDelta": 0,
+            "value": 588.0722933485622
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 362.12884591251543,
+            "rank": 4,
+            "share": 0.048765,
+            "rankDelta": 0,
+            "value": 362.12884591251543
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 184.2858530590451,
+            "rank": 5,
+            "share": 0.024816,
+            "rankDelta": 0,
+            "value": 184.2858530590451
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 133.91497369832797,
+            "rank": 6,
+            "share": 0.018033,
+            "rankDelta": 0,
+            "value": 133.91497369832797
+          }
+        ]
+      },
+      {
+        "year": 1980,
+        "total": 8347.670010394111,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 4928,
+            "rank": 1,
+            "share": 0.590344,
+            "rankDelta": 0,
+            "value": 4928
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 1886.1233932387163,
+            "rank": 2,
+            "share": 0.225946,
+            "rankDelta": 0,
+            "value": 1886.1233932387163
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 708.7294500916122,
+            "rank": 3,
+            "share": 0.084901,
+            "rankDelta": 0,
+            "value": 708.7294500916122
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 486.62017202112867,
+            "rank": 4,
+            "share": 0.058294,
+            "rankDelta": 0,
+            "value": 486.62017202112867
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 195.14947999205083,
+            "rank": 5,
+            "share": 0.023378,
+            "rankDelta": 0,
+            "value": 195.14947999205083
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 143.04751505060355,
+            "rank": 6,
+            "share": 0.017136,
+            "rankDelta": 0,
+            "value": 143.04751505060355
+          }
+        ]
+      },
+      {
+        "year": 1981,
+        "total": 9182.547035979485,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 5621.4,
+            "rank": 1,
+            "share": 0.612183,
+            "rankDelta": 0,
+            "value": 5621.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 1899.3218829771615,
+            "rank": 2,
+            "share": 0.20684,
+            "rankDelta": 0,
+            "value": 1899.3218829771615
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 743.888775573176,
+            "rank": 3,
+            "share": 0.081011,
+            "rankDelta": 0,
+            "value": 743.888775573176
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 560.9645466365955,
+            "rank": 4,
+            "share": 0.06109,
+            "rankDelta": 0,
+            "value": 560.9645466365955
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 197.4255109678182,
+            "rank": 5,
+            "share": 0.0215,
+            "rankDelta": 0,
+            "value": 197.4255109678182
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 159.54631982473677,
+            "rank": 6,
+            "share": 0.017375,
+            "rankDelta": 0,
+            "value": 159.54631982473677
+          }
+        ]
+      },
+      {
+        "year": 1982,
+        "total": 10031.038000191318,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 6314.8,
+            "rank": 1,
+            "share": 0.629526,
+            "rankDelta": 0,
+            "value": 6314.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 1994.5566390248612,
+            "rank": 2,
+            "share": 0.198839,
+            "rankDelta": 0,
+            "value": 1994.5566390248612
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 761.7183023656174,
+            "rank": 3,
+            "share": 0.075936,
+            "rankDelta": 0,
+            "value": 761.7183023656174
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 578.2372739914393,
+            "rank": 4,
+            "share": 0.057645,
+            "rankDelta": 0,
+            "value": 578.2372739914393
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 203.72278836692345,
+            "rank": 5,
+            "share": 0.020309,
+            "rankDelta": 0,
+            "value": 203.72278836692345
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 178.00299644247585,
+            "rank": 6,
+            "share": 0.017745,
+            "rankDelta": 0,
+            "value": 178.00299644247585
+          }
+        ]
+      },
+      {
+        "year": 1983,
+        "total": 10962.388825553397,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 7008.2,
+            "rank": 1,
+            "share": 0.639295,
+            "rankDelta": 0,
+            "value": 7008.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 2207.6056067091554,
+            "rank": 2,
+            "share": 0.20138,
+            "rankDelta": 0,
+            "value": 2207.6056067091554
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 813.4600100107095,
+            "rank": 3,
+            "share": 0.074205,
+            "rankDelta": 0,
+            "value": 813.4600100107095
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 508.6053627101204,
+            "rank": 4,
+            "share": 0.046395,
+            "rankDelta": 0,
+            "value": 508.6053627101204
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 225.87417612089675,
+            "rank": 5,
+            "share": 0.020604,
+            "rankDelta": 0,
+            "value": 225.87417612089675
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 198.64367000251576,
+            "rank": 6,
+            "share": 0.01812,
+            "rankDelta": 0,
+            "value": 198.64367000251576
+          }
+        ]
+      },
+      {
+        "year": 1984,
+        "total": 11935.764131009766,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 7701.6,
+            "rank": 1,
+            "share": 0.645254,
+            "rankDelta": 0,
+            "value": 7701.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 2410.7967643853294,
+            "rank": 2,
+            "share": 0.201981,
+            "rankDelta": 0,
+            "value": 2410.7967643853294
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 829.1673648818061,
+            "rank": 3,
+            "share": 0.069469,
+            "rankDelta": 0,
+            "value": 829.1673648818061
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 521.2905403300542,
+            "rank": 4,
+            "share": 0.043675,
+            "rankDelta": 0,
+            "value": 521.2905403300542
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 251.19268646382946,
+            "rank": 5,
+            "share": 0.021045,
+            "rankDelta": 0,
+            "value": 251.19268646382946
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 221.7167749487449,
+            "rank": 6,
+            "share": 0.018576,
+            "rankDelta": 0,
+            "value": 221.7167749487449
+          }
+        ]
+      },
+      {
+        "year": 1985,
+        "total": 12365.981958722034,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 8395,
+            "rank": 1,
+            "share": 0.678879,
+            "rankDelta": 0,
+            "value": 8395
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 2161.0869115530154,
+            "rank": 2,
+            "share": 0.174761,
+            "rankDelta": 0,
+            "value": 2161.0869115530154
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 754.1063116253035,
+            "rank": 3,
+            "share": 0.060982,
+            "rankDelta": 0,
+            "value": 754.1063116253035
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 513.2840989008885,
+            "rank": 4,
+            "share": 0.041508,
+            "rankDelta": 0,
+            "value": 513.2840989008885
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 295.0074458158967,
+            "rank": 5,
+            "share": 0.023856,
+            "rankDelta": 0,
+            "value": 295.0074458158967
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 247.4971908269311,
+            "rank": 6,
+            "share": 0.020014,
+            "rankDelta": 0,
+            "value": 247.4971908269311
+          }
+        ]
+      },
+      {
+        "year": 1986,
+        "total": 12987.332514959926,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 9088.4,
+            "rank": 1,
+            "share": 0.69979,
+            "rankDelta": 0,
+            "value": 9088.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 1872.1789945351009,
+            "rank": 2,
+            "share": 0.144154,
+            "rankDelta": 0,
+            "value": 1872.1789945351009
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 817.4867003520426,
+            "rank": 3,
+            "share": 0.062945,
+            "rankDelta": 0,
+            "value": 817.4867003520426
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 471.65302108121443,
+            "rank": 4,
+            "share": 0.036316,
+            "rankDelta": 0,
+            "value": 471.65302108121443
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 455.1681958948578,
+            "rank": 5,
+            "share": 0.035047,
+            "rankDelta": 0,
+            "value": 455.1681958948578
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 282.44560309671067,
+            "rank": 6,
+            "share": 0.021748,
+            "rankDelta": 0,
+            "value": 282.44560309671067
+          }
+        ]
+      },
+      {
+        "year": 1987,
+        "total": 14152.429362593826,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 9781.8,
+            "rank": 1,
+            "share": 0.691175,
+            "rankDelta": 0,
+            "value": 9781.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 2116.289354266011,
+            "rank": 2,
+            "share": 0.149535,
+            "rankDelta": 0,
+            "value": 2116.289354266011
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 939.1699516085041,
+            "rank": 3,
+            "share": 0.066361,
+            "rankDelta": 0,
+            "value": 939.1699516085041
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 623.5942056418692,
+            "rank": 4,
+            "share": 0.044063,
+            "rankDelta": 0,
+            "value": 623.5942056418692
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 439.3190909629889,
+            "rank": 5,
+            "share": 0.031042,
+            "rankDelta": 0,
+            "value": 439.3190909629889
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 252.25676011445205,
+            "rank": 6,
+            "share": 0.017824,
+            "rankDelta": 0,
+            "value": 252.25676011445205
+          }
+        ]
+      },
+      {
+        "year": 1988,
+        "total": 15045.766557003695,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 10475.2,
+            "rank": 1,
+            "share": 0.696222,
+            "rankDelta": 0,
+            "value": 10475.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 2258.01312873855,
+            "rank": 2,
+            "share": 0.150076,
+            "rankDelta": 0,
+            "value": 2258.01312873855
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 1124.1470033297526,
+            "rank": 3,
+            "share": 0.074715,
+            "rankDelta": 0,
+            "value": 1124.1470033297526
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 478.6539216994212,
+            "rank": 4,
+            "share": 0.031813,
+            "rankDelta": 0,
+            "value": 478.6539216994212
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 425.7289300862846,
+            "rank": 5,
+            "share": 0.028296,
+            "rankDelta": 0,
+            "value": 425.7289300862846
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 284.0235731496873,
+            "rank": 6,
+            "share": 0.018877,
+            "rankDelta": 0,
+            "value": 284.0235731496873
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "total": 15821.553376889386,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 11168.6,
+            "rank": 1,
+            "share": 0.70591,
+            "rankDelta": 0,
+            "value": 11168.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 2417.9708081126078,
+            "rank": 2,
+            "share": 0.152828,
+            "rankDelta": 0,
+            "value": 2417.9708081126078
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 1293.262065217716,
+            "rank": 3,
+            "share": 0.081741,
+            "rankDelta": 0,
+            "value": 1293.262065217716
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 526.5383754078799,
+            "rank": 4,
+            "share": 0.03328,
+            "rankDelta": 0,
+            "value": 526.5383754078799
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 311.42946122703256,
+            "rank": 5,
+            "share": 0.019684,
+            "rankDelta": 0,
+            "value": 311.42946122703256
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 103.7526669241481,
+            "rank": 6,
+            "share": 0.006558,
+            "rankDelta": 0,
+            "value": 103.7526669241481
+          }
+        ]
+      },
+      {
+        "year": 1990,
+        "total": 16885.52470840543,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 11862,
+            "rank": 1,
+            "share": 0.702495,
+            "rankDelta": 0,
+            "value": 11862
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 2468.6908032009565,
+            "rank": 2,
+            "share": 0.146202,
+            "rankDelta": 0,
+            "value": 2468.6908032009565
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 1559.1120934475364,
+            "rank": 3,
+            "share": 0.092334,
+            "rankDelta": 0,
+            "value": 1559.1120934475364
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 578.4201211354059,
+            "rank": 4,
+            "share": 0.034255,
+            "rankDelta": 0,
+            "value": 578.4201211354059
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 318.50335359039275,
+            "rank": 5,
+            "share": 0.018863,
+            "rankDelta": 0,
+            "value": 318.50335359039275
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 98.79833703114251,
+            "rank": 6,
+            "share": 0.005851,
+            "rankDelta": 0,
+            "value": 98.79833703114251
+          }
+        ]
+      },
+      {
+        "year": 1991,
+        "total": 18598.48480831074,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 13061.1,
+            "rank": 1,
+            "share": 0.702267,
+            "rankDelta": 0,
+            "value": 13061.1
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 2672.1792517360573,
+            "rank": 2,
+            "share": 0.143677,
+            "rankDelta": 0,
+            "value": 2672.1792517360573
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 1763.400603955195,
+            "rank": 3,
+            "share": 0.094814,
+            "rankDelta": 0,
+            "value": 1763.400603955195
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 623.3052340032294,
+            "rank": 4,
+            "share": 0.033514,
+            "rankDelta": 0,
+            "value": 623.3052340032294
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 334.1302881190757,
+            "rank": 5,
+            "share": 0.017965,
+            "rankDelta": 0,
+            "value": 334.1302881190757
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 144.3694304971785,
+            "rank": 6,
+            "share": 0.007762,
+            "rankDelta": 0,
+            "value": 144.3694304971785
+          }
+        ]
+      },
+      {
+        "year": 1992,
+        "total": 20531.53855105267,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 14260.2,
+            "rank": 1,
+            "share": 0.694551,
+            "rankDelta": 0,
+            "value": 14260.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 3119.641609831248,
+            "rank": 2,
+            "share": 0.151944,
+            "rankDelta": 0,
+            "value": 3119.641609831248
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 1966.7612050683342,
+            "rank": 3,
+            "share": 0.095792,
+            "rankDelta": 0,
+            "value": 1966.7612050683342
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 671.299654181828,
+            "rank": 4,
+            "share": 0.032696,
+            "rankDelta": 0,
+            "value": 671.299654181828
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 367.8226519035426,
+            "rank": 5,
+            "share": 0.017915,
+            "rankDelta": 0,
+            "value": 367.8226519035426
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 145.81343006771664,
+            "rank": 6,
+            "share": 0.007102,
+            "rankDelta": 0,
+            "value": 145.81343006771664
+          }
+        ]
+      },
+      {
+        "year": 1993,
+        "total": 22502.803972766174,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 15459.3,
+            "rank": 1,
+            "share": 0.686994,
+            "rankDelta": 0,
+            "value": 15459.3
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 3422.671103527627,
+            "rank": 2,
+            "share": 0.1521,
+            "rankDelta": 0,
+            "value": 3422.671103527627
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2237.102704605813,
+            "rank": 3,
+            "share": 0.099414,
+            "rankDelta": 0,
+            "value": 2237.102704605813
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 813.0281280805738,
+            "rank": 4,
+            "share": 0.03613,
+            "rankDelta": 0,
+            "value": 813.0281280805738
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 378.93935305331627,
+            "rank": 5,
+            "share": 0.01684,
+            "rankDelta": 0,
+            "value": 378.93935305331627
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 191.76268349884666,
+            "rank": 6,
+            "share": 0.008522,
+            "rankDelta": 0,
+            "value": 191.76268349884666
+          }
+        ]
+      },
+      {
+        "year": 1994,
+        "total": 24472.241964448316,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 16658.4,
+            "rank": 1,
+            "share": 0.680706,
+            "rankDelta": 0,
+            "value": 16658.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 3705.560869895624,
+            "rank": 2,
+            "share": 0.151419,
+            "rankDelta": 0,
+            "value": 3705.560869895624
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2505.7608372876034,
+            "rank": 3,
+            "share": 0.102392,
+            "rankDelta": 0,
+            "value": 2505.7608372876034
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 893.4404528878053,
+            "rank": 4,
+            "share": 0.036508,
+            "rankDelta": 0,
+            "value": 893.4404528878053
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 475.67787444836745,
+            "rank": 5,
+            "share": 0.019437,
+            "rankDelta": 0,
+            "value": 475.67787444836745
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 233.4019299289192,
+            "rank": 6,
+            "share": 0.009537,
+            "rankDelta": 0,
+            "value": 233.4019299289192
+          }
+        ]
+      },
+      {
+        "year": 1995,
+        "total": 26913.85524969043,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 17857.5,
+            "rank": 1,
+            "share": 0.663506,
+            "rankDelta": 0,
+            "value": 17857.5
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 4300.202097456489,
+            "rank": 2,
+            "share": 0.159777,
+            "rankDelta": 0,
+            "value": 4300.202097456489
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2848.1624833396654,
+            "rank": 3,
+            "share": 0.105825,
+            "rankDelta": 0,
+            "value": 2848.1624833396654
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 1002.379417084456,
+            "rank": 4,
+            "share": 0.037244,
+            "rankDelta": 0,
+            "value": 1002.379417084456
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 612.6802778986269,
+            "rank": 5,
+            "share": 0.022764,
+            "rankDelta": 0,
+            "value": 612.6802778986269
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 292.93097391119744,
+            "rank": 6,
+            "share": 0.010884,
+            "rankDelta": 0,
+            "value": 292.93097391119744
+          }
+        ]
+      },
+      {
+        "year": 1996,
+        "total": 29026.899942572883,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 19056.6,
+            "rank": 1,
+            "share": 0.656515,
+            "rankDelta": 0,
+            "value": 19056.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 4769.683832534645,
+            "rank": 2,
+            "share": 0.164319,
+            "rankDelta": 0,
+            "value": 4769.683832534645
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 3036.3686340545933,
+            "rank": 3,
+            "share": 0.104605,
+            "rankDelta": 0,
+            "value": 3036.3686340545933
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 1107.3245336678563,
+            "rank": 4,
+            "share": 0.038148,
+            "rankDelta": 0,
+            "value": 1107.3245336678563
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 713.3373878116545,
+            "rank": 5,
+            "share": 0.024575,
+            "rankDelta": 0,
+            "value": 713.3373878116545
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 343.5855545041323,
+            "rank": 6,
+            "share": 0.011837,
+            "rankDelta": 0,
+            "value": 343.5855545041323
+          }
+        ]
+      },
+      {
+        "year": 1997,
+        "total": 29521.58155333579,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 20255.7,
+            "rank": 1,
+            "share": 0.686132,
+            "rankDelta": 0,
+            "value": 20255.7
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 4618.672163727184,
+            "rank": 2,
+            "share": 0.156451,
+            "rankDelta": 0,
+            "value": 4618.672163727184
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2459.0546711577817,
+            "rank": 3,
+            "share": 0.083297,
+            "rankDelta": 0,
+            "value": 2459.0546711577817
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 1032.2127000214548,
+            "rank": 4,
+            "share": 0.034965,
+            "rankDelta": 0,
+            "value": 1032.2127000214548
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 786.7435485110014,
+            "rank": 5,
+            "share": 0.02665,
+            "rankDelta": 0,
+            "value": 786.7435485110014
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 369.19846991837176,
+            "rank": 6,
+            "share": 0.012506,
+            "rankDelta": 0,
+            "value": 369.19846991837176
+          }
+        ]
+      },
+      {
+        "year": 1998,
+        "total": 28210.87732952179,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 21454.8,
+            "rank": 1,
+            "share": 0.760515,
+            "rankDelta": 0,
+            "value": 21454.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 3263.564952160458,
+            "rank": 2,
+            "share": 0.115685,
+            "rankDelta": 0,
+            "value": 3263.564952160458
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 1838.9700745487944,
+            "rank": 3,
+            "share": 0.065187,
+            "rankDelta": 0,
+            "value": 1838.9700745487944
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 835.0953485974306,
+            "rank": 4,
+            "share": 0.029602,
+            "rankDelta": 0,
+            "value": 835.0953485974306
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 448.7970836501568,
+            "rank": 5,
+            "share": 0.015909,
+            "rankDelta": 0,
+            "value": 448.7970836501568
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 369.64987056495346,
+            "rank": 6,
+            "share": 0.013103,
+            "rankDelta": 0,
+            "value": 369.64987056495346
+          }
+        ]
+      },
+      {
+        "year": 1999,
+        "total": 30104.86552372274,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 22653.9,
+            "rank": 1,
+            "share": 0.7525,
+            "rankDelta": 0,
+            "value": 22653.9
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 3510.9143731287045,
+            "rank": 2,
+            "share": 0.116623,
+            "rankDelta": 0,
+            "value": 3510.9143731287045
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2026.266083920091,
+            "rank": 3,
+            "share": 0.067307,
+            "rankDelta": 0,
+            "value": 2026.266083920091
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 881.1466140689291,
+            "rank": 4,
+            "share": 0.029269,
+            "rankDelta": 0,
+            "value": 881.1466140689291
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 647.4087387713471,
+            "rank": 5,
+            "share": 0.021505,
+            "rankDelta": 0,
+            "value": 647.4087387713471
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 385.2297138336662,
+            "rank": 6,
+            "share": 0.012796,
+            "rankDelta": 0,
+            "value": 385.2297138336662
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "total": 32079.446112680915,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 23853,
+            "rank": 1,
+            "share": 0.74356,
+            "rankDelta": 0,
+            "value": 23853
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 4083.528744836253,
+            "rank": 2,
+            "share": 0.127294,
+            "rankDelta": 0,
+            "value": 4083.528744836253
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2005.976945142281,
+            "rank": 3,
+            "share": 0.062532,
+            "rankDelta": 0,
+            "value": 2005.976945142281
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 969.1995136962884,
+            "rank": 4,
+            "share": 0.030212,
+            "rankDelta": 0,
+            "value": 969.1995136962884
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 763.7111249509262,
+            "rank": 5,
+            "share": 0.023807,
+            "rankDelta": 0,
+            "value": 763.7111249509262
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 404.0297840551673,
+            "rank": 6,
+            "share": 0.012595,
+            "rankDelta": 0,
+            "value": 404.0297840551673
+          }
+        ]
+      },
+      {
+        "year": 2001,
+        "total": 34268.5560504634,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 26191.4,
+            "rank": 1,
+            "share": 0.764298,
+            "rankDelta": 0,
+            "value": 26191.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 3968.594066174325,
+            "rank": 2,
+            "share": 0.115809,
+            "rankDelta": 0,
+            "value": 3968.594066174325
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 1894.0496503116644,
+            "rank": 3,
+            "share": 0.055271,
+            "rankDelta": 0,
+            "value": 1894.0496503116644
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 1065.40597574519,
+            "rank": 4,
+            "share": 0.03109,
+            "rankDelta": 0,
+            "value": 1065.40597574519
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 731.6162220258857,
+            "rank": 5,
+            "share": 0.021349,
+            "rankDelta": 0,
+            "value": 731.6162220258857
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 417.49013620633434,
+            "rank": 6,
+            "share": 0.012183,
+            "rankDelta": 0,
+            "value": 417.49013620633434
+          }
+        ]
+      },
+      {
+        "year": 2002,
+        "total": 37356.1885140808,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 28529.8,
+            "rank": 1,
+            "share": 0.763724,
+            "rankDelta": 0,
+            "value": 28529.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 4244.4392986179055,
+            "rank": 2,
+            "share": 0.113621,
+            "rankDelta": 0,
+            "value": 4244.4392986179055
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2097.7928915043663,
+            "rank": 3,
+            "share": 0.056157,
+            "rankDelta": 0,
+            "value": 2097.7928915043663
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 1163.559576734255,
+            "rank": 4,
+            "share": 0.031148,
+            "rankDelta": 0,
+            "value": 1163.559576734255
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 879.0775982734226,
+            "rank": 5,
+            "share": 0.023532,
+            "rankDelta": 0,
+            "value": 879.0775982734226
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 441.5191489508544,
+            "rank": 6,
+            "share": 0.011819,
+            "rankDelta": 0,
+            "value": 441.5191489508544
+          }
+        ]
+      },
+      {
+        "year": 2003,
+        "total": 40633.1648005653,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 30868.2,
+            "rank": 1,
+            "share": 0.75968,
+            "rankDelta": 0,
+            "value": 30868.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 4566.811531533529,
+            "rank": 2,
+            "share": 0.112391,
+            "rankDelta": 0,
+            "value": 4566.811531533529
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2360.63303535536,
+            "rank": 3,
+            "share": 0.058096,
+            "rankDelta": 0,
+            "value": 2360.63303535536
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 1306.9724540855714,
+            "rank": 4,
+            "share": 0.032165,
+            "rankDelta": 0,
+            "value": 1306.9724540855714
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 1039.3587200701963,
+            "rank": 5,
+            "share": 0.025579,
+            "rankDelta": 0,
+            "value": 1039.3587200701963
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 491.1890595206441,
+            "rank": 6,
+            "share": 0.012088,
+            "rankDelta": 0,
+            "value": 491.1890595206441
+          }
+        ]
+      },
+      {
+        "year": 2004,
+        "total": 44163.694285353915,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 33206.6,
+            "rank": 1,
+            "share": 0.751898,
+            "rankDelta": 0,
+            "value": 33206.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 5086.449152366074,
+            "rank": 2,
+            "share": 0.115173,
+            "rankDelta": 0,
+            "value": 5086.449152366074
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2662.4829246837467,
+            "rank": 3,
+            "share": 0.060287,
+            "rankDelta": 0,
+            "value": 2662.4829246837467
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 1530.9272621572363,
+            "rank": 4,
+            "share": 0.034665,
+            "rankDelta": 0,
+            "value": 1530.9272621572363
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 1120.4711638367032,
+            "rank": 5,
+            "share": 0.025371,
+            "rankDelta": 0,
+            "value": 1120.4711638367032
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 556.7637823101555,
+            "rank": 6,
+            "share": 0.012607,
+            "rankDelta": 0,
+            "value": 556.7637823101555
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "total": 47901.030424415636,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 35545,
+            "rank": 1,
+            "share": 0.742051,
+            "rankDelta": 0,
+            "value": 35545
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 5752.976304040415,
+            "rank": 2,
+            "share": 0.120101,
+            "rankDelta": 0,
+            "value": 5752.976304040415
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 2898.8126645339216,
+            "rank": 3,
+            "share": 0.060517,
+            "rankDelta": 0,
+            "value": 2898.8126645339216
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 1777.6449682846392,
+            "rank": 4,
+            "share": 0.037111,
+            "rankDelta": 0,
+            "value": 1777.6449682846392
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 1229.052423632362,
+            "rank": 5,
+            "share": 0.025658,
+            "rankDelta": 0,
+            "value": 1229.052423632362
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 697.5440639242989,
+            "rank": 6,
+            "share": 0.014562,
+            "rankDelta": 0,
+            "value": 697.5440639242989
+          }
+        ]
+      },
+      {
+        "year": 2006,
+        "total": 52129.69656721116,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 37883.4,
+            "rank": 1,
+            "share": 0.726714,
+            "rankDelta": 0,
+            "value": 37883.4
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 6400.294919602255,
+            "rank": 2,
+            "share": 0.122776,
+            "rankDelta": 0,
+            "value": 6400.294919602255
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 3378.046166126842,
+            "rank": 3,
+            "share": 0.064801,
+            "rankDelta": 0,
+            "value": 3378.046166126842
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 2129.2569699961327,
+            "rank": 4,
+            "share": 0.040845,
+            "rankDelta": 0,
+            "value": 2129.2569699961327
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 1544.8374379586373,
+            "rank": 5,
+            "share": 0.029634,
+            "rankDelta": 0,
+            "value": 1544.8374379586373
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 793.8610735272979,
+            "rank": 6,
+            "share": 0.015229,
+            "rankDelta": 0,
+            "value": 793.8610735272979
+          }
+        ]
+      },
+      {
+        "year": 2007,
+        "total": 57130.0445150523,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 40221.8,
+            "rank": 1,
+            "share": 0.704039,
+            "rankDelta": 0,
+            "value": 40221.8
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 7466.907290693308,
+            "rank": 2,
+            "share": 0.1307,
+            "rankDelta": 0,
+            "value": 7466.907290693308
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 3985.67090947847,
+            "rank": 3,
+            "share": 0.069765,
+            "rankDelta": 0,
+            "value": 3985.67090947847
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 2734.7270987769266,
+            "rank": 4,
+            "share": 0.047868,
+            "rankDelta": 0,
+            "value": 2734.7270987769266
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 1805.2627610641018,
+            "rank": 5,
+            "share": 0.031599,
+            "rankDelta": 0,
+            "value": 1805.2627610641018
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 915.6764550394911,
+            "rank": 6,
+            "share": 0.016028,
+            "rankDelta": 0,
+            "value": 915.6764550394911
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "total": 62479.60751685785,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 42560.2,
+            "rank": 1,
+            "share": 0.681185,
+            "rankDelta": 0,
+            "value": 42560.2
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 8737.820737045035,
+            "rank": 2,
+            "share": 0.139851,
+            "rankDelta": 0,
+            "value": 8737.820737045035
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 4397.086339613541,
+            "rank": 3,
+            "share": 0.070376,
+            "rankDelta": 0,
+            "value": 4397.086339613541
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 3523.4430206521324,
+            "rank": 4,
+            "share": 0.056393,
+            "rankDelta": 0,
+            "value": 3523.4430206521324
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 2100.835866258001,
+            "rank": 5,
+            "share": 0.033624,
+            "rankDelta": 0,
+            "value": 2100.835866258001
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 1160.221553289153,
+            "rank": 6,
+            "share": 0.01857,
+            "rankDelta": 0,
+            "value": 1160.221553289153
+          }
+        ]
+      },
+      {
+        "year": 2009,
+        "total": 63976.682268199176,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 44898.6,
+            "rank": 1,
+            "share": 0.701796,
+            "rankDelta": 0,
+            "value": 44898.6
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 7526.079669339502,
+            "rank": 2,
+            "share": 0.117638,
+            "rankDelta": 0,
+            "value": 7526.079669339502
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 4234.929416858244,
+            "rank": 3,
+            "share": 0.066195,
+            "rankDelta": 0,
+            "value": 4234.929416858244
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 3898.2445915881044,
+            "rank": 4,
+            "share": 0.060932,
+            "rankDelta": 0,
+            "value": 3898.2445915881044
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 2190.471869502978,
+            "rank": 5,
+            "share": 0.034239,
+            "rankDelta": 0,
+            "value": 2190.471869502978
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 1228.3567209103508,
+            "rank": 6,
+            "share": 0.0192,
+            "rankDelta": 0,
+            "value": 1228.3567209103508
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "total": 70488.29876900278,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 47237,
+            "rank": 1,
+            "share": 0.67014,
+            "rankDelta": 0,
+            "value": 47237
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 8899.345055446762,
+            "rank": 2,
+            "share": 0.126253,
+            "rankDelta": 0,
+            "value": 8899.345055446762
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 4973.862888237783,
+            "rank": 3,
+            "share": 0.070563,
+            "rankDelta": 0,
+            "value": 4973.862888237783
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 4629.245517100773,
+            "rank": 4,
+            "share": 0.065674,
+            "rankDelta": 0,
+            "value": 4629.245517100773
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3065.6834837776664,
+            "rank": 5,
+            "share": 0.043492,
+            "rankDelta": 0,
+            "value": 3065.6834837776664
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 1683.1618244397998,
+            "rank": 6,
+            "share": 0.023879,
+            "rankDelta": 0,
+            "value": 1683.1618244397998
+          }
+        ]
+      },
+      {
+        "year": 2011,
+        "total": 76146.1724883961,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 49316.44,
+            "rank": 1,
+            "share": 0.647655,
+            "rankDelta": 0,
+            "value": 49316.44
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 10210.490111227067,
+            "rank": 2,
+            "share": 0.134091,
+            "rankDelta": 0,
+            "value": 10210.490111227067
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 5707.6006099494025,
+            "rank": 3,
+            "share": 0.074956,
+            "rankDelta": 0,
+            "value": 5707.6006099494025
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 5386.084366011545,
+            "rank": 4,
+            "share": 0.070733,
+            "rankDelta": 0,
+            "value": 5386.084366011545
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3577.8550569871663,
+            "rank": 5,
+            "share": 0.046987,
+            "rankDelta": 0,
+            "value": 3577.8550569871663
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 1947.7023442208995,
+            "rank": 6,
+            "share": 0.025578,
+            "rankDelta": 0,
+            "value": 1947.7023442208995
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "total": 79974.98762255552,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 51395.89,
+            "rank": 1,
+            "share": 0.64265,
+            "rankDelta": 0,
+            "value": 51395.89
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 10596.100624309633,
+            "rank": 2,
+            "share": 0.132493,
+            "rankDelta": 0,
+            "value": 10596.100624309633
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 6421.630873875479,
+            "rank": 3,
+            "share": 0.080295,
+            "rankDelta": 0,
+            "value": 6421.630873875479
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 5755.019269517115,
+            "rank": 4,
+            "share": 0.07196,
+            "rankDelta": 0,
+            "value": 5755.019269517115
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3629.7314405504885,
+            "rank": 5,
+            "share": 0.045386,
+            "rankDelta": 0,
+            "value": 3629.7314405504885
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 2176.6154143028043,
+            "rank": 6,
+            "share": 0.027216,
+            "rankDelta": 0,
+            "value": 2176.6154143028043
+          }
+        ]
+      },
+      {
+        "year": 2013,
+        "total": 83357.26633103263,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 53475.33,
+            "rank": 1,
+            "share": 0.64152,
+            "rankDelta": 0,
+            "value": 53475.33
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 10730.469964554648,
+            "rank": 2,
+            "share": 0.128729,
+            "rankDelta": 0,
+            "value": 10730.469964554648
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 7177.889940375753,
+            "rank": 3,
+            "share": 0.08611,
+            "rankDelta": 0,
+            "value": 7177.889940375753
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 6067.037001871263,
+            "rank": 4,
+            "share": 0.072784,
+            "rankDelta": 0,
+            "value": 6067.037001871263
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3562.528234848658,
+            "rank": 5,
+            "share": 0.042738,
+            "rankDelta": 0,
+            "value": 3562.528234848658
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 2344.0111893823064,
+            "rank": 6,
+            "share": 0.02812,
+            "rankDelta": 0,
+            "value": 2344.0111893823064
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "total": 86273.81794047395,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 55554.78,
+            "rank": 1,
+            "share": 0.643936,
+            "rankDelta": 0,
+            "value": 55554.78
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 11071.656327300176,
+            "rank": 2,
+            "share": 0.128332,
+            "rankDelta": 0,
+            "value": 11071.656327300176
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 7824.3552729719195,
+            "rank": 3,
+            "share": 0.090692,
+            "rankDelta": 0,
+            "value": 7824.3552729719195
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 5864.61011873308,
+            "rank": 4,
+            "share": 0.067977,
+            "rankDelta": 0,
+            "value": 5864.61011873308
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3434.987480042573,
+            "rank": 5,
+            "share": 0.039815,
+            "rankDelta": 0,
+            "value": 3434.987480042573
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 2523.4287414261926,
+            "rank": 6,
+            "share": 0.029249,
+            "rankDelta": 0,
+            "value": 2523.4287414261926
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "total": 87196.19167689902,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 57634.22,
+            "rank": 1,
+            "share": 0.660972,
+            "rankDelta": 0,
+            "value": 57634.22
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 9740.143806579155,
+            "rank": 2,
+            "share": 0.111704,
+            "rankDelta": 0,
+            "value": 9740.143806579155
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 8226.845281916032,
+            "rank": 3,
+            "share": 0.094349,
+            "rankDelta": 0,
+            "value": 8226.845281916032
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 5765.447863241203,
+            "rank": 4,
+            "share": 0.06612,
+            "rankDelta": 0,
+            "value": 5765.447863241203
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3280.7465086601846,
+            "rank": 5,
+            "share": 0.037625,
+            "rankDelta": 0,
+            "value": 3280.7465086601846
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 2548.78821650244,
+            "rank": 6,
+            "share": 0.02923,
+            "rankDelta": 0,
+            "value": 2548.78821650244
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "total": 89772.66784783873,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 59713.67,
+            "rank": 1,
+            "share": 0.665165,
+            "rankDelta": 0,
+            "value": 59713.67
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 9609.801203442961,
+            "rank": 2,
+            "share": 0.107046,
+            "rankDelta": 0,
+            "value": 9609.801203442961
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 8309.505271376294,
+            "rank": 3,
+            "share": 0.092562,
+            "rankDelta": 0,
+            "value": 8309.505271376294
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 5928.472842594666,
+            "rank": 4,
+            "share": 0.066039,
+            "rankDelta": 0,
+            "value": 5928.472842594666
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3511.8496489269105,
+            "rank": 5,
+            "share": 0.039119,
+            "rankDelta": 0,
+            "value": 3511.8496489269105
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 2699.3688814979,
+            "rank": 6,
+            "share": 0.030069,
+            "rankDelta": 0,
+            "value": 2699.3688814979
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "total": 94117.21709351474,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 61793.11,
+            "rank": 1,
+            "share": 0.656555,
+            "rankDelta": 0,
+            "value": 61793.11
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 10049.33336210659,
+            "rank": 2,
+            "share": 0.106775,
+            "rankDelta": 0,
+            "value": 10049.33336210659
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 9043.280639560082,
+            "rank": 3,
+            "share": 0.096085,
+            "rankDelta": 0,
+            "value": 9043.280639560082
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 6533.269982535163,
+            "rank": 4,
+            "share": 0.069416,
+            "rankDelta": 0,
+            "value": 6533.269982535163
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3786.143377924004,
+            "rank": 5,
+            "share": 0.040228,
+            "rankDelta": 0,
+            "value": 3786.143377924004
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 2912.079731388903,
+            "rank": 6,
+            "share": 0.030941,
+            "rankDelta": 0,
+            "value": 2912.079731388903
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "total": 99043.0658732995,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 63872.56,
+            "rank": 1,
+            "share": 0.644897,
+            "rankDelta": 0,
+            "value": 63872.56
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 10901.801995442129,
+            "rank": 2,
+            "share": 0.110071,
+            "rankDelta": 0,
+            "value": 10901.801995442129
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 10085.663814881947,
+            "rank": 3,
+            "share": 0.101831,
+            "rankDelta": 0,
+            "value": 10085.663814881947
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 7099.77650081451,
+            "rank": 4,
+            "share": 0.071684,
+            "rankDelta": 0,
+            "value": 7099.77650081451
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3860.9535309072494,
+            "rank": 5,
+            "share": 0.038983,
+            "rankDelta": 0,
+            "value": 3860.9535309072494
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 3222.310031253676,
+            "rank": 6,
+            "share": 0.032534,
+            "rankDelta": 0,
+            "value": 3222.310031253676
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "total": 102369,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 65952,
+            "rank": 1,
+            "share": 0.644258,
+            "rankDelta": 0,
+            "value": 65952
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 10920,
+            "rank": 2,
+            "share": 0.106673,
+            "rankDelta": 0,
+            "value": 10920
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 10343,
+            "rank": 3,
+            "share": 0.101036,
+            "rankDelta": 0,
+            "value": 10343
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 7606,
+            "rank": 4,
+            "share": 0.0743,
+            "rankDelta": 0,
+            "value": 7606
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 4107,
+            "rank": 5,
+            "share": 0.04012,
+            "rankDelta": 0,
+            "value": 4107
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 3441,
+            "rank": 6,
+            "share": 0.033614,
+            "rankDelta": 0,
+            "value": 3441
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "total": 96369,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 61410,
+            "rank": 1,
+            "share": 0.637238,
+            "rankDelta": 0,
+            "value": 61410
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 10627,
+            "rank": 2,
+            "share": 0.110274,
+            "rankDelta": 0,
+            "value": 10627
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 9958,
+            "rank": 3,
+            "share": 0.103332,
+            "rankDelta": 0,
+            "value": 9958
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 6986,
+            "rank": 4,
+            "share": 0.072492,
+            "rankDelta": 0,
+            "value": 6986
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 3854,
+            "rank": 5,
+            "share": 0.039992,
+            "rankDelta": 0,
+            "value": 3854
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 3534,
+            "rank": 6,
+            "share": 0.036672,
+            "rankDelta": 0,
+            "value": 3534
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "total": 118895,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 80056,
+            "rank": 1,
+            "share": 0.673334,
+            "rankDelta": 0,
+            "value": 80056
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 12887,
+            "rank": 2,
+            "share": 0.10839,
+            "rankDelta": 0,
+            "value": 12887
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 10903,
+            "rank": 3,
+            "share": 0.091703,
+            "rankDelta": 0,
+            "value": 10903
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 7058,
+            "rank": 4,
+            "share": 0.059363,
+            "rankDelta": 0,
+            "value": 7058
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 4287,
+            "rank": 5,
+            "share": 0.036057,
+            "rankDelta": 0,
+            "value": 4287
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 3704,
+            "rank": 6,
+            "share": 0.031154,
+            "rankDelta": 0,
+            "value": 3704
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "total": 130813,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 90299,
+            "rank": 1,
+            "share": 0.690291,
+            "rankDelta": 0,
+            "value": 90299
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 12971,
+            "rank": 2,
+            "share": 0.099157,
+            "rankDelta": 0,
+            "value": 12971
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 11755,
+            "rank": 3,
+            "share": 0.089861,
+            "rankDelta": 0,
+            "value": 11755
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 6909,
+            "rank": 4,
+            "share": 0.052816,
+            "rankDelta": 0,
+            "value": 6909
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 4731,
+            "rank": 5,
+            "share": 0.036166,
+            "rankDelta": 0,
+            "value": 4731
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 4148,
+            "rank": 6,
+            "share": 0.031709,
+            "rankDelta": 0,
+            "value": 4148
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "total": 126143,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 85412,
+            "rank": 1,
+            "share": 0.677105,
+            "rankDelta": 0,
+            "value": 85412
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 12951,
+            "rank": 2,
+            "share": 0.102669,
+            "rankDelta": 0,
+            "value": 12951
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 11386,
+            "rank": 3,
+            "share": 0.090263,
+            "rankDelta": 0,
+            "value": 11386
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 7195,
+            "rank": 4,
+            "share": 0.057038,
+            "rankDelta": 0,
+            "value": 7195
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 4876,
+            "rank": 5,
+            "share": 0.038655,
+            "rankDelta": 0,
+            "value": 4876
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 4323,
+            "rank": 6,
+            "share": 0.034271,
+            "rankDelta": 0,
+            "value": 4323
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "total": 132840,
+        "items": [
+          {
+            "code": "SG",
+            "iso2": "SG",
+            "name": "新加坡",
+            "nameEn": "Singapore",
+            "region": "东南亚",
+            "gdp": 90674,
+            "rank": 1,
+            "share": 0.682581,
+            "rankDelta": 0,
+            "value": 90674
+          },
+          {
+            "code": "CN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "gdp": 13303,
+            "rank": 2,
+            "share": 0.100143,
+            "rankDelta": 0,
+            "value": 13303
+          },
+          {
+            "code": "MY",
+            "iso2": "MY",
+            "name": "马来西亚",
+            "nameEn": "Malaysia",
+            "region": "东南亚",
+            "gdp": 11874,
+            "rank": 3,
+            "share": 0.089386,
+            "rankDelta": 0,
+            "value": 11874
+          },
+          {
+            "code": "TH",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "gdp": 7347,
+            "rank": 4,
+            "share": 0.055307,
+            "rankDelta": 0,
+            "value": 7347
+          },
+          {
+            "code": "ID",
+            "iso2": "ID",
+            "name": "印度尼西亚",
+            "nameEn": "Indonesia",
+            "region": "东南亚",
+            "gdp": 4925,
+            "rank": 5,
+            "share": 0.037075,
+            "rankDelta": 0,
+            "value": 4925
+          },
+          {
+            "code": "VN",
+            "iso2": "VN",
+            "name": "越南",
+            "nameEn": "Vietnam",
+            "region": "东南亚",
+            "gdp": 4717,
+            "rank": 6,
+            "share": 0.035509,
+            "rankDelta": 0,
+            "value": 4717
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "prc-founded",
+        "year": 1949,
+        "entityCode": "CN",
+        "kind": "context",
+        "title": "中华人民共和国成立",
+        "titleEn": "PRC founded",
+        "description": "新中国成立，中国开启现代化进程。",
+        "descriptionEn": "The People's Republic of China is founded.",
+        "entityName": "中国",
+        "rank": 6,
+        "value": 46.6,
+        "gdp": 46.6
+      },
+      {
+        "id": "cn-overtakes-vn",
+        "year": 1958,
+        "entityCode": "CN",
+        "kind": "milestone",
+        "title": "中国人均GDP超越越南",
+        "titleEn": "China per capita GDP passes Vietnam",
+        "description": "中国人均GDP首次超越越南，摆脱垫底。",
+        "descriptionEn": "China per capita GDP overtakes Vietnam for the first time.",
+        "entityName": "中国",
+        "rank": 4,
+        "value": 78,
+        "gdp": 78
+      },
+      {
+        "id": "reform-opening",
+        "year": 1978,
+        "entityCode": "CN",
+        "kind": "milestone",
+        "title": "改革开放",
+        "titleEn": "Reform and Opening Up",
+        "description": "邓小平主导改革开放，中国经济开始腾飞。",
+        "descriptionEn": "Deng Xiaoping launches reform and opening-up.",
+        "entityName": "中国",
+        "rank": 5,
+        "value": 157,
+        "gdp": 157
+      },
+      {
+        "id": "sg-10k",
+        "year": 1990,
+        "entityCode": "SG",
+        "kind": "milestone",
+        "title": "新加坡人均GDP突破1万美元",
+        "titleEn": "Singapore per capita GDP exceeds $10,000",
+        "description": "新加坡成为区域首个突破万美元门槛的国家。",
+        "descriptionEn": "Singapore becomes the first in the region to cross $10k per capita.",
+        "entityName": "新加坡",
+        "rank": 1,
+        "value": 11862,
+        "gdp": 11862
+      },
+      {
+        "id": "asian-financial-crisis",
+        "year": 1997,
+        "entityCode": null,
+        "kind": "context",
+        "title": "亚洲金融危机",
+        "titleEn": "Asian Financial Crisis",
+        "description": "亚洲金融危机重创东南亚多国经济。",
+        "descriptionEn": "Financial crisis hits Southeast Asian economies hard.",
+        "entityName": null,
+        "rank": null,
+        "value": null,
+        "gdp": null
+      },
+      {
+        "id": "cn-wto",
+        "year": 2001,
+        "entityCode": "CN",
+        "kind": "milestone",
+        "title": "中国加入WTO",
+        "titleEn": "China joins WTO",
+        "description": "中国加入世界贸易组织，加速融入全球经济。",
+        "descriptionEn": "China joins the World Trade Organization, accelerating global integration.",
+        "entityName": "中国",
+        "rank": 4,
+        "value": 1057,
+        "gdp": 1057
+      },
+      {
+        "id": "cn-overtakes-th",
+        "year": 2011,
+        "entityCode": "CN",
+        "kind": "milestone",
+        "title": "中国人均GDP超越泰国",
+        "titleEn": "China per capita GDP passes Thailand",
+        "description": "中国人均GDP首次超越泰国，跃升至第三。",
+        "descriptionEn": "China per capita GDP overtakes Thailand for the first time.",
+        "entityName": "中国",
+        "rank": 3,
+        "value": 5708,
+        "gdp": 5708
+      },
+      {
+        "id": "belt-road",
+        "year": 2013,
+        "entityCode": "CN",
+        "kind": "context",
+        "title": "一带一路倡议提出",
+        "titleEn": "Belt and Road Initiative",
+        "description": "中国提出一带一路倡议，加强与东南亚经济联系。",
+        "descriptionEn": "China proposes BRI, deepening economic ties with Southeast Asia.",
+        "entityName": "中国",
+        "rank": 3,
+        "value": 7182,
+        "gdp": 7182
+      },
+      {
+        "id": "cn-overtakes-my",
+        "year": 2020,
+        "entityCode": "CN",
+        "kind": "milestone",
+        "title": "中国人均GDP超越马来西亚",
+        "titleEn": "China per capita GDP passes Malaysia",
+        "description": "中国人均GDP首次超越马来西亚，跃居第二。",
+        "descriptionEn": "China per capita GDP overtakes Malaysia, rising to #2.",
+        "entityName": "中国",
+        "rank": 2,
+        "value": 10627,
+        "gdp": 10627
+      }
+    ]
+  },
+  "copy": {
+    "platformTitle": "中国 vs 南洋：人均GDP排位赛，中国如何从最穷逆袭到第二？",
+    "coverKicker": "1948 → 2024 · 人均GDP",
+    "coverHeadline": "中国人均GDP\n如何超越南洋四国？",
+    "coverSubline": "从垫底的$45到第二，中国用77年改写东南亚排位赛",
+    "coverBadge": "77 年经济逆袭史",
+    "coverCompareRank": 2,
+    "hook": "中国人均GDP，从南洋最穷到第二，经历了什么？",
+    "intro": "1948年，中国是东南亚地区最穷的国家之一，人均GDP不足马来西亚的四分之一。77年后，中国跃升至第二。",
+    "insight": "七十年间，中国的人均GDP从$45飙升至$13,303，增长近300倍。这场逆袭背后，是改革开放、工业化和全球化的力量。新加坡稳居第一，而中国从垫底一路超越越南、印尼、泰国、马来西亚。",
+    "sourceDisclosure": "1948-1959年数据基于AI估算补全（反向外推+插值）。越南1985年前、印尼1967年前为AI估算。\n1960年以后源自世界银行WDI（NY.GDP.PCAP.CD）及中国国家统计局。",
+    "showInsightPanel": false,
+    "showSourcePanel": false,
+    "cta": "去 shapeof.world 打开互动数据，拖动时间线继续探索。",
+    "siteLine": "「世界的形状 Shape of World」把动态排名、时间轴和事件节点，做成可以探索的真实世界历史。",
+    "sourceLine": "原始数据：世界银行 WDI · IMF WEO · AI估算补全"
+  },
+  "durationSeconds": 106,
+  "musicId": "hd235-epic-inspire",
+  "musicSrc": "/music/HD235大气震撼史诗宣传励志.mp3"
+}

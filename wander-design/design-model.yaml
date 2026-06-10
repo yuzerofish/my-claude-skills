@@ -1,0 +1,380 @@
+name: "Wander"
+philosophy: "A healing isometric travel map language. Soft oceanic blues form the visual foundation, warm land greens create natural transitions, and macaron accent colors (yellow, pink, apricot) mark points of interest. Rounded corners, soft warm shadows, and playful motion create a childlike narrative feel — maps that tell stories, not just show routes."
+primary_mode: "light"
+brand_domain: "travel maps / journey visualization / product flow mapping"
+brand_type: "ui-rich"
+mono_for_code: false
+mono_for_metrics: false
+
+primitives:
+  colors:
+    neutral:
+      50: "#FDFDFD"
+      100: "#F8F9FA"
+      200: "#F0F2F4"
+      300: "#E0E4E8"
+      400: "#C5CDD4"
+      500: "#AABBC8"
+      600: "#8A9BAA"
+      700: "#6C7A89"
+      800: "#4A5566"
+      850: "#3A4554"
+      900: "#2C3E50"
+      950: "#1A2433"
+    ocean:
+      50: "#EBF5FB"
+      100: "#D4E6F1"
+      200: "#A9CCE3"
+      300: "#7FB3D8"
+      400: "#5499C7"
+      500: "#2980B9"
+      600: "#2471A3"
+      700: "#1F618D"
+      800: "#1A5276"
+      900: "#154360"
+      950: "#0E2B3E"
+    land:
+      50: "#E8F8F0"
+      100: "#D1F2E0"
+      200: "#A3E4C1"
+      300: "#76D7A1"
+      400: "#58D68D"
+      500: "#2ECC71"
+      600: "#27AE60"
+      700: "#1E8449"
+      800: "#145A32"
+      900: "#0D3B20"
+      950: "#072611"
+    amber:
+      50: "#FEF9E7"
+      100: "#FCF3CF"
+      200: "#F9E79F"
+      300: "#F7DC6F"
+      500: "#F1C40F"
+      900: "#7D6608"
+    rose:
+      50: "#FDEDEC"
+      100: "#FADBD8"
+      200: "#F5B7B1"
+      300: "#EC7063"
+      500: "#E74C3C"
+      900: "#7B241C"
+    apricot:
+      50: "#FEF5E7"
+      100: "#FDEBD0"
+      200: "#FAD7A0"
+      300: "#F5A623"
+      500: "#F39C12"
+      900: "#7E5109"
+
+  spacing: [0, 1, 2, 4, 6, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96]
+  radii: [0, 4, 8, 12, 16, 20, 24, 999]
+
+tokens:
+  colors:
+    light:
+      background: "{neutral.100}"
+      surface1: "#FFFFFF"
+      surface2: "{neutral.200}"
+      surface3: "{neutral.300}"
+      border: "{neutral.300}"
+      border_visible: "{neutral.500}"
+      text1: "{neutral.900}"
+      text2: "{neutral.700}"
+      text3: "{neutral.600}"
+      text4: "{neutral.500}"
+      ocean: "{ocean.300}"
+      ocean_deep: "{ocean.400}"
+      land: "{land.200}"
+      land_deep: "{land.300}"
+      accent_1: "{amber.200}"
+      accent_2: "{rose.300}"
+      accent_3: "{apricot.300}"
+      route: "{neutral.400}"
+      accent: "{ocean.400}"
+      accent_subtle: "{ocean.50}"
+    dark:
+      background: "{neutral.950}"
+      surface1: "{neutral.900}"
+      surface2: "{neutral.850}"
+      surface3: "{neutral.800}"
+      border: "{neutral.800}"
+      border_visible: "{neutral.600}"
+      text1: "{neutral.100}"
+      text2: "{neutral.500}"
+      text3: "{neutral.600}"
+      text4: "{neutral.700}"
+      ocean: "{ocean.400}"
+      ocean_deep: "{ocean.600}"
+      land: "{land.300}"
+      land_deep: "{land.500}"
+      accent_1: "{amber.200}"
+      accent_2: "{rose.200}"
+      accent_3: "{apricot.200}"
+      route: "{neutral.600}"
+      accent: "{ocean.300}"
+      accent_subtle: "{neutral.900}"
+    success: "{land.500}"
+    warning: "{amber.500}"
+    error: "{rose.500}"
+
+  spacing:
+    2xs: 2
+    xs: 4
+    sm: 8
+    md: 16
+    lg: 24
+    xl: 32
+    2xl: 48
+    3xl: 64
+    4xl: 80
+    5xl: 96
+
+  radii:
+    element: 4
+    control: 8
+    component: 12
+    container: 16
+    pill: 999
+
+  typography:
+    display:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "clamp(32px, 4.5vw, 56px)"
+      weight: 800
+      line_height: 1.15
+      letter_spacing: "-0.01em"
+    h1:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "clamp(24px, 3vw, 38px)"
+      weight: 700
+      line_height: 1.25
+    h2:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "clamp(20px, 2.5vw, 28px)"
+      weight: 600
+      line_height: 1.3
+    h3:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "17px"
+      weight: 600
+      line_height: 1.4
+    body:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "15px"
+      weight: 400
+      line_height: 1.6
+    body_sm:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "13px"
+      weight: 400
+      line_height: 1.5
+    caption:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "11px"
+      weight: 500
+      line_height: 1.4
+      letter_spacing: "0.02em"
+    label:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "12px"
+      weight: 700
+      line_height: 1.3
+      letter_spacing: "0.03em"
+      text_transform: "uppercase"
+    map_label:
+      family: "'Nunito', 'Quicksand', sans-serif"
+      size: "14px"
+      weight: 600
+      line_height: 1.2
+
+  elevation:
+    strategy: "subtle"
+    levels:
+      0: "none"
+      1: "0 2px 8px rgba(93, 173, 226, 0.12), 0 1px 2px rgba(0,0,0,0.04)"
+      2: "0 4px 16px rgba(93, 173, 226, 0.15), 0 2px 4px rgba(0,0,0,0.06)"
+
+  motion:
+    personality: "playful"
+    easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
+    duration_fast: "200ms"
+    duration_normal: "300ms"
+    duration_slow: "500ms"
+
+  hero_stage:
+    preset: null
+    observed_style:
+      description: "Warm gradient sky transitioning from ocean blue (#85C1E9) to apricot (#F8C471). Foreground features low-poly isometric land masses in soft green, with scattered buildings, trees, and dotted route paths. A single landmark (lighthouse, compass, or hot air balloon) acts as the focal subject."
+      where_used: ["hero", "map header", "section openers"]
+    background:
+      medium: "gradient"
+      color_mode: "dual-tone"
+      saturation: "muted"
+      light_source: "top-left"
+      falloff: "radial"
+      vignette: "off"
+      texture: "clean"
+      motion: "drift"
+      intensity: "subtle"
+      safe_zone: "edge-only"
+      color_palette: ["#7FB3D8", "#A3E4C1", "#F5A623", "#F9E79F", "#FFFFFF"]
+    hero:
+      subject: "composition"
+      placement: "center"
+      scale: 0.6
+    relation:
+      type: "flat"
+      bleed: 0
+    disclaimer: "Hero uses CSS gradient sky with SVG isometric composition. Replace with custom 2.5D illustrations for production."
+
+  iconography:
+    observed_style:
+      description: "Custom hand-drawn style icons with rounded strokes. Friendly, slightly irregular forms. Outline + occasional fill for emphasis."
+      stroke_weight: "regular"
+      corner_treatment: "fully-round"
+      fill_style: "mixed"
+      form_language: "hand-drawn"
+      visual_density: "balanced"
+    fallback_kit:
+      name: "Phosphor"
+      weight: "regular"
+      match_score: "medium"
+      match_reasoning: "Phosphor's rounded terminals and balanced density are the closest match among free kits, but no open kit fully reproduces hand-drawn irregularity. Phosphor beats Feather Icons for its broader glyph set and consistent stroke weight."
+      cdn: "https://unpkg.com/@phosphor-icons/web@2/src/regular/style.css"
+      icon_class_prefix: "ph ph-"
+    disclaimer: "Icons use Phosphor as a fallback. Replace with custom hand-drawn icons for production."
+
+components:
+  button_primary:
+    source: "derived"
+    background: "{ocean.400}"
+    color: "#FFFFFF"
+    padding: "12px 28px"
+    radius: "{radii.pill}"
+    font_family: "'Nunito', sans-serif"
+    font_size: "15px"
+    font_weight: 700
+    border: "none"
+    elevation: 1
+    hover:
+      background: "{ocean.500}"
+      elevation: 2
+
+  button_secondary:
+    source: "derived"
+    background: "{surface1}"
+    color: "{ocean.400}"
+    padding: "12px 28px"
+    radius: "{radii.pill}"
+    font_family: "'Nunito', sans-serif"
+    font_size: "15px"
+    font_weight: 600
+    border: "2px solid {ocean.300}"
+    hover:
+      border_color: "{ocean.400}"
+      background: "{ocean.50}"
+
+  button_ghost:
+    source: "derived"
+    background: "transparent"
+    color: "{ocean.400}"
+    padding: "8px 16px"
+    radius: "{radii.pill}"
+    font_family: "'Nunito', sans-serif"
+    font_size: "14px"
+    font_weight: 600
+    border: "none"
+    hover:
+      background: "{ocean.50}"
+
+  card:
+    source: "derived"
+    background: "{surface1}"
+    radius: "{radii.container}"
+    padding: "24px"
+    border: "none"
+    elevation: 1
+    hover_elevation: 2
+
+  card_highlight:
+    source: "derived"
+    background: "{surface1}"
+    radius: "{radii.container}"
+    padding: "24px"
+    border: "2px solid {accent_1}"
+    elevation: 1
+
+  input:
+    source: "derived"
+    background: "{surface1}"
+    color: "{text1}"
+    radius: "{radii.pill}"
+    padding: "12px 20px"
+    border: "2px solid {border}"
+    font_family: "'Nunito', sans-serif"
+    font_size: "15px"
+    font_weight: 400
+    placeholder_color: "{text4}"
+    focus:
+      border_color: "{ocean.300}"
+
+  map_card:
+    source: "derived"
+    description: "A card that displays map/isometric content. Features rounded corners, soft shadow, and an optional subtle color border for different terrain types (ocean/land/accent)."
+    background: "{surface1}"
+    radius: "{radii.container}"
+    padding: "0"
+    overflow: "hidden"
+    border: "none"
+    elevation: 1
+
+  tag:
+    source: "derived"
+    background: "{ocean.50}"
+    color: "{ocean.400}"
+    radius: "{radii.pill}"
+    padding: "4px 14px"
+    font_family: "'Nunito', sans-serif"
+    font_size: "12px"
+    font_weight: 600
+
+  tag_land:
+    source: "derived"
+    background: "{land.50}"
+    color: "{land.500}"
+    radius: "{radii.pill}"
+    padding: "4px 14px"
+    font_family: "'Nunito', sans-serif"
+    font_size: "12px"
+    font_weight: 600
+
+  tag_warm:
+    source: "derived"
+    background: "{apricot.50}"
+    color: "#7E5109"
+    radius: "{radii.pill}"
+    padding: "4px 14px"
+    font_family: "'Nunito', sans-serif"
+    font_size: "12px"
+    font_weight: 600
+
+  divider:
+    source: "derived"
+    style: "dashed"
+    color: "{route}"
+    size: "1.5px"
+
+app_screen:
+  archetype: "dashboard"
+  frame: "browser"
+  frame_params:
+    url: "wander.map/journeys"
+    title: "Wander — My Journeys"
+  content_seed: "Travel journey dashboard showing visited destinations on an isometric map, with route lines, POI markers, and photo cards"
+  required_tokens_checklist:
+    - "background, surface1, surface2, surface3, border, border_visible"
+    - "text1, text2, text3, text4"
+    - "ocean, land, accent_1, accent_2, accent_3, route"
+    - "all typography scale tokens"
+    - "all spacing tokens used in components"

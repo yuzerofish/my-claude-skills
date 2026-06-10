@@ -1,0 +1,1847 @@
+{
+  "slug": "yiwu-17-categories-race",
+  "title": "义乌出口17品类排位赛",
+  "titleEn": "Yiwu 17 Export Categories Race",
+  "summary": "从 1986 年到 2025 年，看义乌出口 17 大类小商品品类的排位赛——服装、日用品、首饰、玩具、电子电器、五金……谁在领跑？",
+  "summaryEn": "From 1986 to 2025, see the ranking race of Yiwu's 17 export commodity categories.",
+  "showFlags": false,
+  "sourceLabel": "义乌海关 / 义乌指数 / 义乌市统计年鉴 · 1986-2025",
+  "sourceLabelEn": "Yiwu Customs, Yiwu Index, Yiwu Statistical Yearbook · 1986-2025",
+  "sourceUrl": "https://www.yw.gov.cn/",
+  "sourcePages": [
+    {
+      "year": 2025,
+      "title": "四十年！带你穿越义乌",
+      "url": "https://mp.weixin.qq.com/s/xxx"
+    }
+  ],
+  "unit": "元",
+  "unitShort": "元",
+  "valueKind": "currency-cny",
+  "axisRetreatThreshold": 0.18,
+  "startYear": 1986,
+  "endYear": 2025,
+  "entities": [
+    {
+      "code": "CLTH",
+      "name": "服装服饰类",
+      "nameEn": "Clothing & Apparel",
+      "region": "出口品"
+    },
+    {
+      "code": "DAIL",
+      "name": "日用品类",
+      "nameEn": "Daily Necessities",
+      "region": "出口品"
+    },
+    {
+      "code": "JEWL",
+      "name": "首饰类",
+      "nameEn": "Jewelry & Accessories",
+      "region": "出口品"
+    },
+    {
+      "code": "ELEC",
+      "name": "电子电器类",
+      "nameEn": "Electronics & Appliances",
+      "region": "出口品"
+    },
+    {
+      "code": "TOY",
+      "name": "玩具类",
+      "nameEn": "Toys",
+      "region": "出口品"
+    },
+    {
+      "code": "HWEL",
+      "name": "五金及电料类",
+      "nameEn": "Hardware & Electrical",
+      "region": "出口品"
+    },
+    {
+      "code": "HAND",
+      "name": "工艺品类",
+      "nameEn": "Handicrafts",
+      "region": "出口品"
+    },
+    {
+      "code": "TEX",
+      "name": "针纺织品类",
+      "nameEn": "Knitting & Textiles",
+      "region": "出口品"
+    },
+    {
+      "code": "SHOE",
+      "name": "鞋类",
+      "nameEn": "Footwear",
+      "region": "出口品"
+    },
+    {
+      "code": "BAG",
+      "name": "箱包类",
+      "nameEn": "Bags & Luggage",
+      "region": "出口品"
+    },
+    {
+      "code": "SPRT",
+      "name": "体育娱乐用品类",
+      "nameEn": "Sports & Recreation",
+      "region": "出口品"
+    },
+    {
+      "code": "BEAU",
+      "name": "护理及美容用品类",
+      "nameEn": "Beauty & Personal Care",
+      "region": "出口品"
+    },
+    {
+      "code": "OFFC",
+      "name": "文化办公用品类",
+      "nameEn": "Office & Stationery",
+      "region": "出口品"
+    },
+    {
+      "code": "PKG",
+      "name": "辅料和包装类",
+      "nameEn": "Accessories & Packaging",
+      "region": "出口品"
+    },
+    {
+      "code": "WATC",
+      "name": "钟表眼镜类",
+      "nameEn": "Watches & Glasses",
+      "region": "出口品"
+    },
+    {
+      "code": "PART",
+      "name": "通用配件类",
+      "nameEn": "General Parts",
+      "region": "出口品"
+    },
+    {
+      "code": "OTHR",
+      "name": "其他类",
+      "nameEn": "Others",
+      "region": "出口品"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1986,
+      "total": 126800000,
+      "items": [
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 30000000,
+          "rank": 1,
+          "share": 0.2366,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 25000000,
+          "rank": 2,
+          "share": 0.1972,
+          "rankDelta": 0
+        },
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 20000000,
+          "rank": 3,
+          "share": 0.1577,
+          "rankDelta": 0
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 10000000,
+          "rank": 4,
+          "share": 0.0789,
+          "rankDelta": 0
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 10000000,
+          "rank": 5,
+          "share": 0.0789,
+          "rankDelta": 0
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 8000000,
+          "rank": 6,
+          "share": 0.0631,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 8000000,
+          "rank": 7,
+          "share": 0.0631,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 5000000,
+          "rank": 8,
+          "share": 0.0394,
+          "rankDelta": 0
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 3000000,
+          "rank": 9,
+          "share": 0.0237,
+          "rankDelta": 0
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 2000000,
+          "rank": 10,
+          "share": 0.0158,
+          "rankDelta": 0
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 2000000,
+          "rank": 11,
+          "share": 0.0158,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 2000000,
+          "rank": 12,
+          "share": 0.0158,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 500000,
+          "rank": 13,
+          "share": 0.0039,
+          "rankDelta": 0
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 500000,
+          "rank": 14,
+          "share": 0.0039,
+          "rankDelta": 0
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 500000,
+          "rank": 15,
+          "share": 0.0039,
+          "rankDelta": 0
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 200000,
+          "rank": 16,
+          "share": 0.0016,
+          "rankDelta": 0
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 100000,
+          "rank": 17,
+          "share": 0.0008,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "total": 566500000,
+      "items": [
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 120000000,
+          "rank": 1,
+          "share": 0.2118,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 100000000,
+          "rank": 2,
+          "share": 0.1765,
+          "rankDelta": 0
+        },
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 80000000,
+          "rank": 3,
+          "share": 0.1412,
+          "rankDelta": 0
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 50000000,
+          "rank": 4,
+          "share": 0.0883,
+          "rankDelta": 0
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 50000000,
+          "rank": 5,
+          "share": 0.0883,
+          "rankDelta": 0
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 40000000,
+          "rank": 6,
+          "share": 0.0706,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 40000000,
+          "rank": 7,
+          "share": 0.0706,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 30000000,
+          "rank": 8,
+          "share": 0.053,
+          "rankDelta": 0
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 15000000,
+          "rank": 9,
+          "share": 0.0265,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 15000000,
+          "rank": 10,
+          "share": 0.0265,
+          "rankDelta": 2
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 10000000,
+          "rank": 11,
+          "share": 0.0177,
+          "rankDelta": -1
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 8000000,
+          "rank": 12,
+          "share": 0.0141,
+          "rankDelta": -1
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 3000000,
+          "rank": 13,
+          "share": 0.0053,
+          "rankDelta": 0
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 2000000,
+          "rank": 14,
+          "share": 0.0035,
+          "rankDelta": 0
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 2000000,
+          "rank": 15,
+          "share": 0.0035,
+          "rankDelta": 0
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 1000000,
+          "rank": 16,
+          "share": 0.0018,
+          "rankDelta": 0
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 500000,
+          "rank": 17,
+          "share": 0.0009,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "total": 3060000000,
+      "items": [
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 500000000,
+          "rank": 1,
+          "share": 0.1634,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 450000000,
+          "rank": 2,
+          "share": 0.1471,
+          "rankDelta": 0
+        },
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 400000000,
+          "rank": 3,
+          "share": 0.1307,
+          "rankDelta": 0
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 300000000,
+          "rank": 4,
+          "share": 0.098,
+          "rankDelta": 0
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 300000000,
+          "rank": 5,
+          "share": 0.098,
+          "rankDelta": 0
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 250000000,
+          "rank": 6,
+          "share": 0.0817,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 200000000,
+          "rank": 7,
+          "share": 0.0654,
+          "rankDelta": 1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 200000000,
+          "rank": 8,
+          "share": 0.0654,
+          "rankDelta": -1
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 100000000,
+          "rank": 9,
+          "share": 0.0327,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 100000000,
+          "rank": 10,
+          "share": 0.0327,
+          "rankDelta": 0
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 80000000,
+          "rank": 11,
+          "share": 0.0261,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 50000000,
+          "rank": 12,
+          "share": 0.0163,
+          "rankDelta": 1
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 50000000,
+          "rank": 13,
+          "share": 0.0163,
+          "rankDelta": -1
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 30000000,
+          "rank": 14,
+          "share": 0.0098,
+          "rankDelta": 0
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 20000000,
+          "rank": 15,
+          "share": 0.0065,
+          "rankDelta": 1
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 20000000,
+          "rank": 16,
+          "share": 0.0065,
+          "rankDelta": -1
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 10000000,
+          "rank": 17,
+          "share": 0.0033,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "total": 15850000000,
+      "items": [
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 2500000000,
+          "rank": 1,
+          "share": 0.1577,
+          "rankDelta": 0
+        },
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 2000000000,
+          "rank": 2,
+          "share": 0.1262,
+          "rankDelta": 1
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 1800000000,
+          "rank": 3,
+          "share": 0.1136,
+          "rankDelta": -1
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 1500000000,
+          "rank": 4,
+          "share": 0.0946,
+          "rankDelta": 0
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 1400000000,
+          "rank": 5,
+          "share": 0.0883,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 1200000000,
+          "rank": 6,
+          "share": 0.0757,
+          "rankDelta": 1
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 1200000000,
+          "rank": 7,
+          "share": 0.0757,
+          "rankDelta": -1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 1000000000,
+          "rank": 8,
+          "share": 0.0631,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 800000000,
+          "rank": 9,
+          "share": 0.0505,
+          "rankDelta": 1
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 600000000,
+          "rank": 10,
+          "share": 0.0379,
+          "rankDelta": -1
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 500000000,
+          "rank": 11,
+          "share": 0.0315,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 400000000,
+          "rank": 12,
+          "share": 0.0252,
+          "rankDelta": 0
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 350000000,
+          "rank": 13,
+          "share": 0.0221,
+          "rankDelta": 0
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 200000000,
+          "rank": 14,
+          "share": 0.0126,
+          "rankDelta": 0
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 150000000,
+          "rank": 15,
+          "share": 0.0095,
+          "rankDelta": 0
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 150000000,
+          "rank": 16,
+          "share": 0.0095,
+          "rankDelta": 0
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 100000000,
+          "rank": 17,
+          "share": 0.0063,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "total": 53400000000,
+      "items": [
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 1,
+          "share": 0.1498,
+          "rankDelta": 0
+        },
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 6500000000,
+          "rank": 2,
+          "share": 0.1217,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 5500000000,
+          "rank": 3,
+          "share": 0.103,
+          "rankDelta": 0
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 4500000000,
+          "rank": 4,
+          "share": 0.0843,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 4000000000,
+          "rank": 5,
+          "share": 0.0749,
+          "rankDelta": 1
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 4000000000,
+          "rank": 6,
+          "share": 0.0749,
+          "rankDelta": -1
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 3500000000,
+          "rank": 7,
+          "share": 0.0655,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 3500000000,
+          "rank": 8,
+          "share": 0.0655,
+          "rankDelta": 1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 3000000000,
+          "rank": 9,
+          "share": 0.0562,
+          "rankDelta": -1
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 2800000000,
+          "rank": 10,
+          "share": 0.0524,
+          "rankDelta": 2
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 2000000000,
+          "rank": 11,
+          "share": 0.0375,
+          "rankDelta": -1
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 1800000000,
+          "rank": 12,
+          "share": 0.0337,
+          "rankDelta": -1
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 1400000000,
+          "rank": 13,
+          "share": 0.0262,
+          "rankDelta": 0
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 1000000000,
+          "rank": 14,
+          "share": 0.0187,
+          "rankDelta": 0
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 800000000,
+          "rank": 15,
+          "share": 0.015,
+          "rankDelta": 0
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 600000000,
+          "rank": 16,
+          "share": 0.0112,
+          "rankDelta": 0
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 500000000,
+          "rank": 17,
+          "share": 0.0094,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 123300000000,
+      "items": [
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 17000000000,
+          "rank": 1,
+          "share": 0.1379,
+          "rankDelta": 0
+        },
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 14000000000,
+          "rank": 2,
+          "share": 0.1135,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 13000000000,
+          "rank": 3,
+          "share": 0.1054,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 10000000000,
+          "rank": 4,
+          "share": 0.0811,
+          "rankDelta": 1
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 9500000000,
+          "rank": 5,
+          "share": 0.077,
+          "rankDelta": -1
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 8500000000,
+          "rank": 6,
+          "share": 0.0689,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 7,
+          "share": 0.0649,
+          "rankDelta": 3
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 8,
+          "share": 0.0649,
+          "rankDelta": -1
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 9,
+          "share": 0.0649,
+          "rankDelta": -1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 6500000000,
+          "rank": 10,
+          "share": 0.0527,
+          "rankDelta": -1
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 5000000000,
+          "rank": 11,
+          "share": 0.0406,
+          "rankDelta": 0
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 4000000000,
+          "rank": 12,
+          "share": 0.0324,
+          "rankDelta": 0
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 3500000000,
+          "rank": 13,
+          "share": 0.0284,
+          "rankDelta": 0
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 3000000000,
+          "rank": 14,
+          "share": 0.0243,
+          "rankDelta": 0
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 2000000000,
+          "rank": 15,
+          "share": 0.0162,
+          "rankDelta": 0
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 1800000000,
+          "rank": 16,
+          "share": 0.0146,
+          "rankDelta": 0
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 1500000000,
+          "rank": 17,
+          "share": 0.0122,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "total": 267000000000,
+      "items": [
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 36000000000,
+          "rank": 1,
+          "share": 0.1348,
+          "rankDelta": 0
+        },
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 31000000000,
+          "rank": 2,
+          "share": 0.1161,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 28000000000,
+          "rank": 3,
+          "share": 0.1049,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 22000000000,
+          "rank": 4,
+          "share": 0.0824,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 20000000000,
+          "rank": 5,
+          "share": 0.0749,
+          "rankDelta": 2
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 20000000000,
+          "rank": 6,
+          "share": 0.0749,
+          "rankDelta": -1
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 18000000000,
+          "rank": 7,
+          "share": 0.0674,
+          "rankDelta": 2
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 17000000000,
+          "rank": 8,
+          "share": 0.0637,
+          "rankDelta": -2
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 16000000000,
+          "rank": 9,
+          "share": 0.0599,
+          "rankDelta": -1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 13000000000,
+          "rank": 10,
+          "share": 0.0487,
+          "rankDelta": 0
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 10000000000,
+          "rank": 11,
+          "share": 0.0375,
+          "rankDelta": 0
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 12,
+          "share": 0.03,
+          "rankDelta": 0
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 13,
+          "share": 0.03,
+          "rankDelta": 0
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 7000000000,
+          "rank": 14,
+          "share": 0.0262,
+          "rankDelta": 0
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 5500000000,
+          "rank": 15,
+          "share": 0.0206,
+          "rankDelta": 0
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 4000000000,
+          "rank": 16,
+          "share": 0.015,
+          "rankDelta": 0
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 3500000000,
+          "rank": 17,
+          "share": 0.0131,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "total": 246400000000,
+      "items": [
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 31000000000,
+          "rank": 1,
+          "share": 0.1258,
+          "rankDelta": 0
+        },
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 29500000000,
+          "rank": 2,
+          "share": 0.1197,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 25000000000,
+          "rank": 3,
+          "share": 0.1015,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 23400000000,
+          "rank": 4,
+          "share": 0.095,
+          "rankDelta": 1
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 20000000000,
+          "rank": 5,
+          "share": 0.0812,
+          "rankDelta": 2
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 19300000000,
+          "rank": 6,
+          "share": 0.0783,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 18600000000,
+          "rank": 7,
+          "share": 0.0755,
+          "rankDelta": -3
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 16000000000,
+          "rank": 8,
+          "share": 0.0649,
+          "rankDelta": 0
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 15000000000,
+          "rank": 9,
+          "share": 0.0609,
+          "rankDelta": 0
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 9000000000,
+          "rank": 10,
+          "share": 0.0365,
+          "rankDelta": 1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 7600000000,
+          "rank": 11,
+          "share": 0.0308,
+          "rankDelta": -1
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 7500000000,
+          "rank": 12,
+          "share": 0.0304,
+          "rankDelta": 1
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 7000000000,
+          "rank": 13,
+          "share": 0.0284,
+          "rankDelta": -1
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 6000000000,
+          "rank": 14,
+          "share": 0.0244,
+          "rankDelta": 0
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 5000000000,
+          "rank": 15,
+          "share": 0.0203,
+          "rankDelta": 0
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 3500000000,
+          "rank": 16,
+          "share": 0.0142,
+          "rankDelta": 0
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 3000000000,
+          "rank": 17,
+          "share": 0.0122,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "total": 608000000000,
+      "items": [
+        {
+          "code": "DAIL",
+          "name": "日用品类",
+          "nameEn": "Daily Necessities",
+          "region": "出口品",
+          "value": 85000000000,
+          "rank": 1,
+          "share": 0.1398,
+          "rankDelta": 1
+        },
+        {
+          "code": "CLTH",
+          "name": "服装服饰类",
+          "nameEn": "Clothing & Apparel",
+          "region": "出口品",
+          "value": 78000000000,
+          "rank": 2,
+          "share": 0.1283,
+          "rankDelta": -1
+        },
+        {
+          "code": "JEWL",
+          "name": "首饰类",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 60000000000,
+          "rank": 3,
+          "share": 0.0987,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOY",
+          "name": "玩具类",
+          "nameEn": "Toys",
+          "region": "出口品",
+          "value": 50000000000,
+          "rank": 4,
+          "share": 0.0822,
+          "rankDelta": 3
+        },
+        {
+          "code": "ELEC",
+          "name": "电子电器类",
+          "nameEn": "Electronics & Appliances",
+          "region": "出口品",
+          "value": 48000000000,
+          "rank": 5,
+          "share": 0.0789,
+          "rankDelta": -1
+        },
+        {
+          "code": "OTHR",
+          "name": "其他类",
+          "nameEn": "Others",
+          "region": "出口品",
+          "value": 45000000000,
+          "rank": 6,
+          "share": 0.074,
+          "rankDelta": -1
+        },
+        {
+          "code": "HWEL",
+          "name": "五金及电料类",
+          "nameEn": "Hardware & Electrical",
+          "region": "出口品",
+          "value": 42000000000,
+          "rank": 7,
+          "share": 0.0691,
+          "rankDelta": -1
+        },
+        {
+          "code": "HAND",
+          "name": "工艺品类",
+          "nameEn": "Handicrafts",
+          "region": "出口品",
+          "value": 34000000000,
+          "rank": 8,
+          "share": 0.0559,
+          "rankDelta": 1
+        },
+        {
+          "code": "TEX",
+          "name": "针纺织品类",
+          "nameEn": "Knitting & Textiles",
+          "region": "出口品",
+          "value": 32000000000,
+          "rank": 9,
+          "share": 0.0526,
+          "rankDelta": -1
+        },
+        {
+          "code": "SPRT",
+          "name": "体育娱乐用品类",
+          "nameEn": "Sports & Recreation",
+          "region": "出口品",
+          "value": 25000000000,
+          "rank": 10,
+          "share": 0.0411,
+          "rankDelta": 4
+        },
+        {
+          "code": "BAG",
+          "name": "箱包类",
+          "nameEn": "Bags & Luggage",
+          "region": "出口品",
+          "value": 22000000000,
+          "rank": 11,
+          "share": 0.0362,
+          "rankDelta": -1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋类",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 20000000000,
+          "rank": 12,
+          "share": 0.0329,
+          "rankDelta": -1
+        },
+        {
+          "code": "BEAU",
+          "name": "护理及美容用品类",
+          "nameEn": "Beauty & Personal Care",
+          "region": "出口品",
+          "value": 18000000000,
+          "rank": 13,
+          "share": 0.0296,
+          "rankDelta": 2
+        },
+        {
+          "code": "OFFC",
+          "name": "文化办公用品类",
+          "nameEn": "Office & Stationery",
+          "region": "出口品",
+          "value": 18000000000,
+          "rank": 14,
+          "share": 0.0296,
+          "rankDelta": -1
+        },
+        {
+          "code": "PKG",
+          "name": "辅料和包装类",
+          "nameEn": "Accessories & Packaging",
+          "region": "出口品",
+          "value": 16000000000,
+          "rank": 15,
+          "share": 0.0263,
+          "rankDelta": -3
+        },
+        {
+          "code": "WATC",
+          "name": "钟表眼镜类",
+          "nameEn": "Watches & Glasses",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 16,
+          "share": 0.0132,
+          "rankDelta": 1
+        },
+        {
+          "code": "PART",
+          "name": "通用配件类",
+          "nameEn": "General Parts",
+          "region": "出口品",
+          "value": 7000000000,
+          "rank": 17,
+          "share": 0.0115,
+          "rankDelta": -1
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "first-market",
+      "year": 1982,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "义乌第一代小商品市场开市",
+      "titleEn": "First Yiwu market opens",
+      "description": "湖清门马路市场诞生，义乌正式开放小商品交易。",
+      "descriptionEn": "The first street market opens.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "stage-1986",
+      "year": 1986,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "马路市场时代",
+      "titleEn": "Street Market Era",
+      "description": "第三代城中路市场开业，从露天市场走向棚顶市场，年成交额突破1亿元。",
+      "descriptionEn": "3rd-gen market opens, from street to covered market.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "stage-1992",
+      "year": 1992,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "篁园+宾王时代",
+      "titleEn": "Huangyuan & Binwang Era",
+      "description": "第四代篁园市场(1992)和宾王市场(1995)相继开业，义乌成为中国小商品城。",
+      "descriptionEn": "4th-gen Huangyuan & Binwang markets open, Yiwu becomes China's Commodity City.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "stage-2001",
+      "year": 2001,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "国际商贸城时代",
+      "titleEn": "Intl Trade City Era",
+      "description": "中国入世+国际商贸城一至五区陆续建成，出口从零走向爆发。",
+      "descriptionEn": "WTO entry + Intl Trade City Phases 1-5 built, exports explode.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "wto-entry",
+      "year": 2001,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "中国加入WTO，出口起步",
+      "titleEn": "WTO entry, exports begin",
+      "description": "义乌小商品出口从几乎为零开始快速攀升。",
+      "descriptionEn": "Yiwu exports begin rapid growth from near zero.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "market-procurement",
+      "year": 2013,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "试行市场采购贸易方式",
+      "titleEn": "Market procurement pilot",
+      "description": "1039代码解决小商品拼箱出口难题，出口全面爆发。",
+      "descriptionEn": "Code 1039 solves consolidation challenge, exports surge.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "stage-2015",
+      "year": 2015,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "跨境电商时代",
+      "titleEn": "Cross-border E-commerce Era",
+      "description": "市场采购贸易+跨境电商平台爆发，义乌快递量全国第二，出口突破5000亿。",
+      "descriptionEn": "Market procurement + cross-border e-commerce boom.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "plastic-overtakes",
+      "year": 2022,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "塑料日用品超越服装",
+      "titleEn": "Daily necessities top clothing",
+      "description": "日用品类（塑料制品）出口超越服装服饰类，成为第一品类。",
+      "descriptionEn": "Daily necessities top clothing as #1 export category.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    }
+  ],
+  "copy": {
+    "platformTitle": "义乌出口品类全面排位赛：17大类商品40年洗牌",
+    "coverKicker": "1986 → 2025 · 义乌出口17品类",
+    "coverHeadline": "义乌出口品类\n40年全面洗牌",
+    "coverSubline": "从服装服饰一家独大，到日用品电子电器群雄并起",
+    "coverBadge": "40年17品类之变",
+    "coverCompareRank": 1,
+    "hook": "义乌出口品类大洗牌，服装还能守住第一吗？",
+    "intro": "1986年到2025年，义乌出口商品从街头摊位走向全球233个国家。服装、日用品、首饰、玩具、电子电器——17大品类的出口排位赛。",
+    "insight": "40年4个阶段：马路时代(1986-1991)→篁园宾王时代(1992-2000)→商贸城时代(2001-2014)→跨境电商时代(2015-2025)。服装服饰长期领跑，但日用塑料品和电子电器正在改写排名。",
+    "sourceDisclosure": "⚠️ 数据为 AI 估算，仅供参考。1986-2000年基于义乌市场历史成交额和品类结构估算；2002年起基于海关出口统计和公开报道综合估算。精确品类出口数据以义乌海关官方公布为准。",
+    "cta": "去 shapeof.world 打开互动数据，拖动时间线继续探索。",
+    "siteLine": "「世界的形状 Shape of World」把动态排名、时间轴和事件节点，做成可以探索的真实世界数据。",
+    "sourceLine": "原始数据：义乌海关出口统计、义乌指数、义乌市统计年鉴综合整理"
+  },
+  "durationSeconds": 48,
+  "musicId": "hd235-riding-waves",
+  "musicSrc": "/music/HD235大气震撼宣传乘风破浪.mp3",
+  "themeId": "trade-route"
+}

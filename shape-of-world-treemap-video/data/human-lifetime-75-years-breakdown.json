@@ -1,0 +1,63 @@
+{
+  "slug": "human-lifetime-75-years-breakdown",
+  "title": "人的一生75年时间都去哪了",
+  "titleEn": "Where Your 75 Years of Life Go",
+  "summary": "一个普通人75年的人生时间分配，从睡觉、工作、刷手机到真正开心的时光",
+  "sourceLabel": "AI 估算 / 生活时间统计",
+  "sourceUrl": "https://shapeof.world",
+  "valueKind": "count",
+  "unit": "年",
+  "unitShort": "年",
+  "total": 75,
+  "totalDisplay": "75年人生",
+  "tree": {
+    "name": "人的一生75年",
+    "description": "平均寿命75年的时间分配，看看你的时间都去哪了",
+    "children": [
+      {
+        "name": "基本生理需求",
+        "nameEn": "Basic Needs",
+        "value": 32.5,
+        "children": [
+          {"name": "睡觉", "nameEn": "Sleep", "value": 25, "description": "每天约8小时，一生1/3在睡觉"},
+          {"name": "吃饭", "nameEn": "Eating", "value": 4, "description": "每天约2小时用于吃饭和准备食物"},
+          {"name": "生病不适", "nameEn": "Being Sick", "value": 2, "description": "感冒、慢性病、术后恢复等"},
+          {"name": "上厕所", "nameEn": "Bathroom", "value": 1.5, "description": "每天约12分钟，累计起来很可观"}
+        ]
+      },
+      {
+        "name": "工作与通勤",
+        "nameEn": "Work & Commute",
+        "value": 13,
+        "children": [
+          {"name": "工作", "nameEn": "Working", "value": 10, "description": "从22岁到60岁，扣除假期约10年在工作"},
+          {"name": "通勤", "nameEn": "Commuting", "value": 3, "description": "上下班路上，大城市可能更多"}
+        ]
+      },
+      {
+        "name": "数字与娱乐",
+        "nameEn": "Digital & Leisure",
+        "value": 12,
+        "children": [
+          {"name": "刷手机", "nameEn": "Phone Scrolling", "value": 6, "description": "每天约4-5小时，智能手机普及后急剧增加"},
+          {"name": "发呆无所事事", "nameEn": "Zoning Out", "value": 3, "description": "走神、等待、无目的消磨的时间"},
+          {"name": "真正开心", "nameEn": "Truly Happy", "value": 3, "description": "真正感到幸福快乐的时刻，比你想象的少得多"}
+        ]
+      },
+      {
+        "name": "其他",
+        "nameEn": "Other",
+        "value": 17.5,
+        "children": [
+          {"name": "其他零碎", "nameEn": "Miscellaneous", "value": 16.5, "description": "家务、购物、社交、娱乐等零碎活动"},
+          {"name": "等红灯排队", "nameEn": "Waiting", "value": 1, "description": "交通灯、银行、医院、超市排队"}
+        ]
+      }
+    ]
+  },
+  "insights": [
+    {"title": "你睡了整整25年", "detail": "占人生的三分之一，比工作+通勤加起来还多一倍"},
+    {"title": "真正开心只有3年", "detail": "75年里只有3年真正感到快乐，仅占人生的4%"},
+    {"title": "刷手机6年超过通勤", "detail": "智能手机普及后，刷手机时间（6年）已远超通勤（3年）"}
+  ]
+}

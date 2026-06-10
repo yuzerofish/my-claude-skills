@@ -1,0 +1,1092 @@
+{
+  "slug": "china-city-taxi-cost-race",
+  "title": "中国13大城市打车全程费用排位赛",
+  "titleEn": "China City Taxi Cost Race",
+  "summary": "从1km起步价到100km长途，看中国13个大城市的打车费用排名如何被起步价、公里单价和空驶费起征点三个因素重塑。",
+  "summaryEn": "From 1km starting fare to 100km long trip, watch how starting fare, per-km rate, and empty-return surcharge thresholds reshape rankings across 13 major Chinese cities.",
+  "sourceLabel": "各市发改委/交通局出租车运价标准（2024-2025年）",
+  "sourceUrl": "",
+  "sourceNote": "打车费用按各城市出租车日间标准计算：含起步价、里程费、空驶返程费（超起步距离后加收50%）。乌鲁木齐起步价10元，每公里仅1.3元为全国最低之一。长春15-30km空驶加50%、30km+加75%为全国最高之一。",
+  "sourcePages": [],
+  "unit": "元",
+  "unitShort": "¥",
+  "valueKind": "currency-cny",
+  "timeLabel": "出行距离",
+  "timeLabelEn": "Trip Distance",
+  "timeValueSuffix": "km",
+  "axisRetreatThreshold": 0.03,
+  "showFlags": false,
+  "startYear": 1,
+  "endYear": 100,
+  "entities": [
+    {
+      "code": "CTU",
+      "iso2": "CN",
+      "name": "成都",
+      "nameEn": "成都",
+      "region": "西南"
+    },
+    {
+      "code": "CGQ",
+      "iso2": "CN",
+      "name": "长春",
+      "nameEn": "长春",
+      "region": "东北"
+    },
+    {
+      "code": "SIA",
+      "iso2": "CN",
+      "name": "西安",
+      "nameEn": "西安",
+      "region": "西北"
+    },
+    {
+      "code": "WUH",
+      "iso2": "CN",
+      "name": "武汉",
+      "nameEn": "武汉",
+      "region": "华中"
+    },
+    {
+      "code": "CKG",
+      "iso2": "CN",
+      "name": "重庆",
+      "nameEn": "重庆",
+      "region": "西南"
+    },
+    {
+      "code": "SZX",
+      "iso2": "CN",
+      "name": "深圳",
+      "nameEn": "深圳",
+      "region": "华南"
+    },
+    {
+      "code": "URC",
+      "iso2": "CN",
+      "name": "乌鲁木齐",
+      "nameEn": "乌鲁木齐",
+      "region": "西北"
+    },
+    {
+      "code": "LHW",
+      "iso2": "CN",
+      "name": "兰州",
+      "nameEn": "兰州",
+      "region": "西北"
+    },
+    {
+      "code": "NKG",
+      "iso2": "CN",
+      "name": "南京",
+      "nameEn": "南京",
+      "region": "华东"
+    },
+    {
+      "code": "CAN",
+      "iso2": "CN",
+      "name": "广州",
+      "nameEn": "广州",
+      "region": "华南"
+    },
+    {
+      "code": "BJS",
+      "iso2": "CN",
+      "name": "北京",
+      "nameEn": "北京",
+      "region": "华北"
+    },
+    {
+      "code": "HGH",
+      "iso2": "CN",
+      "name": "杭州",
+      "nameEn": "杭州",
+      "region": "华东"
+    },
+    {
+      "code": "SHA",
+      "iso2": "CN",
+      "name": "上海",
+      "nameEn": "上海",
+      "region": "华东"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1,
+      "total": 139.5,
+      "items": [
+        {
+          "code": "CTU",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "成都",
+          "region": "西南",
+          "value": 8.0,
+          "rank": 1,
+          "share": 0.0573,
+          "rankDelta": 0
+        },
+        {
+          "code": "CGQ",
+          "iso2": "CN",
+          "name": "长春",
+          "nameEn": "长春",
+          "region": "东北",
+          "value": 8.0,
+          "rank": 2,
+          "share": 0.0573,
+          "rankDelta": 0
+        },
+        {
+          "code": "SIA",
+          "iso2": "CN",
+          "name": "西安",
+          "nameEn": "西安",
+          "region": "西北",
+          "value": 8.5,
+          "rank": 3,
+          "share": 0.0609,
+          "rankDelta": 0
+        },
+        {
+          "code": "WUH",
+          "iso2": "CN",
+          "name": "武汉",
+          "nameEn": "武汉",
+          "region": "华中",
+          "value": 10.0,
+          "rank": 4,
+          "share": 0.0717,
+          "rankDelta": 0
+        },
+        {
+          "code": "CKG",
+          "iso2": "CN",
+          "name": "重庆",
+          "nameEn": "重庆",
+          "region": "西南",
+          "value": 10.0,
+          "rank": 5,
+          "share": 0.0717,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZX",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "深圳",
+          "region": "华南",
+          "value": 10.0,
+          "rank": 6,
+          "share": 0.0717,
+          "rankDelta": 0
+        },
+        {
+          "code": "URC",
+          "iso2": "CN",
+          "name": "乌鲁木齐",
+          "nameEn": "乌鲁木齐",
+          "region": "西北",
+          "value": 10.0,
+          "rank": 7,
+          "share": 0.0717,
+          "rankDelta": 0
+        },
+        {
+          "code": "LHW",
+          "iso2": "CN",
+          "name": "兰州",
+          "nameEn": "兰州",
+          "region": "西北",
+          "value": 10.0,
+          "rank": 8,
+          "share": 0.0717,
+          "rankDelta": 0
+        },
+        {
+          "code": "NKG",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "南京",
+          "region": "华东",
+          "value": 11.0,
+          "rank": 9,
+          "share": 0.0789,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "广州",
+          "region": "华南",
+          "value": 12.0,
+          "rank": 10,
+          "share": 0.086,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJS",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "北京",
+          "region": "华北",
+          "value": 13.0,
+          "rank": 11,
+          "share": 0.0932,
+          "rankDelta": 0
+        },
+        {
+          "code": "HGH",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "杭州",
+          "region": "华东",
+          "value": 13.0,
+          "rank": 12,
+          "share": 0.0932,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHA",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "上海",
+          "region": "华东",
+          "value": 16.0,
+          "rank": 13,
+          "share": 0.1147,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 5,
+      "total": 201.0,
+      "items": [
+        {
+          "code": "SIA",
+          "iso2": "CN",
+          "name": "西安",
+          "nameEn": "西安",
+          "region": "西北",
+          "value": 12.5,
+          "rank": 1,
+          "share": 0.0622,
+          "rankDelta": 0
+        },
+        {
+          "code": "URC",
+          "iso2": "CN",
+          "name": "乌鲁木齐",
+          "nameEn": "乌鲁木齐",
+          "region": "西北",
+          "value": 12.6,
+          "rank": 2,
+          "share": 0.0627,
+          "rankDelta": 0
+        },
+        {
+          "code": "LHW",
+          "iso2": "CN",
+          "name": "兰州",
+          "nameEn": "兰州",
+          "region": "西北",
+          "value": 12.8,
+          "rank": 3,
+          "share": 0.0637,
+          "rankDelta": 0
+        },
+        {
+          "code": "CGQ",
+          "iso2": "CN",
+          "name": "长春",
+          "nameEn": "长春",
+          "region": "东北",
+          "value": 13.5,
+          "rank": 4,
+          "share": 0.0672,
+          "rankDelta": 0
+        },
+        {
+          "code": "WUH",
+          "iso2": "CN",
+          "name": "武汉",
+          "nameEn": "武汉",
+          "region": "华中",
+          "value": 13.6,
+          "rank": 5,
+          "share": 0.0677,
+          "rankDelta": 0
+        },
+        {
+          "code": "CTU",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "成都",
+          "region": "西南",
+          "value": 13.7,
+          "rank": 6,
+          "share": 0.0682,
+          "rankDelta": 0
+        },
+        {
+          "code": "CKG",
+          "iso2": "CN",
+          "name": "重庆",
+          "nameEn": "重庆",
+          "region": "西南",
+          "value": 14.0,
+          "rank": 7,
+          "share": 0.0697,
+          "rankDelta": 0
+        },
+        {
+          "code": "NKG",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "南京",
+          "region": "华东",
+          "value": 16.0,
+          "rank": 8,
+          "share": 0.0796,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "广州",
+          "region": "华南",
+          "value": 17.2,
+          "rank": 9,
+          "share": 0.0856,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJS",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "北京",
+          "region": "华北",
+          "value": 17.6,
+          "rank": 10,
+          "share": 0.0876,
+          "rankDelta": 0
+        },
+        {
+          "code": "HGH",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "杭州",
+          "region": "华东",
+          "value": 18.0,
+          "rank": 11,
+          "share": 0.0896,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZX",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "深圳",
+          "region": "华南",
+          "value": 18.1,
+          "rank": 12,
+          "share": 0.09,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHA",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "上海",
+          "region": "华东",
+          "value": 21.4,
+          "rank": 13,
+          "share": 0.1065,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 10,
+      "total": 340.5,
+      "items": [
+        {
+          "code": "URC",
+          "iso2": "CN",
+          "name": "乌鲁木齐",
+          "nameEn": "乌鲁木齐",
+          "region": "西北",
+          "value": 19.1,
+          "rank": 1,
+          "share": 0.0561,
+          "rankDelta": 0
+        },
+        {
+          "code": "LHW",
+          "iso2": "CN",
+          "name": "兰州",
+          "nameEn": "兰州",
+          "region": "西北",
+          "value": 19.8,
+          "rank": 2,
+          "share": 0.0581,
+          "rankDelta": 0
+        },
+        {
+          "code": "SIA",
+          "iso2": "CN",
+          "name": "西安",
+          "nameEn": "西安",
+          "region": "西北",
+          "value": 22.5,
+          "rank": 3,
+          "share": 0.0661,
+          "rankDelta": 0
+        },
+        {
+          "code": "WUH",
+          "iso2": "CN",
+          "name": "武汉",
+          "nameEn": "武汉",
+          "region": "华中",
+          "value": 22.6,
+          "rank": 4,
+          "share": 0.0664,
+          "rankDelta": 0
+        },
+        {
+          "code": "CTU",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "成都",
+          "region": "西南",
+          "value": 23.2,
+          "rank": 5,
+          "share": 0.0681,
+          "rankDelta": 0
+        },
+        {
+          "code": "CKG",
+          "iso2": "CN",
+          "name": "重庆",
+          "nameEn": "重庆",
+          "region": "西南",
+          "value": 24.0,
+          "rank": 6,
+          "share": 0.0705,
+          "rankDelta": 0
+        },
+        {
+          "code": "CGQ",
+          "iso2": "CN",
+          "name": "长春",
+          "nameEn": "长春",
+          "region": "东北",
+          "value": 24.5,
+          "rank": 7,
+          "share": 0.072,
+          "rankDelta": 0
+        },
+        {
+          "code": "NKG",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "南京",
+          "region": "华东",
+          "value": 28.5,
+          "rank": 8,
+          "share": 0.0837,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJS",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "北京",
+          "region": "华北",
+          "value": 29.1,
+          "rank": 9,
+          "share": 0.0855,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "广州",
+          "region": "华南",
+          "value": 30.2,
+          "rank": 10,
+          "share": 0.0887,
+          "rankDelta": 0
+        },
+        {
+          "code": "HGH",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "杭州",
+          "region": "华东",
+          "value": 30.5,
+          "rank": 11,
+          "share": 0.0896,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZX",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "深圳",
+          "region": "华南",
+          "value": 31.6,
+          "rank": 12,
+          "share": 0.0928,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHA",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "上海",
+          "region": "华东",
+          "value": 34.9,
+          "rank": 13,
+          "share": 0.1025,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 20,
+      "total": 689.6,
+      "items": [
+        {
+          "code": "URC",
+          "iso2": "CN",
+          "name": "乌鲁木齐",
+          "nameEn": "乌鲁木齐",
+          "region": "西北",
+          "value": 35.35,
+          "rank": 1,
+          "share": 0.0513,
+          "rankDelta": 0
+        },
+        {
+          "code": "LHW",
+          "iso2": "CN",
+          "name": "兰州",
+          "nameEn": "兰州",
+          "region": "西北",
+          "value": 40.8,
+          "rank": 2,
+          "share": 0.0592,
+          "rankDelta": 0
+        },
+        {
+          "code": "CKG",
+          "iso2": "CN",
+          "name": "重庆",
+          "nameEn": "重庆",
+          "region": "西南",
+          "value": 44.0,
+          "rank": 3,
+          "share": 0.0638,
+          "rankDelta": 0
+        },
+        {
+          "code": "WUH",
+          "iso2": "CN",
+          "name": "武汉",
+          "nameEn": "武汉",
+          "region": "华中",
+          "value": 49.6,
+          "rank": 4,
+          "share": 0.0719,
+          "rankDelta": 0
+        },
+        {
+          "code": "SIA",
+          "iso2": "CN",
+          "name": "西安",
+          "nameEn": "西安",
+          "region": "西北",
+          "value": 50.5,
+          "rank": 5,
+          "share": 0.0732,
+          "rankDelta": 0
+        },
+        {
+          "code": "CTU",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "成都",
+          "region": "西南",
+          "value": 51.7,
+          "rank": 6,
+          "share": 0.075,
+          "rankDelta": 0
+        },
+        {
+          "code": "CGQ",
+          "iso2": "CN",
+          "name": "长春",
+          "nameEn": "长春",
+          "region": "东北",
+          "value": 52.0,
+          "rank": 7,
+          "share": 0.0754,
+          "rankDelta": 0
+        },
+        {
+          "code": "NKG",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "南京",
+          "region": "华东",
+          "value": 53.5,
+          "rank": 8,
+          "share": 0.0776,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJS",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "北京",
+          "region": "华北",
+          "value": 57.85,
+          "rank": 9,
+          "share": 0.0839,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZX",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "深圳",
+          "region": "华南",
+          "value": 58.6,
+          "rank": 10,
+          "share": 0.085,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "广州",
+          "region": "华南",
+          "value": 58.8,
+          "rank": 11,
+          "share": 0.0853,
+          "rankDelta": 0
+        },
+        {
+          "code": "HGH",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "杭州",
+          "region": "华东",
+          "value": 68.0,
+          "rank": 12,
+          "share": 0.0986,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHA",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "上海",
+          "region": "华东",
+          "value": 68.9,
+          "rank": 13,
+          "share": 0.0999,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 50,
+      "total": 1870.7,
+      "items": [
+        {
+          "code": "URC",
+          "iso2": "CN",
+          "name": "乌鲁木齐",
+          "nameEn": "乌鲁木齐",
+          "region": "西北",
+          "value": 93.85,
+          "rank": 1,
+          "share": 0.0502,
+          "rankDelta": 0
+        },
+        {
+          "code": "LHW",
+          "iso2": "CN",
+          "name": "兰州",
+          "nameEn": "兰州",
+          "region": "西北",
+          "value": 103.8,
+          "rank": 2,
+          "share": 0.0555,
+          "rankDelta": 0
+        },
+        {
+          "code": "NKG",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "南京",
+          "region": "华东",
+          "value": 128.5,
+          "rank": 3,
+          "share": 0.0687,
+          "rankDelta": 0
+        },
+        {
+          "code": "CKG",
+          "iso2": "CN",
+          "name": "重庆",
+          "nameEn": "重庆",
+          "region": "西南",
+          "value": 129.0,
+          "rank": 4,
+          "share": 0.069,
+          "rankDelta": 0
+        },
+        {
+          "code": "WUH",
+          "iso2": "CN",
+          "name": "武汉",
+          "nameEn": "武汉",
+          "region": "华中",
+          "value": 130.6,
+          "rank": 5,
+          "share": 0.0698,
+          "rankDelta": 0
+        },
+        {
+          "code": "CTU",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "成都",
+          "region": "西南",
+          "value": 137.2,
+          "rank": 6,
+          "share": 0.0733,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZX",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "深圳",
+          "region": "华南",
+          "value": 139.6,
+          "rank": 7,
+          "share": 0.0746,
+          "rankDelta": 0
+        },
+        {
+          "code": "SIA",
+          "iso2": "CN",
+          "name": "西安",
+          "nameEn": "西安",
+          "region": "西北",
+          "value": 140.5,
+          "rank": 8,
+          "share": 0.0751,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJS",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "北京",
+          "region": "华北",
+          "value": 161.35,
+          "rank": 9,
+          "share": 0.0863,
+          "rankDelta": 0
+        },
+        {
+          "code": "CGQ",
+          "iso2": "CN",
+          "name": "长春",
+          "nameEn": "长春",
+          "region": "东北",
+          "value": 162.0,
+          "rank": 10,
+          "share": 0.0866,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "广州",
+          "region": "华南",
+          "value": 171.9,
+          "rank": 11,
+          "share": 0.0919,
+          "rankDelta": 0
+        },
+        {
+          "code": "HGH",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "杭州",
+          "region": "华东",
+          "value": 180.5,
+          "rank": 12,
+          "share": 0.0965,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHA",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "上海",
+          "region": "华东",
+          "value": 191.9,
+          "rank": 13,
+          "share": 0.1026,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 100,
+      "total": 3863.2,
+      "items": [
+        {
+          "code": "URC",
+          "iso2": "CN",
+          "name": "乌鲁木齐",
+          "nameEn": "乌鲁木齐",
+          "region": "西北",
+          "value": 191.35,
+          "rank": 1,
+          "share": 0.0495,
+          "rankDelta": 0
+        },
+        {
+          "code": "LHW",
+          "iso2": "CN",
+          "name": "兰州",
+          "nameEn": "兰州",
+          "region": "西北",
+          "value": 208.8,
+          "rank": 2,
+          "share": 0.054,
+          "rankDelta": 0
+        },
+        {
+          "code": "NKG",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "南京",
+          "region": "华东",
+          "value": 253.5,
+          "rank": 3,
+          "share": 0.0656,
+          "rankDelta": 0
+        },
+        {
+          "code": "WUH",
+          "iso2": "CN",
+          "name": "武汉",
+          "nameEn": "武汉",
+          "region": "华中",
+          "value": 265.6,
+          "rank": 4,
+          "share": 0.0688,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZX",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "深圳",
+          "region": "华南",
+          "value": 274.6,
+          "rank": 5,
+          "share": 0.0711,
+          "rankDelta": 0
+        },
+        {
+          "code": "CKG",
+          "iso2": "CN",
+          "name": "重庆",
+          "nameEn": "重庆",
+          "region": "西南",
+          "value": 279.0,
+          "rank": 6,
+          "share": 0.0722,
+          "rankDelta": 0
+        },
+        {
+          "code": "CTU",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "成都",
+          "region": "西南",
+          "value": 279.7,
+          "rank": 7,
+          "share": 0.0724,
+          "rankDelta": 0
+        },
+        {
+          "code": "SIA",
+          "iso2": "CN",
+          "name": "西安",
+          "nameEn": "西安",
+          "region": "西北",
+          "value": 290.5,
+          "rank": 8,
+          "share": 0.0752,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJS",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "北京",
+          "region": "华北",
+          "value": 333.85,
+          "rank": 9,
+          "share": 0.0864,
+          "rankDelta": 0
+        },
+        {
+          "code": "CGQ",
+          "iso2": "CN",
+          "name": "长春",
+          "nameEn": "长春",
+          "region": "东北",
+          "value": 354.5,
+          "rank": 10,
+          "share": 0.0918,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "广州",
+          "region": "华南",
+          "value": 366.9,
+          "rank": 11,
+          "share": 0.095,
+          "rankDelta": 0
+        },
+        {
+          "code": "HGH",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "杭州",
+          "region": "华东",
+          "value": 368.0,
+          "rank": 12,
+          "share": 0.0953,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHA",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "上海",
+          "region": "华东",
+          "value": 396.9,
+          "rank": 13,
+          "share": 0.1027,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "e01",
+      "year": 1,
+      "entityCode": null,
+      "kind": "economic",
+      "scope": "global",
+      "title": "起步价决定1km排名",
+      "titleEn": "Starting fare decides 1km ranking",
+      "description": "1km是纯起步价对比：成都/长春8元最低，上海16元最高贵一倍"
+    },
+    {
+      "id": "e02",
+      "year": 10,
+      "entityCode": "URC",
+      "kind": "economic",
+      "scope": "local",
+      "title": "超低公里单价领先",
+      "titleEn": "Lowest per-km rate takes lead",
+      "description": "乌鲁木齐以1.3元/公里超低价，10km登顶最便宜"
+    },
+    {
+      "id": "e03",
+      "year": 20,
+      "entityCode": "LHW",
+      "kind": "economic",
+      "scope": "local",
+      "title": "兰州低空驶费优势",
+      "titleEn": "Lanzhou low-rate advantage",
+      "description": "兰州1.4元/公里+10km空驶50%，20km稳居第2"
+    },
+    {
+      "id": "e04",
+      "year": 20,
+      "entityCode": "CKG",
+      "kind": "economic",
+      "scope": "local",
+      "title": "重庆25km才收空驶费",
+      "titleEn": "Chongqing no surcharge until 25km",
+      "description": "重庆空驶费25km起征，20km段仍按低价计费，排名第3"
+    },
+    {
+      "id": "e05",
+      "year": 50,
+      "entityCode": "URC",
+      "kind": "economic",
+      "scope": "local",
+      "title": "乌鲁木齐遥遥领先",
+      "titleEn": "Urumqi dominates long distance",
+      "description": "乌鲁木齐100km仅191元，不到上海396元的一半"
+    },
+    {
+      "id": "e06",
+      "year": 50,
+      "entityCode": "CGQ",
+      "kind": "economic",
+      "scope": "local",
+      "title": "长春空驶费拖累跌出前5",
+      "titleEn": "Changchun aggressive surcharge drops rank",
+      "description": "长春15-30km加50%、30km+加75%空驶费，排名大幅下滑"
+    },
+    {
+      "id": "e07",
+      "year": 100,
+      "entityCode": null,
+      "kind": "economic",
+      "scope": "global",
+      "title": "最终格局：西北双雄领跑",
+      "titleEn": "Final: NW duo leads",
+      "description": "乌鲁木齐、兰州包揽前二；上海全程最贵达396.9元"
+    }
+  ],
+  "copyOverrides": {
+    "platformTitle": "打车1km只要8元？100km竟然差2倍！13城市打车费用起步价到长途大比拼",
+    "coverKicker": "1km → 100km · 全程费用对比",
+    "coverHeadline": "打车越来越远 / 谁最划算？",
+    "coverSubline": "乌鲁木齐每公里1.3元称霸长途，成都起步8元最便宜，上海全程最贵",
+    "coverBadge": "13城市打车排位赛",
+    "hook": "中国13大城市打车全程费用，乌鲁木齐如何逆袭登顶？",
+    "intro": "起步价、公里单价、空驶费——三个数字决定打车账单。从1km起步价开始，看13个城市排名如何随着距离增长剧烈洗牌。",
+    "insight": "短途看成都/长春（起步仅8元），中段看乌鲁木齐/兰州（每公里1.3-1.4元），100km长途乌鲁木齐仅191元，不到上海（397元）的一半。长春起步8元最便宜，但空驶费75%暴击让排名断崖下滑。"
+  }
+}

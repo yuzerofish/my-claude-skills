@@ -1,0 +1,204 @@
+{
+  "slug": "temu-gmv-categories-race",
+  "title": "Temu品类GMV排位赛",
+  "titleEn": "Temu Category GMV Race",
+  "summary": "从 2022 年到 2025 年，看 Temu 平台各大品类 GMV 排位赛——家居如何反超服装登顶，电子电器如何强势崛起。",
+  "summaryEn": "From 2022 to 2025, see how Temu's category GMV rankings shifted — home goods overtaking apparel, electronics surging.",
+  "showFlags": false,
+  "sourceLabel": "行业分析师综合估算 · Sandalwood Advisors / Earnest Research / 公开报道",
+  "sourceLabelEn": "Industry analyst estimates · Sandalwood Advisors / Earnest Research / Public reports",
+  "sourceUrl": "https://www.pddholdings.com/",
+  "sourceNote": "⚠️ 数据为第三方机构估算，非 Temu/拼多多官方披露。2022年仅包含9-12月上线初期数据。各品类 GMV 基于行业报告（Sandalwood Advisors、Earnest Research 等）和公开报道综合估算，仅用于展示品类排名趋势，不构成精确统计。",
+  "sourceNoteEn": "⚠️ Third-party estimates, not officially disclosed by Temu/PDD Holdings. 2022 data covers Sep-Dec launch period only. Category GMV based on industry reports and public coverage; shows ranking trends, not precise statistics.",
+  "sourcePages": [
+    {
+      "year": 2025,
+      "title": "Temu VS Shein--跨境电商王者之争",
+      "url": "https://m.hx168.com.cn/article/bb6feaec63ccfcc3f849ad803c54be2c.html"
+    },
+    {
+      "year": 2025,
+      "title": "跨境电商黑五网一2025年战绩：Temu成最大黑马",
+      "url": "https://earchshop.com/news-detail.php?id=69"
+    },
+    {
+      "year": 2024,
+      "title": "Temu开售3个月，是否保持了增长势头？",
+      "url": "https://www.weiyangx.com/417332.html"
+    }
+  ],
+  "unit": "亿美元",
+  "unitShort": "亿$",
+  "valueKind": "currency-usd",
+  "axisRetreatThreshold": 0.18,
+  "startYear": 2022,
+  "endYear": 2025,
+  "entities": [
+    {
+      "code": "HOME",
+      "name": "家居生活",
+      "nameEn": "Home & Living",
+      "region": "品类"
+    },
+    {
+      "code": "APPAR",
+      "name": "服装配饰",
+      "nameEn": "Apparel & Accessories",
+      "region": "品类"
+    },
+    {
+      "code": "ELEC",
+      "name": "电子电器",
+      "nameEn": "Electronics & Appliances",
+      "region": "品类"
+    },
+    {
+      "code": "BEAUTY",
+      "name": "美妆个护",
+      "nameEn": "Beauty & Personal Care",
+      "region": "品类"
+    },
+    {
+      "code": "PET",
+      "name": "宠物用品",
+      "nameEn": "Pet Supplies",
+      "region": "品类"
+    },
+    {
+      "code": "SPORT",
+      "name": "运动户外",
+      "nameEn": "Sports & Outdoors",
+      "region": "品类"
+    }
+  ],
+  "frames": [
+    {
+      "year": 2022,
+      "total": 300,
+      "items": [
+        {"code": "APPAR", "name": "服装配饰", "nameEn": "Apparel & Accessories", "region": "品类", "value": 105, "rank": 1, "share": 0.35, "rankDelta": 0},
+        {"code": "HOME", "name": "家居生活", "nameEn": "Home & Living", "region": "品类", "value": 60, "rank": 2, "share": 0.20, "rankDelta": 0},
+        {"code": "ELEC", "name": "电子电器", "nameEn": "Electronics & Appliances", "region": "品类", "value": 24, "rank": 3, "share": 0.08, "rankDelta": 0},
+        {"code": "BEAUTY", "name": "美妆个护", "nameEn": "Beauty & Personal Care", "region": "品类", "value": 21, "rank": 4, "share": 0.07, "rankDelta": 0},
+        {"code": "PET", "name": "宠物用品", "nameEn": "Pet Supplies", "region": "品类", "value": 12, "rank": 5, "share": 0.04, "rankDelta": 0},
+        {"code": "SPORT", "name": "运动户外", "nameEn": "Sports & Outdoors", "region": "品类", "value": 9, "rank": 6, "share": 0.03, "rankDelta": 0}
+      ]
+    },
+    {
+      "year": 2023,
+      "total": 1800,
+      "items": [
+        {"code": "HOME", "name": "家居生活", "nameEn": "Home & Living", "region": "品类", "value": 450, "rank": 1, "share": 0.25, "rankDelta": 1},
+        {"code": "APPAR", "name": "服装配饰", "nameEn": "Apparel & Accessories", "region": "品类", "value": 432, "rank": 2, "share": 0.24, "rankDelta": -1},
+        {"code": "ELEC", "name": "电子电器", "nameEn": "Electronics & Appliances", "region": "品类", "value": 252, "rank": 3, "share": 0.14, "rankDelta": 0},
+        {"code": "BEAUTY", "name": "美妆个护", "nameEn": "Beauty & Personal Care", "region": "品类", "value": 198, "rank": 4, "share": 0.11, "rankDelta": 0},
+        {"code": "PET", "name": "宠物用品", "nameEn": "Pet Supplies", "region": "品类", "value": 108, "rank": 5, "share": 0.06, "rankDelta": 0},
+        {"code": "SPORT", "name": "运动户外", "nameEn": "Sports & Outdoors", "region": "品类", "value": 90, "rank": 6, "share": 0.05, "rankDelta": 0}
+      ]
+    },
+    {
+      "year": 2024,
+      "total": 3400,
+      "items": [
+        {"code": "HOME", "name": "家居生活", "nameEn": "Home & Living", "region": "品类", "value": 782, "rank": 1, "share": 0.23, "rankDelta": 0},
+        {"code": "APPAR", "name": "服装配饰", "nameEn": "Apparel & Accessories", "region": "品类", "value": 612, "rank": 2, "share": 0.18, "rankDelta": 0},
+        {"code": "ELEC", "name": "电子电器", "nameEn": "Electronics & Appliances", "region": "品类", "value": 578, "rank": 3, "share": 0.17, "rankDelta": 0},
+        {"code": "BEAUTY", "name": "美妆个护", "nameEn": "Beauty & Personal Care", "region": "品类", "value": 408, "rank": 4, "share": 0.12, "rankDelta": 0},
+        {"code": "PET", "name": "宠物用品", "nameEn": "Pet Supplies", "region": "品类", "value": 272, "rank": 5, "share": 0.08, "rankDelta": 0},
+        {"code": "SPORT", "name": "运动户外", "nameEn": "Sports & Outdoors", "region": "品类", "value": 238, "rank": 6, "share": 0.07, "rankDelta": 0}
+      ]
+    },
+    {
+      "year": 2025,
+      "total": 5000,
+      "items": [
+        {"code": "HOME", "name": "家居生活", "nameEn": "Home & Living", "region": "品类", "value": 1100, "rank": 1, "share": 0.22, "rankDelta": 0},
+        {"code": "ELEC", "name": "电子电器", "nameEn": "Electronics & Appliances", "region": "品类", "value": 900, "rank": 2, "share": 0.18, "rankDelta": 1},
+        {"code": "APPAR", "name": "服装配饰", "nameEn": "Apparel & Accessories", "region": "品类", "value": 750, "rank": 3, "share": 0.15, "rankDelta": -1},
+        {"code": "BEAUTY", "name": "美妆个护", "nameEn": "Beauty & Personal Care", "region": "品类", "value": 600, "rank": 4, "share": 0.12, "rankDelta": 0},
+        {"code": "PET", "name": "宠物用品", "nameEn": "Pet Supplies", "region": "品类", "value": 400, "rank": 5, "share": 0.08, "rankDelta": 0},
+        {"code": "SPORT", "name": "运动户外", "nameEn": "Sports & Outdoors", "region": "品类", "value": 350, "rank": 6, "share": 0.07, "rankDelta": 0}
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "temu-launch",
+      "year": 2022,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "market",
+      "title": "Temu 在美国上线",
+      "titleEn": "Temu launches in the US",
+      "description": "拼多多旗下跨境电商平台 Temu 于 2022 年 9 月在美国上线，主打低价全品类",
+      "descriptionEn": "PDD Holdings launches Temu in the US, an ultra-low-price cross-border ecommerce platform",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "home-overtakes-apparel",
+      "year": 2023,
+      "entityCode": "HOME",
+      "scope": "local",
+      "kind": "milestone",
+      "title": "反超服装登顶",
+      "titleEn": "Overtakes apparel for #1",
+      "description": "家居生活品类 GMV 快速增长，反超服装配饰成为 Temu 第一大品类",
+      "descriptionEn": "Home & Living becomes Temu's largest category by GMV",
+      "entityName": "家居生活",
+      "rank": 1
+    },
+    {
+      "id": "temu-expands-global",
+      "year": 2023,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "market",
+      "title": "登陆欧洲亚太",
+      "titleEn": "Expands to Europe & Asia-Pacific",
+      "description": "Temu 先后进入加拿大、澳大利亚、欧洲多国、日本、韩国等市场",
+      "descriptionEn": "Temu expands to Canada, Australia, Europe, Japan, South Korea and more",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "electronics-surge",
+      "year": 2024,
+      "entityCode": "ELEC",
+      "scope": "local",
+      "kind": "growth",
+      "title": "电子电器强势逼近",
+      "titleEn": "Electronics charge up the ranks",
+      "description": "小家电和消费电子品类快速增长，逼近服装配饰的 GMV",
+      "descriptionEn": "Small appliances and consumer electronics rapidly close the gap with apparel",
+      "entityName": "电子电器",
+      "rank": 3
+    },
+    {
+      "id": "electronics-overtakes-apparel",
+      "year": 2025,
+      "entityCode": "ELEC",
+      "scope": "local",
+      "kind": "milestone",
+      "title": "反超服装升至第二",
+      "titleEn": "Overtakes apparel for #2",
+      "description": "电子电器品类 GMV 超越服装配饰，跃居 Temu 第二大品类",
+      "descriptionEn": "Electronics surpasses apparel to become Temu's #2 category",
+      "entityName": "电子电器",
+      "rank": 2
+    },
+    {
+      "id": "temu-gmv-milestone",
+      "year": 2025,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "milestone",
+      "title": "全球 GMV 突破 500 亿",
+      "titleEn": "Global GMV surpasses $50B",
+      "description": "Temu 全球年度 GMV 预估突破 500 亿美元，四年增长超 150 倍",
+      "descriptionEn": "Temu's estimated annual GMV surpasses $50 billion globally",
+      "entityName": null,
+      "rank": null
+    }
+  ]
+}

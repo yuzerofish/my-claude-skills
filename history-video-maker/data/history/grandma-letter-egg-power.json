@@ -1,0 +1,261 @@
+{
+  "slug": "grandma-letter-egg-power",
+  "title": "20泰铢在中美泰三国能买多少鸡蛋？",
+  "titleEn": "Eggs That 20 Baht Can Buy: Thailand vs China vs USA",
+  "summary": "从1950年到2025年，看20泰铢在泰国、中国、美国三国能买多少鸡蛋——汇率变化和物价变迁共同塑造了75年的购买力格局。",
+  "summaryEn": "From 1950 to 2025, see how many eggs 20 Thai Baht can buy in Thailand, China, and the USA — a 75-year story of exchange rates and price changes.",
+  "sourceLabel": "电影《给阿嬷的情书》剧情物价 + 历史汇率/物价数据",
+  "sourceLabelEn": "Film data + historical exchange rates and egg prices",
+  "sourceUrl": "https://shapeof.world/letter-to-grandma/purchasing-power",
+  "sourceNote": "数据以20泰铢能买的鸡蛋个数为基础（数值×10显示）。通过历史THB/CNY、THB/USD汇率和各国鸡蛋价格计算。汇率数据来源：FRED、World Bank、IMF IFS。鸡蛋价格来源：中国统计年鉴、BLS、泰国商务部。1950-1978年部分数据为合理估算。",
+  "sourceNoteEn": "Values show eggs ×10 that 20 THB can buy, calculated using historical exchange rates and egg prices. Sources: FRED, World Bank, IMF IFS, NBS China, BLS USA, Thailand Ministry of Commerce.",
+  "sourcePages": [
+    {
+      "year": 2025,
+      "title": "给阿嬷的情书 — 购买力互动页面",
+      "url": "https://shapeof.world/letter-to-grandma/purchasing-power"
+    },
+    {
+      "year": 2025,
+      "title": "FRED · Thai Baht to USD Rate",
+      "url": "https://fred.stlouisfed.org/data/AEXTHUS"
+    },
+    {
+      "year": 2025,
+      "title": "FRED · CNY to USD Rate",
+      "url": "https://fred.stlouisfed.org/data/AEXCHUS"
+    }
+  ],
+  "unit": "个×10（鸡蛋数/20泰铢）",
+  "unitShort": "个",
+  "valueKind": "count",
+  "showFlags": true,
+  "axisRetreatThreshold": 0.1,
+  "startYear": 1948,
+  "endYear": 2025,
+  "entities": [
+    {
+      "code": "CHN",
+      "iso2": "CN",
+      "name": "中国",
+      "nameEn": "China",
+      "region": "东亚"
+    },
+    {
+      "code": "THA",
+      "iso2": "TH",
+      "name": "泰国",
+      "nameEn": "Thailand",
+      "region": "东南亚"
+    },
+    {
+      "code": "USA",
+      "iso2": "US",
+      "name": "美国",
+      "nameEn": "USA",
+      "region": "北美"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1948,
+      "total": 150,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 70, "rank": 1, "share": 0.467, "rankDelta": 0, "gdp": 0.12 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 60, "rank": 2, "share": 0.400, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 20, "rank": 3, "share": 0.133, "rankDelta": 0, "gdp": 0.05 }
+      ]
+    },
+    {
+      "year": 1950,
+      "total": 160,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 80, "rank": 1, "share": 0.500, "rankDelta": 0, "gdp": 0.12 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 60, "rank": 2, "share": 0.375, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 20, "rank": 3, "share": 0.125, "rankDelta": 0, "gdp": 0.05 }
+      ]
+    },
+    {
+      "year": 1960,
+      "total": 140,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 70, "rank": 1, "share": 0.500, "rankDelta": 0, "gdp": 0.12 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 50, "rank": 2, "share": 0.357, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 20, "rank": 3, "share": 0.143, "rankDelta": 0, "gdp": 0.05 }
+      ]
+    },
+    {
+      "year": 1965,
+      "total": 110,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 60, "rank": 1, "share": 0.545, "rankDelta": 0, "gdp": 0.12 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 40, "rank": 2, "share": 0.364, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 10, "rank": 3, "share": 0.091, "rankDelta": 0, "gdp": 0.05 }
+      ]
+    },
+    {
+      "year": 1978,
+      "total": 90,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 50, "rank": 1, "share": 0.556, "rankDelta": 0, "gdp": 0.08 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 30, "rank": 2, "share": 0.333, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 10, "rank": 3, "share": 0.111, "rankDelta": 0, "gdp": 0.06 }
+      ]
+    },
+    {
+      "year": 1990,
+      "total": 90,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 60, "rank": 1, "share": 0.667, "rankDelta": 0, "gdp": 0.19 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 20, "rank": 2, "share": 0.222, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 10, "rank": 3, "share": 0.111, "rankDelta": 0, "gdp": 0.08 }
+      ]
+    },
+    {
+      "year": 2000,
+      "total": 100,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 70, "rank": 1, "share": 0.700, "rankDelta": 0, "gdp": 0.21 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 20, "rank": 2, "share": 0.200, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 10, "rank": 3, "share": 0.100, "rankDelta": 0, "gdp": 0.08 }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 120,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 80, "rank": 1, "share": 0.667, "rankDelta": 0, "gdp": 0.21 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 30, "rank": 2, "share": 0.250, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 10, "rank": 3, "share": 0.083, "rankDelta": 0, "gdp": 0.14 }
+      ]
+    },
+    {
+      "year": 2025,
+      "total": 130,
+      "items": [
+        { "code": "CHN", "iso2": "CN", "name": "中国", "nameEn": "China", "region": "东亚", "value": 80, "rank": 1, "share": 0.615, "rankDelta": 0, "gdp": 0.22 },
+        { "code": "THA", "iso2": "TH", "name": "泰国", "nameEn": "Thailand", "region": "东南亚", "value": 30, "rank": 2, "share": 0.231, "rankDelta": 0, "gdp": 1.00 },
+        { "code": "USA", "iso2": "US", "name": "美国", "nameEn": "USA", "region": "北美", "value": 20, "rank": 3, "share": 0.154, "rankDelta": 0, "gdp": 0.40 }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "musheng-sails",
+      "year": 1948,
+      "entityCode": "THA",
+      "kind": "context",
+      "title": "木生乘红头船下南洋",
+      "titleEn": "Musheng sails to Nanyang",
+      "description": "第一笔侨批港币20元寄回潮汕。20泰铢在泰国能买6个鸡蛋，在中国能买7个。",
+      "descriptionEn": "First remittance of 20 HKD sent home. 20 Baht buys 6 eggs in Thailand, 7 in China.",
+      "entityName": "泰国",
+      "rank": 2,
+      "value": 60
+    },
+    {
+      "id": "musheng-arrives",
+      "year": 1950,
+      "entityCode": "THA",
+      "kind": "context",
+      "title": "木生到曼谷，拉车为生",
+      "titleEn": "Musheng arrives in Bangkok",
+      "description": "每天赚20泰铢，在泰国能买6个鸡蛋。1 THB ≈ 0.12 RMB，20 THB在泰国能用、在中国也能买不少东西。",
+      "descriptionEn": "Earns 20 Baht/day. The same 20 Baht buys most in Thailand, still plenty in China.",
+      "entityName": "泰国",
+      "rank": 2,
+      "value": 60
+    },
+    {
+      "id": "musheng-dies",
+      "year": 1960,
+      "entityCode": "THA",
+      "kind": "context",
+      "title": "木生跑船遇难",
+      "titleEn": "Musheng dies",
+      "description": "汇率稳定期：1 THB ≈ 0.12 RMB，20 THB ≈ 1 USD。泰铢与人民币长期维持固定汇率。",
+      "descriptionEn": "Stable exchange rate era. THB and CNY are both fixed currencies.",
+      "entityName": "泰国",
+      "rank": 2,
+      "value": 50
+    },
+    {
+      "id": "truth-letter",
+      "year": 1978,
+      "entityCode": "CHN",
+      "kind": "context",
+      "title": "南枝寄出真相 · 人民币升值",
+      "titleEn": "Nanzi mails the truth · CNY appreciates",
+      "description": "人民币对美元升至1.5，泰铢对人民币贬值至1 THB ≈ 0.08 RMB。中国改革开放拉开序幕。",
+      "descriptionEn": "CNY strengthens to 1.5/USD. 1 THB ≈ 0.08 RMB. China's reform era begins.",
+      "entityName": "中国",
+      "rank": 1,
+      "value": 50
+    },
+    {
+      "id": "china-overtakes",
+      "year": 1990,
+      "entityCode": "CHN",
+      "kind": "context",
+      "title": "中国购买力持续领先",
+      "titleEn": "China's purchasing power leads",
+      "description": "人民币大幅贬值至4.8/USD，1 THB ≈ 0.19 RMB。20泰铢在中国能买6个鸡蛋，泰国仅2个（泰国通胀推高物价）。",
+      "descriptionEn": "CNY devalued to 4.8/USD. 1 THB ≈ 0.19 RMB. China: 6 eggs, Thailand: 2 eggs (Thai inflation).",
+      "entityName": "中国",
+      "rank": 1,
+      "value": 60
+    },
+    {
+      "id": "asian-crisis",
+      "year": 1997,
+      "entityCode": "THA",
+      "kind": "context",
+      "title": "亚洲金融危机 · 泰铢暴跌",
+      "titleEn": "Asian Financial Crisis",
+      "description": "1997年泰铢从25暴跌至56泰铢/美元，汇率腰斩。泰国鸡蛋价格反而因经济危机而暂时保持低廉。",
+      "descriptionEn": "THB collapses from 25 to 56/USD during the Asian Financial Crisis.",
+      "entityName": "泰国",
+      "rank": 2,
+      "value": 20
+    },
+    {
+      "id": "internet-era",
+      "year": 2000,
+      "entityCode": "CHN",
+      "kind": "context",
+      "title": "互联网时代 · 中国崛起",
+      "titleEn": "China's internet era",
+      "description": "人民币挂钩8.28/USD，1 THB ≈ 0.21 RMB。20泰铢在中国能买7个鸡蛋，购买力远超泰国（通胀持续侵蚀）。",
+      "descriptionEn": "CNY pegged at 8.28/USD. 1 THB ≈ 0.21 RMB. China's internet economy booms.",
+      "entityName": "中国",
+      "rank": 1,
+      "value": 70
+    },
+    {
+      "id": "mobile-payments",
+      "year": 2010,
+      "entityCode": "CHN",
+      "kind": "context",
+      "title": "移动支付普及 · 人民币升值",
+      "titleEn": "Mobile payments · CNY strengthens",
+      "description": "人民币升值至6.77/USD，1 THB ≈ 0.21 RMB。中国20泰铢购买力达泰国2倍以上。",
+      "descriptionEn": "CNY strengthens to 6.77/USD. China's purchasing power >2x Thailand's.",
+      "entityName": "中国",
+      "rank": 1,
+      "value": 80
+    },
+    {
+      "id": "today-reversal",
+      "year": 2025,
+      "entityCode": "CHN",
+      "kind": "context",
+      "title": "75年购买力大翻转",
+      "titleEn": "75-year reversal",
+      "description": "1 THB ≈ 0.22 RMB，20 THB ≈ 4.4 RMB。中国鸡蛋约0.55元/个，20泰铢能买8个；泰国3个、美国仅2个。",
+      "descriptionEn": "1 THB ≈ 0.22 CNY. China eggs ~0.55 RMB each, 20 THB = 8 eggs vs Thailand's 3 and USA's 2.",
+      "entityName": "中国",
+      "rank": 1,
+      "value": 80
+    }
+  ]
+}

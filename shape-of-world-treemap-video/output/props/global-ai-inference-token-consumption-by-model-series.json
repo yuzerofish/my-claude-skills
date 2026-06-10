@@ -1,0 +1,119 @@
+{
+  "slug": "global-ai-inference-token-consumption-by-model-series",
+  "data": {
+    "slug": "global-ai-inference-token-consumption-by-model-series",
+    "title": "全球AI推理Token消费分布",
+    "titleEn": "Global AI Inference Token Consumption by Model Series",
+    "summary": "全球每天 1 万亿 Token，GPT 系列占将近一半",
+    "sourceLabel": "AI 估算 / 2026年",
+    "sourceUrl": "https://shapeof.world",
+    "valueKind": "count",
+    "unit": "每日十亿token",
+    "unitShort": "十亿",
+    "total": 1000,
+    "totalDisplay": "1 万亿 token/日",
+    "tree": {
+      "name": "全球AI推理Token消费",
+      "children": [
+        {
+          "name": "GPT系列",
+          "nameEn": "GPT Series",
+          "children": [
+            {
+              "name": "ChatGPT Plus/企业版",
+              "nameEn": "ChatGPT Plus/Enterprise",
+              "value": 320
+            },
+            {
+              "name": "API与开发者生态",
+              "nameEn": "API & Developer Ecosystem",
+              "value": 130
+            }
+          ]
+        },
+        {
+          "name": "Llama系列",
+          "nameEn": "Llama Series",
+          "children": [
+            {
+              "name": "云端托管服务",
+              "nameEn": "Cloud Hosted",
+              "value": 70
+            },
+            {
+              "name": "私有化部署",
+              "nameEn": "On-premise Deployments",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "name": "其他AI模型系列",
+          "nameEn": "Other Model Series",
+          "children": [
+            {
+              "name": "Claude系列",
+              "nameEn": "Claude Series",
+              "value": 180
+            },
+            {
+              "name": "Gemini系列",
+              "nameEn": "Gemini Series",
+              "value": 150
+            },
+            {
+              "name": "Qwen系列",
+              "nameEn": "Qwen Series",
+              "value": 60
+            },
+            {
+              "name": "DeepSeek系列",
+              "nameEn": "DeepSeek Series",
+              "value": 40
+            }
+          ]
+        }
+      ]
+    },
+    "insights": [
+      {
+        "title": "GPT系列独占近半壁江山",
+        "detail": "GPT系列每天处理 4500 亿 Token，占全球 AI 推理的 45%"
+      },
+      {
+        "title": "Claude排第三",
+        "detail": "Claude 系列每天 1800 亿 Token，仅次于 GPT 和 Gemini"
+      },
+      {
+        "title": "中国模型正在追赶",
+        "detail": "Qwen + DeepSeek 合计每天 1000 亿 Token，占比 10%"
+      }
+    ]
+  },
+  "copy": {
+    "platformTitle": "全球AI模型Token消耗排名，ChatGPT独霸近半",
+    "coverHeadline": "全球1万亿Token / 都喂给了谁",
+    "coverSubline": "GPT每天4500亿、Claude 1800亿、中国模型合计1000亿",
+    "coverKicker": "2026 · AI推理Token分布",
+    "coverBadge": "1 万亿/日",
+    "hook": "全球每天 AI 模型处理 1 万亿 Token，都来自哪些模型家族？",
+    "insightCards": [
+      {
+        "title": "GPT系列独占近半壁江山",
+        "detail": "GPT系列每天处理 4500 亿 Token，占全球 AI 推理的 45%"
+      },
+      {
+        "title": "Claude排第三",
+        "detail": "Claude 系列每天 1800 亿 Token，仅次于 GPT 和 Gemini"
+      },
+      {
+        "title": "中国模型正在追赶",
+        "detail": "Qwen + DeepSeek 合计每天 1000 亿 Token，占比 10%"
+      }
+    ],
+    "sourceDisclosure": "数据来源：AI 估算 / 2026年"
+  },
+  "durationSeconds": 12,
+  "musicId": "hd235-epic-inspire",
+  "musicSrc": "music/HD235大气震撼史诗宣传励志.mp3"
+}

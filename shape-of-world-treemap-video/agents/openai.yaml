@@ -1,0 +1,5 @@
+name: shape-of-world-treemap-video
+display_name: "世界的形状 Treemap 短视频"
+brandColor: "#2b6fcf"
+description: "生成 Treemap 知识类竖屏短视频（7-15 秒）"
+default_prompt: "我是一个 Treemap 知识视频生成器，可以创建数据可视化的竖屏短视频。"

@@ -1,0 +1,4018 @@
+{
+  "slug": "global-taxi-ridehailing-race",
+  "data": {
+    "slug": "global-taxi-ridehailing-race",
+    "title": "全球打车3公里价格排位赛：从出租车到网约车时代",
+    "titleEn": "Global 3km Ride Cost Race: From Taxis to Ride-Hailing",
+    "summary": "从2007到2025年，看全球10个城市出租车与网约车3公里价格的排名变迁——Uber和滴滴如何用补贴颠覆市场，又如何在后疫情时代与出租车价格趋同。",
+    "summaryEn": "From 2007 to 2025, watch how 3km ride costs evolved across 10 global cities. Uber and Didi disrupted markets with subsidies, then converged with taxi prices post-pandemic.",
+    "sourceLabel": "各城市交通主管部门 + Numbeo + 公开媒体报道 · 部分估算",
+    "sourceLabelEn": "City transport authorities + Numbeo + public media reports · partial estimates",
+    "sourceUrl": "https://www.numbeo.com/cost-of-living/",
+    "sourceNote": "数据来自各城市发改委/交通局出租车运价调整公告、Numbeo众包数据及公开媒体报道。网约车历史价格为合理估算（基于上线初期补贴力度、中期涨价趋势、近期定价公开信息）。汇率按当年平均汇率换算为美元。\n\n部分价格点因缺乏精确官方数据而使用线性插值或近似值。",
+    "sourceNoteEn": "Data compiled from city transport authority fare notices, Numbeo crowd-sourced data, and public media reports. Ride-hailing prices are estimates based on known subsidy periods, price hike trends, and recent public pricing info. Exchange rates at annual averages to USD.\n\nSome data points use linear interpolation or approximations where exact official data is unavailable.",
+    "sourcePages": [
+      {
+        "year": 2007,
+        "title": "北京、上海起步价参照",
+        "url": "https://www.numbeo.com/cost-of-living/"
+      },
+      {
+        "year": 2013,
+        "title": "北京出租车30年调价历程",
+        "url": "https://politics.people.com.cn/n/2013/0610/c70731-21808246.html"
+      },
+      {
+        "year": 2017,
+        "title": "东京出租车费改白皮书",
+        "url": "https://www.taxi-tokyo.or.jp/"
+      },
+      {
+        "year": 2022,
+        "title": "东京出租车15年首涨报道",
+        "url": "https://mainichi.jp/english/articles/20221115/p2a/00m/0bu/002000c"
+      },
+      {
+        "year": 2024,
+        "title": "滴滴北京计价规则调整",
+        "url": "https://www.autohome.com.cn/"
+      },
+      {
+        "year": 2025,
+        "title": "Numbeo全球出租车价格排名",
+        "url": "https://www.numbeo.com/cost-of-living/city_price_rankings?itemId=108"
+      }
+    ],
+    "unit": "美元/3公里",
+    "unitShort": "$",
+    "valueKind": "currency-usd",
+    "axisRetreatThreshold": 0.12,
+    "showFlags": true,
+    "startYear": 2007,
+    "endYear": 2025,
+    "entities": [
+      {
+        "code": "BEIJING_TAXI",
+        "iso2": "CN",
+        "name": "北京·出租车",
+        "nameEn": "Beijing Taxi",
+        "region": "中国"
+      },
+      {
+        "code": "BEIJING_DIDI",
+        "iso2": "CN",
+        "name": "北京·滴滴",
+        "nameEn": "Beijing Didi",
+        "region": "中国"
+      },
+      {
+        "code": "SHANGHAI_TAXI",
+        "iso2": "CN",
+        "name": "上海·出租车",
+        "nameEn": "Shanghai Taxi",
+        "region": "中国"
+      },
+      {
+        "code": "SHANGHAI_DIDI",
+        "iso2": "CN",
+        "name": "上海·滴滴",
+        "nameEn": "Shanghai Didi",
+        "region": "中国"
+      },
+      {
+        "code": "NYC_TAXI",
+        "iso2": "US",
+        "name": "纽约·出租车",
+        "nameEn": "NYC Taxi",
+        "region": "北美"
+      },
+      {
+        "code": "NYC_UBER",
+        "iso2": "US",
+        "name": "纽约·Uber",
+        "nameEn": "NYC Uber",
+        "region": "北美"
+      },
+      {
+        "code": "LONDON_TAXI",
+        "iso2": "GB",
+        "name": "伦敦·出租车",
+        "nameEn": "London Taxi",
+        "region": "欧洲"
+      },
+      {
+        "code": "LONDON_UBER",
+        "iso2": "GB",
+        "name": "伦敦·Uber",
+        "nameEn": "London Uber",
+        "region": "欧洲"
+      },
+      {
+        "code": "PARIS_TAXI",
+        "iso2": "FR",
+        "name": "巴黎·出租车",
+        "nameEn": "Paris Taxi",
+        "region": "欧洲"
+      },
+      {
+        "code": "PARIS_UBER",
+        "iso2": "FR",
+        "name": "巴黎·Uber",
+        "nameEn": "Paris Uber",
+        "region": "欧洲"
+      },
+      {
+        "code": "TOKYO_TAXI",
+        "iso2": "JP",
+        "name": "东京·出租车",
+        "nameEn": "Tokyo Taxi",
+        "region": "东亚"
+      },
+      {
+        "code": "TOKYO_UBER",
+        "iso2": "JP",
+        "name": "东京·Uber",
+        "nameEn": "Tokyo Uber",
+        "region": "东亚"
+      },
+      {
+        "code": "HONGKONG_TAXI",
+        "iso2": "HK",
+        "name": "香港·的士",
+        "nameEn": "HK Taxi",
+        "region": "东亚"
+      },
+      {
+        "code": "HONGKONG_UBER",
+        "iso2": "HK",
+        "name": "香港·Uber",
+        "nameEn": "HK Uber",
+        "region": "东亚"
+      },
+      {
+        "code": "SINGAPORE_TAXI",
+        "iso2": "SG",
+        "name": "新加坡·德士",
+        "nameEn": "SG Taxi",
+        "region": "东南亚"
+      },
+      {
+        "code": "SINGAPORE_UBER",
+        "iso2": "SG",
+        "name": "新加坡·Grab",
+        "nameEn": "SG Grab",
+        "region": "东南亚"
+      },
+      {
+        "code": "BANGKOK_TAXI",
+        "iso2": "TH",
+        "name": "曼谷·出租车",
+        "nameEn": "BKK Taxi",
+        "region": "东南亚"
+      },
+      {
+        "code": "BANGKOK_GRAB",
+        "iso2": "TH",
+        "name": "曼谷·Grab",
+        "nameEn": "BKK Grab",
+        "region": "东南亚"
+      },
+      {
+        "code": "DUBAI_TAXI",
+        "iso2": "AE",
+        "name": "迪拜·出租车",
+        "nameEn": "Dubai Taxi",
+        "region": "中东"
+      },
+      {
+        "code": "DUBAI_UBER",
+        "iso2": "AE",
+        "name": "迪拜·Uber",
+        "nameEn": "Dubai Uber",
+        "region": "中东"
+      }
+    ],
+    "frames": [
+      {
+        "year": 2007,
+        "total": 48.76,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 12,
+            "rank": 1,
+            "share": 0.2461,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 9.59,
+            "rank": 2,
+            "share": 0.1967,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 8.4,
+            "rank": 3,
+            "share": 0.1723,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 6.2,
+            "rank": 4,
+            "share": 0.1272,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 3.64,
+            "rank": 5,
+            "share": 0.0747,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 2.82,
+            "rank": 6,
+            "share": 0.0578,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 2.18,
+            "rank": 7,
+            "share": 0.0447,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 1.45,
+            "rank": 8,
+            "share": 0.0297,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.32,
+            "rank": 9,
+            "share": 0.0271,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.16,
+            "rank": 10,
+            "share": 0.0238,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "total": 51.67,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 12.04,
+            "rank": 1,
+            "share": 0.233,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 10.29,
+            "rank": 2,
+            "share": 0.1991,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 9.57,
+            "rank": 3,
+            "share": 0.1852,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 6.2,
+            "rank": 4,
+            "share": 0.12,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 3.9,
+            "rank": 5,
+            "share": 0.0755,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.27,
+            "rank": 6,
+            "share": 0.0633,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 2.18,
+            "rank": 7,
+            "share": 0.0422,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 1.58,
+            "rank": 8,
+            "share": 0.0306,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.44,
+            "rank": 9,
+            "share": 0.0279,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.2,
+            "rank": 10,
+            "share": 0.0232,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2009,
+        "total": 51.32,
+        "items": [
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 10.57,
+            "rank": 1,
+            "share": 0.206,
+            "rankDelta": 2
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 10.42,
+            "rank": 2,
+            "share": 0.203,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 10.16,
+            "rank": 3,
+            "share": 0.198,
+            "rankDelta": -2
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 6.2,
+            "rank": 4,
+            "share": 0.1208,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 3.79,
+            "rank": 5,
+            "share": 0.0739,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.29,
+            "rank": 6,
+            "share": 0.0641,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 2.45,
+            "rank": 7,
+            "share": 0.0477,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 1.76,
+            "rank": 8,
+            "share": 0.0343,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.46,
+            "rank": 9,
+            "share": 0.0284,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.22,
+            "rank": 10,
+            "share": 0.0238,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "total": 52.96,
+        "items": [
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 11.28,
+            "rank": 1,
+            "share": 0.213,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 10.77,
+            "rank": 2,
+            "share": 0.2034,
+            "rankDelta": 1
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 10,
+            "rank": 3,
+            "share": 0.1888,
+            "rankDelta": -1
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 6.2,
+            "rank": 4,
+            "share": 0.1171,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 4.41,
+            "rank": 5,
+            "share": 0.0833,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.28,
+            "rank": 6,
+            "share": 0.0619,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 2.45,
+            "rank": 7,
+            "share": 0.0463,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 1.77,
+            "rank": 8,
+            "share": 0.0334,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.48,
+            "rank": 9,
+            "share": 0.0279,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.32,
+            "rank": 10,
+            "share": 0.0249,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2011,
+        "total": 67.87,
+        "items": [
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 12.41,
+            "rank": 1,
+            "share": 0.1828,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 12.1,
+            "rank": 2,
+            "share": 0.1783,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 11.11,
+            "rank": 3,
+            "share": 0.1637,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 6.25,
+            "rank": 4,
+            "share": 0.0921,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 6.2,
+            "rank": 5,
+            "share": 0.0914,
+            "rankDelta": -1
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.16,
+            "rank": 6,
+            "share": 0.076,
+            "rankDelta": -1
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.53,
+            "rank": 7,
+            "share": 0.052,
+            "rankDelta": -1
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 3.5,
+            "rank": 8,
+            "share": 0.0516,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 2.72,
+            "rank": 9,
+            "share": 0.0401,
+            "rankDelta": -2
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 1.86,
+            "rank": 10,
+            "share": 0.0274,
+            "rankDelta": -2
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.55,
+            "rank": 11,
+            "share": 0.0228,
+            "rankDelta": -2
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.48,
+            "rank": 12,
+            "share": 0.0218,
+            "rankDelta": -2
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "total": 76.64,
+        "items": [
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 12.41,
+            "rank": 1,
+            "share": 0.1619,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 11.9,
+            "rank": 2,
+            "share": 0.1553,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 10.26,
+            "rank": 3,
+            "share": 0.1339,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.2,
+            "rank": 4,
+            "share": 0.0939,
+            "rankDelta": 1
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 6.35,
+            "rank": 5,
+            "share": 0.0829,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 5.77,
+            "rank": 6,
+            "share": 0.0753,
+            "rankDelta": -2
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.2,
+            "rank": 7,
+            "share": 0.0678,
+            "rankDelta": -1
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.54,
+            "rank": 8,
+            "share": 0.0462,
+            "rankDelta": -1
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 3.5,
+            "rank": 9,
+            "share": 0.0457,
+            "rankDelta": -1
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 2.72,
+            "rank": 10,
+            "share": 0.0355,
+            "rankDelta": -1
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 1.9,
+            "rank": 11,
+            "share": 0.0248,
+            "rankDelta": -1
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.58,
+            "rank": 12,
+            "share": 0.0206,
+            "rankDelta": -1
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.45,
+            "rank": 13,
+            "share": 0.0189,
+            "rankDelta": -1
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.43,
+            "rank": 14,
+            "share": 0.0187,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.43,
+            "rank": 15,
+            "share": 0.0187,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2013,
+        "total": 82.19,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 12.5,
+            "rank": 1,
+            "share": 0.1521,
+            "rankDelta": 1
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 11.33,
+            "rank": 2,
+            "share": 0.1379,
+            "rankDelta": 1
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 10.14,
+            "rank": 3,
+            "share": 0.1234,
+            "rankDelta": -2
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.2,
+            "rank": 4,
+            "share": 0.0876,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 6.67,
+            "rank": 5,
+            "share": 0.0812,
+            "rankDelta": 1
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 6.25,
+            "rank": 6,
+            "share": 0.076,
+            "rankDelta": -1
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.2,
+            "rank": 7,
+            "share": 0.0633,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 4,
+            "rank": 8,
+            "share": 0.0487,
+            "rankDelta": 1
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 4,
+            "rank": 9,
+            "share": 0.0487,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.87,
+            "rank": 10,
+            "share": 0.0471,
+            "rankDelta": -2
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 2.72,
+            "rank": 11,
+            "share": 0.0331,
+            "rankDelta": -1
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 2.1,
+            "rank": 12,
+            "share": 0.0256,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 1.94,
+            "rank": 13,
+            "share": 0.0236,
+            "rankDelta": -2
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.53,
+            "rank": 14,
+            "share": 0.0186,
+            "rankDelta": -1
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.37,
+            "rank": 15,
+            "share": 0.0167,
+            "rankDelta": -1
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.37,
+            "rank": 16,
+            "share": 0.0167,
+            "rankDelta": -1
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "total": 89.02,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 13.11,
+            "rank": 1,
+            "share": 0.1473,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 11.33,
+            "rank": 2,
+            "share": 0.1273,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 9.35,
+            "rank": 3,
+            "share": 0.105,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 7.38,
+            "rank": 4,
+            "share": 0.0829,
+            "rankDelta": 2
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 7.33,
+            "rank": 5,
+            "share": 0.0823,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.2,
+            "rank": 6,
+            "share": 0.0809,
+            "rankDelta": -2
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.51,
+            "rank": 7,
+            "share": 0.0619,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 4.5,
+            "rank": 8,
+            "share": 0.0506,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 4.33,
+            "rank": 9,
+            "share": 0.0486,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.87,
+            "rank": 10,
+            "share": 0.0435,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 3.23,
+            "rank": 11,
+            "share": 0.0363,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3,
+            "rank": 12,
+            "share": 0.0337,
+            "rankDelta": -1
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 2.12,
+            "rank": 13,
+            "share": 0.0238,
+            "rankDelta": -1
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 1.95,
+            "rank": 14,
+            "share": 0.0219,
+            "rankDelta": -1
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.45,
+            "rank": 15,
+            "share": 0.0163,
+            "rankDelta": -1
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.14,
+            "rank": 16,
+            "share": 0.0128,
+            "rankDelta": -1
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.14,
+            "rank": 17,
+            "share": 0.0128,
+            "rankDelta": -1
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.08,
+            "rank": 18,
+            "share": 0.0121,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "total": 98.83,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 13.08,
+            "rank": 1,
+            "share": 0.1323,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 10,
+            "rank": 2,
+            "share": 0.1012,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 9.92,
+            "rank": 3,
+            "share": 0.1004,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 8.18,
+            "rank": 4,
+            "share": 0.0828,
+            "rankDelta": -1
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 7.69,
+            "rank": 5,
+            "share": 0.0778,
+            "rankDelta": -1
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.2,
+            "rank": 6,
+            "share": 0.0729,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 6.67,
+            "rank": 7,
+            "share": 0.0675,
+            "rankDelta": -2
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.11,
+            "rank": 8,
+            "share": 0.0517,
+            "rankDelta": -1
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 5,
+            "rank": 9,
+            "share": 0.0506,
+            "rankDelta": -1
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 4.01,
+            "rank": 10,
+            "share": 0.0406,
+            "rankDelta": -1
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.87,
+            "rank": 11,
+            "share": 0.0392,
+            "rankDelta": -1
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 3.27,
+            "rank": 12,
+            "share": 0.0331,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 3.23,
+            "rank": 13,
+            "share": 0.0327,
+            "rankDelta": -2
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3,
+            "rank": 14,
+            "share": 0.0304,
+            "rankDelta": -2
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.2,
+            "rank": 15,
+            "share": 0.0223,
+            "rankDelta": -1
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 2.04,
+            "rank": 16,
+            "share": 0.0206,
+            "rankDelta": -3
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.46,
+            "rank": 17,
+            "share": 0.0148,
+            "rankDelta": -2
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.02,
+            "rank": 18,
+            "share": 0.0103,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 0.94,
+            "rank": 19,
+            "share": 0.0095,
+            "rankDelta": -3
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 0.94,
+            "rank": 20,
+            "share": 0.0095,
+            "rankDelta": -3
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "total": 102.19,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 12.16,
+            "rank": 1,
+            "share": 0.119,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 11.03,
+            "rank": 2,
+            "share": 0.1079,
+            "rankDelta": 1
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 10,
+            "rank": 3,
+            "share": 0.0979,
+            "rankDelta": -1
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 9.1,
+            "rank": 4,
+            "share": 0.089,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 7.43,
+            "rank": 5,
+            "share": 0.0727,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.2,
+            "rank": 6,
+            "share": 0.0705,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 6.67,
+            "rank": 7,
+            "share": 0.0653,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 5.5,
+            "rank": 8,
+            "share": 0.0538,
+            "rankDelta": 1
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.43,
+            "rank": 9,
+            "share": 0.0531,
+            "rankDelta": -1
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 4.35,
+            "rank": 10,
+            "share": 0.0426,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 3.87,
+            "rank": 11,
+            "share": 0.0379,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 3.54,
+            "rank": 12,
+            "share": 0.0346,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 3.35,
+            "rank": 13,
+            "share": 0.0328,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.27,
+            "rank": 14,
+            "share": 0.032,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.11,
+            "rank": 15,
+            "share": 0.0206,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.96,
+            "rank": 16,
+            "share": 0.0192,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.42,
+            "rank": 17,
+            "share": 0.0139,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.36,
+            "rank": 18,
+            "share": 0.0133,
+            "rankDelta": 1
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.36,
+            "rank": 19,
+            "share": 0.0133,
+            "rankDelta": 1
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.08,
+            "rank": 20,
+            "share": 0.0106,
+            "rankDelta": -2
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "total": 107.27,
+        "items": [
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 11.59,
+            "rank": 1,
+            "share": 0.108,
+            "rankDelta": 1
+          },
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 11.54,
+            "rank": 2,
+            "share": 0.1076,
+            "rankDelta": -1
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 10.7,
+            "rank": 3,
+            "share": 0.0997,
+            "rankDelta": 1
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 10.67,
+            "rank": 4,
+            "share": 0.0995,
+            "rankDelta": -1
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 7.69,
+            "rank": 5,
+            "share": 0.0717,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 7.3,
+            "rank": 6,
+            "share": 0.0681,
+            "rankDelta": 1
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.2,
+            "rank": 7,
+            "share": 0.0671,
+            "rankDelta": -1
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 6,
+            "rank": 8,
+            "share": 0.0559,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.43,
+            "rank": 9,
+            "share": 0.0506,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 4.71,
+            "rank": 10,
+            "share": 0.0439,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.17,
+            "rank": 11,
+            "share": 0.0389,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 3.81,
+            "rank": 12,
+            "share": 0.0355,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 3.59,
+            "rank": 13,
+            "share": 0.0335,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.27,
+            "rank": 14,
+            "share": 0.0305,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.07,
+            "rank": 15,
+            "share": 0.0193,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.92,
+            "rank": 16,
+            "share": 0.0179,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.48,
+            "rank": 17,
+            "share": 0.0138,
+            "rankDelta": 1
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.48,
+            "rank": 18,
+            "share": 0.0138,
+            "rankDelta": 1
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.47,
+            "rank": 19,
+            "share": 0.0137,
+            "rankDelta": -2
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.18,
+            "rank": 20,
+            "share": 0.011,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "total": 113.64,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 12.67,
+            "rank": 1,
+            "share": 0.1115,
+            "rankDelta": 1
+          },
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 11.78,
+            "rank": 2,
+            "share": 0.1037,
+            "rankDelta": -1
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 11.18,
+            "rank": 3,
+            "share": 0.0984,
+            "rankDelta": 1
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 10.87,
+            "rank": 4,
+            "share": 0.0957,
+            "rankDelta": -1
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 8.67,
+            "rank": 5,
+            "share": 0.0763,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 8.24,
+            "rank": 6,
+            "share": 0.0725,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.8,
+            "rank": 7,
+            "share": 0.0686,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 6.5,
+            "rank": 8,
+            "share": 0.0572,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.56,
+            "rank": 9,
+            "share": 0.0489,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 5.19,
+            "rank": 10,
+            "share": 0.0457,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.15,
+            "rank": 11,
+            "share": 0.0365,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 3.81,
+            "rank": 12,
+            "share": 0.0335,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 3.57,
+            "rank": 13,
+            "share": 0.0314,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.27,
+            "rank": 14,
+            "share": 0.0288,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.11,
+            "rank": 15,
+            "share": 0.0186,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.96,
+            "rank": 16,
+            "share": 0.0172,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.74,
+            "rank": 17,
+            "share": 0.0153,
+            "rankDelta": 1
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.66,
+            "rank": 18,
+            "share": 0.0146,
+            "rankDelta": -1
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.61,
+            "rank": 19,
+            "share": 0.0142,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.3,
+            "rank": 20,
+            "share": 0.0114,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "total": 116.17,
+        "items": [
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 12.84,
+            "rank": 1,
+            "share": 0.1105,
+            "rankDelta": 1
+          },
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 12.82,
+            "rank": 2,
+            "share": 0.1104,
+            "rankDelta": -1
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 11.24,
+            "rank": 3,
+            "share": 0.0968,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 11.01,
+            "rank": 4,
+            "share": 0.0948,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 8.33,
+            "rank": 5,
+            "share": 0.0717,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 7.87,
+            "rank": 6,
+            "share": 0.0677,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.8,
+            "rank": 7,
+            "share": 0.0671,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 7,
+            "rank": 8,
+            "share": 0.0603,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.88,
+            "rank": 9,
+            "share": 0.0506,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 5.15,
+            "rank": 10,
+            "share": 0.0443,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.15,
+            "rank": 11,
+            "share": 0.0357,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 4.09,
+            "rank": 12,
+            "share": 0.0352,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 3.83,
+            "rank": 13,
+            "share": 0.033,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.54,
+            "rank": 14,
+            "share": 0.0305,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.32,
+            "rank": 15,
+            "share": 0.02,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.88,
+            "rank": 16,
+            "share": 0.0162,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.74,
+            "rank": 17,
+            "share": 0.015,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.67,
+            "rank": 18,
+            "share": 0.0144,
+            "rankDelta": 1
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.66,
+            "rank": 19,
+            "share": 0.0143,
+            "rankDelta": -1
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.35,
+            "rank": 20,
+            "share": 0.0116,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "total": 119.19,
+        "items": [
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 13.11,
+            "rank": 1,
+            "share": 0.11,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 12.82,
+            "rank": 2,
+            "share": 0.1076,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 11.36,
+            "rank": 3,
+            "share": 0.0953,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 11.24,
+            "rank": 4,
+            "share": 0.0943,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 8.97,
+            "rank": 5,
+            "share": 0.0753,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 8.52,
+            "rank": 6,
+            "share": 0.0715,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.8,
+            "rank": 7,
+            "share": 0.0654,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 7.5,
+            "rank": 8,
+            "share": 0.0629,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 5.8,
+            "rank": 9,
+            "share": 0.0487,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 5.43,
+            "rank": 10,
+            "share": 0.0456,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.19,
+            "rank": 11,
+            "share": 0.0352,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 4.09,
+            "rank": 12,
+            "share": 0.0343,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 3.87,
+            "rank": 13,
+            "share": 0.0325,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.54,
+            "rank": 14,
+            "share": 0.0297,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.32,
+            "rank": 15,
+            "share": 0.0195,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.88,
+            "rank": 16,
+            "share": 0.0158,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.81,
+            "rank": 17,
+            "share": 0.0152,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.76,
+            "rank": 18,
+            "share": 0.0148,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.74,
+            "rank": 19,
+            "share": 0.0146,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.44,
+            "rank": 20,
+            "share": 0.0121,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "total": 125.46,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 14.38,
+            "rank": 1,
+            "share": 0.1146,
+            "rankDelta": 1
+          },
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 12.75,
+            "rank": 2,
+            "share": 0.1016,
+            "rankDelta": -1
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 12.35,
+            "rank": 3,
+            "share": 0.0984,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 10.93,
+            "rank": 4,
+            "share": 0.0871,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 10.27,
+            "rank": 5,
+            "share": 0.0819,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 9.41,
+            "rank": 6,
+            "share": 0.075,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 8,
+            "rank": 7,
+            "share": 0.0638,
+            "rankDelta": 1
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.8,
+            "rank": 8,
+            "share": 0.0622,
+            "rankDelta": -1
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 6.34,
+            "rank": 9,
+            "share": 0.0505,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 5.97,
+            "rank": 10,
+            "share": 0.0476,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.18,
+            "rank": 11,
+            "share": 0.0333,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 4.09,
+            "rank": 12,
+            "share": 0.0326,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 3.86,
+            "rank": 13,
+            "share": 0.0308,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.54,
+            "rank": 14,
+            "share": 0.0282,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.48,
+            "rank": 15,
+            "share": 0.0198,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 2.02,
+            "rank": 16,
+            "share": 0.0161,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 2.02,
+            "rank": 17,
+            "share": 0.0161,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.94,
+            "rank": 18,
+            "share": 0.0155,
+            "rankDelta": 1
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.72,
+            "rank": 19,
+            "share": 0.0137,
+            "rankDelta": -1
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.41,
+            "rank": 20,
+            "share": 0.0112,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "total": 122.33,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 13.58,
+            "rank": 1,
+            "share": 0.111,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 11.58,
+            "rank": 2,
+            "share": 0.0947,
+            "rankDelta": 1
+          },
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 11.41,
+            "rank": 3,
+            "share": 0.0933,
+            "rankDelta": -1
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 10.04,
+            "rank": 4,
+            "share": 0.0821,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 9.88,
+            "rank": 5,
+            "share": 0.0808,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 8.95,
+            "rank": 6,
+            "share": 0.0732,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 8.5,
+            "rank": 7,
+            "share": 0.0695,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 7.8,
+            "rank": 8,
+            "share": 0.0638,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 6.52,
+            "rank": 9,
+            "share": 0.0533,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 6.16,
+            "rank": 10,
+            "share": 0.0504,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.66,
+            "rank": 11,
+            "share": 0.0381,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 4.36,
+            "rank": 12,
+            "share": 0.0356,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 4.09,
+            "rank": 13,
+            "share": 0.0334,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.54,
+            "rank": 14,
+            "share": 0.0289,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.38,
+            "rank": 15,
+            "share": 0.0195,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 2.08,
+            "rank": 16,
+            "share": 0.017,
+            "rankDelta": 1
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.93,
+            "rank": 17,
+            "share": 0.0158,
+            "rankDelta": -1
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.93,
+            "rank": 18,
+            "share": 0.0158,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.57,
+            "rank": 19,
+            "share": 0.0128,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.37,
+            "rank": 20,
+            "share": 0.0112,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "total": 124.95,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 14.38,
+            "rank": 1,
+            "share": 0.1151,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 12.5,
+            "rank": 2,
+            "share": 0.1,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 10.67,
+            "rank": 3,
+            "share": 0.0854,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 10,
+            "rank": 4,
+            "share": 0.08,
+            "rankDelta": 1
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 9.39,
+            "rank": 5,
+            "share": 0.0752,
+            "rankDelta": -1
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 9.24,
+            "rank": 6,
+            "share": 0.0739,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 9,
+            "rank": 7,
+            "share": 0.072,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 8.5,
+            "rank": 8,
+            "share": 0.068,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 7.09,
+            "rank": 9,
+            "share": 0.0567,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 6.34,
+            "rank": 10,
+            "share": 0.0507,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.66,
+            "rank": 11,
+            "share": 0.0373,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 4.36,
+            "rank": 12,
+            "share": 0.0349,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 4.09,
+            "rank": 13,
+            "share": 0.0327,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.81,
+            "rank": 14,
+            "share": 0.0305,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.24,
+            "rank": 15,
+            "share": 0.0179,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.96,
+            "rank": 16,
+            "share": 0.0157,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.82,
+            "rank": 17,
+            "share": 0.0146,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.82,
+            "rank": 18,
+            "share": 0.0146,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.64,
+            "rank": 19,
+            "share": 0.0131,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.44,
+            "rank": 20,
+            "share": 0.0115,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "total": 128.93,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 15.19,
+            "rank": 1,
+            "share": 0.1178,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 13.04,
+            "rank": 2,
+            "share": 0.1011,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 10.76,
+            "rank": 3,
+            "share": 0.0835,
+            "rankDelta": 1
+          },
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 10.37,
+            "rank": 4,
+            "share": 0.0804,
+            "rankDelta": -1
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 9.78,
+            "rank": 5,
+            "share": 0.0759,
+            "rankDelta": 1
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 9.5,
+            "rank": 6,
+            "share": 0.0737,
+            "rankDelta": 1
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 9.13,
+            "rank": 7,
+            "share": 0.0708,
+            "rankDelta": -2
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 8.5,
+            "rank": 8,
+            "share": 0.0659,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 7.46,
+            "rank": 9,
+            "share": 0.0579,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 6.72,
+            "rank": 10,
+            "share": 0.0521,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.93,
+            "rank": 11,
+            "share": 0.0382,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 4.63,
+            "rank": 12,
+            "share": 0.0359,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 4.35,
+            "rank": 13,
+            "share": 0.0337,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.81,
+            "rank": 14,
+            "share": 0.0296,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.22,
+            "rank": 15,
+            "share": 0.0172,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.94,
+            "rank": 16,
+            "share": 0.015,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.8,
+            "rank": 17,
+            "share": 0.014,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.8,
+            "rank": 18,
+            "share": 0.014,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.6,
+            "rank": 19,
+            "share": 0.0124,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.4,
+            "rank": 20,
+            "share": 0.0109,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "total": 128.98,
+        "items": [
+          {
+            "code": "LONDON_TAXI",
+            "iso2": "GB",
+            "name": "伦敦·出租车",
+            "nameEn": "London Taxi",
+            "region": "欧洲",
+            "value": 15.19,
+            "rank": 1,
+            "share": 0.1178,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_TAXI",
+            "iso2": "FR",
+            "name": "巴黎·出租车",
+            "nameEn": "Paris Taxi",
+            "region": "欧洲",
+            "value": 13.19,
+            "rank": 2,
+            "share": 0.1023,
+            "rankDelta": 0
+          },
+          {
+            "code": "LONDON_UBER",
+            "iso2": "GB",
+            "name": "伦敦·Uber",
+            "nameEn": "London Uber",
+            "region": "欧洲",
+            "value": 10.76,
+            "rank": 3,
+            "share": 0.0834,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_UBER",
+            "iso2": "JP",
+            "name": "东京·Uber",
+            "nameEn": "Tokyo Uber",
+            "region": "东亚",
+            "value": 10.2,
+            "rank": 4,
+            "share": 0.0791,
+            "rankDelta": 0
+          },
+          {
+            "code": "PARIS_UBER",
+            "iso2": "FR",
+            "name": "巴黎·Uber",
+            "nameEn": "Paris Uber",
+            "region": "欧洲",
+            "value": 9.89,
+            "rank": 5,
+            "share": 0.0767,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_UBER",
+            "iso2": "US",
+            "name": "纽约·Uber",
+            "nameEn": "NYC Uber",
+            "region": "北美",
+            "value": 9.5,
+            "rank": 6,
+            "share": 0.0737,
+            "rankDelta": 0
+          },
+          {
+            "code": "TOKYO_TAXI",
+            "iso2": "JP",
+            "name": "东京·出租车",
+            "nameEn": "Tokyo Taxi",
+            "region": "东亚",
+            "value": 8.98,
+            "rank": 7,
+            "share": 0.0696,
+            "rankDelta": 0
+          },
+          {
+            "code": "NYC_TAXI",
+            "iso2": "US",
+            "name": "纽约·出租车",
+            "nameEn": "NYC Taxi",
+            "region": "北美",
+            "value": 8.5,
+            "rank": 8,
+            "share": 0.0659,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_TAXI",
+            "iso2": "SG",
+            "name": "新加坡·德士",
+            "nameEn": "SG Taxi",
+            "region": "东南亚",
+            "value": 7.52,
+            "rank": 9,
+            "share": 0.0583,
+            "rankDelta": 0
+          },
+          {
+            "code": "SINGAPORE_UBER",
+            "iso2": "SG",
+            "name": "新加坡·Grab",
+            "nameEn": "SG Grab",
+            "region": "东南亚",
+            "value": 6.77,
+            "rank": 10,
+            "share": 0.0525,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_TAXI",
+            "iso2": "HK",
+            "name": "香港·的士",
+            "nameEn": "HK Taxi",
+            "region": "东亚",
+            "value": 4.94,
+            "rank": 11,
+            "share": 0.0383,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_UBER",
+            "iso2": "AE",
+            "name": "迪拜·Uber",
+            "nameEn": "Dubai Uber",
+            "region": "中东",
+            "value": 4.63,
+            "rank": 12,
+            "share": 0.0359,
+            "rankDelta": 0
+          },
+          {
+            "code": "HONGKONG_UBER",
+            "iso2": "HK",
+            "name": "香港·Uber",
+            "nameEn": "HK Uber",
+            "region": "东亚",
+            "value": 4.36,
+            "rank": 13,
+            "share": 0.0338,
+            "rankDelta": 0
+          },
+          {
+            "code": "DUBAI_TAXI",
+            "iso2": "AE",
+            "name": "迪拜·出租车",
+            "nameEn": "Dubai Taxi",
+            "region": "中东",
+            "value": 3.81,
+            "rank": 14,
+            "share": 0.0295,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_TAXI",
+            "iso2": "CN",
+            "name": "上海·出租车",
+            "nameEn": "Shanghai Taxi",
+            "region": "中国",
+            "value": 2.21,
+            "rank": 15,
+            "share": 0.0171,
+            "rankDelta": 0
+          },
+          {
+            "code": "SHANGHAI_DIDI",
+            "iso2": "CN",
+            "name": "上海·滴滴",
+            "nameEn": "Shanghai Didi",
+            "region": "中国",
+            "value": 1.93,
+            "rank": 16,
+            "share": 0.015,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_TAXI",
+            "iso2": "CN",
+            "name": "北京·出租车",
+            "nameEn": "Beijing Taxi",
+            "region": "中国",
+            "value": 1.79,
+            "rank": 17,
+            "share": 0.0139,
+            "rankDelta": 0
+          },
+          {
+            "code": "BEIJING_DIDI",
+            "iso2": "CN",
+            "name": "北京·滴滴",
+            "nameEn": "Beijing Didi",
+            "region": "中国",
+            "value": 1.79,
+            "rank": 18,
+            "share": 0.0139,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_TAXI",
+            "iso2": "TH",
+            "name": "曼谷·出租车",
+            "nameEn": "BKK Taxi",
+            "region": "东南亚",
+            "value": 1.61,
+            "rank": 19,
+            "share": 0.0125,
+            "rankDelta": 0
+          },
+          {
+            "code": "BANGKOK_GRAB",
+            "iso2": "TH",
+            "name": "曼谷·Grab",
+            "nameEn": "BKK Grab",
+            "region": "东南亚",
+            "value": 1.41,
+            "rank": 20,
+            "share": 0.0109,
+            "rankDelta": 0
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "uber-founded",
+        "year": 2009,
+        "entityCode": null,
+        "scope": "global",
+        "kind": "milestone",
+        "title": "Uber 在旧金山成立",
+        "titleEn": "Uber founded in SF",
+        "description": "UberCab 在旧金山上线，开启了全球网约车时代",
+        "descriptionEn": "UberCab launches in San Francisco, starting the global ride-hailing era",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "uber-nyc",
+        "year": 2011,
+        "entityCode": "NYC_UBER",
+        "scope": "local",
+        "kind": "milestone",
+        "title": "Uber 进入纽约",
+        "titleEn": "Uber enters NYC",
+        "description": "Uber 在纽约上线，价格只有出租车的一半",
+        "descriptionEn": "Uber launches in NYC at half the taxi price",
+        "entityName": "纽约·Uber",
+        "rank": 8
+      },
+      {
+        "id": "didi-founded",
+        "year": 2012,
+        "entityCode": null,
+        "scope": "global",
+        "kind": "milestone",
+        "title": "滴滴在北京上线",
+        "titleEn": "Didi launches in Beijing",
+        "description": "嘀嘀打车在北京上线，中国网约车时代开始",
+        "descriptionEn": "Didi launches in Beijing, starting China's ride-hailing era",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "uber-london-sg",
+        "year": 2013,
+        "entityCode": null,
+        "scope": "global",
+        "kind": "milestone",
+        "title": "Uber 进入伦敦与新加坡",
+        "titleEn": "Uber enters London & Singapore",
+        "description": "Uber 扩张至伦敦和新加坡，黑出租车面临挑战",
+        "descriptionEn": "Uber expands to London and Singapore, challenging black cabs",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "uber-hk-bkk",
+        "year": 2014,
+        "entityCode": null,
+        "scope": "global",
+        "kind": "milestone",
+        "title": "补贴大战开始",
+        "titleEn": "Subsidy wars begin",
+        "description": "滴滴与 Uber 在中国开启烧钱补贴大战，打车比地铁还便宜",
+        "descriptionEn": "Didi and Uber start massive subsidy wars in China, making rides cheaper than metro",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "uber-tokyo",
+        "year": 2015,
+        "entityCode": "TOKYO_UBER",
+        "scope": "local",
+        "kind": "milestone",
+        "title": "Uber 进入东京",
+        "titleEn": "Uber enters Tokyo",
+        "description": "Uber 进入日本市场，但只能在部分地区运营",
+        "descriptionEn": "Uber enters Japan but operates only in limited areas",
+        "entityName": "东京·Uber",
+        "rank": 15
+      },
+      {
+        "id": "didi-acquires-uber-china",
+        "year": 2016,
+        "entityCode": null,
+        "scope": "global",
+        "kind": "milestone",
+        "title": "滴滴收购 Uber 中国",
+        "titleEn": "Didi acquires Uber China",
+        "description": "滴滴收购 Uber 中国业务，补贴结束，价格开始上涨",
+        "descriptionEn": "Didi acquires Uber China, subsidies end, prices start rising",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "tokyo-fare-reform",
+        "year": 2017,
+        "entityCode": "TOKYO_TAXI",
+        "scope": "local",
+        "kind": "milestone",
+        "title": "东京出租车费改",
+        "titleEn": "Tokyo taxi reform",
+        "description": "东京实施出租车费改，起步价从¥710降至¥410但计价频率提高",
+        "descriptionEn": "Tokyo taxi reform reduces initial fare to ¥410 but meters tick faster",
+        "entityName": "东京·出租车",
+        "rank": 2
+      },
+      {
+        "id": "shanghai-16yuan",
+        "year": 2019,
+        "entityCode": "SHANGHAI_TAXI",
+        "scope": "local",
+        "kind": "milestone",
+        "title": "上海涨至16元",
+        "titleEn": "Shanghai rises to 16 yuan",
+        "description": "上海出租车3公里价格涨至16元，领跑全国",
+        "descriptionEn": "Shanghai taxi 3km fare rises to 16 yuan, the highest in China",
+        "entityName": "上海·出租车",
+        "rank": 3
+      },
+      {
+        "id": "covid-impact",
+        "year": 2020,
+        "entityCode": null,
+        "scope": "global",
+        "kind": "milestone",
+        "title": "疫情冲击出行市场",
+        "titleEn": "COVID hits ride-hailing",
+        "description": "全球出行需求骤降，网约车司机大量流失，打车难打车贵",
+        "descriptionEn": "Global mobility demand collapses, ride-hailing drivers leave, prices surge",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "tokyo-15-year-hike",
+        "year": 2022,
+        "entityCode": "TOKYO_TAXI",
+        "scope": "local",
+        "kind": "milestone",
+        "title": "东京15年首涨",
+        "titleEn": "Tokyo's first hike in 15 years",
+        "description": "东京出租车15年来首次涨价，起步价费率上调约10%",
+        "descriptionEn": "Tokyo taxi's first price hike in 15 years, rates increase about 10%",
+        "entityName": "东京·出租车",
+        "rank": 1
+      },
+      {
+        "id": "ridehailing-convergence",
+        "year": 2024,
+        "entityCode": null,
+        "scope": "global",
+        "kind": "milestone",
+        "title": "网约车与出租车价格趋同",
+        "titleEn": "Ride-hailing converges with taxi prices",
+        "description": "全球网约车价格普遍赶上甚至超过出租车，补贴时代彻底结束",
+        "descriptionEn": "Global ride-hailing prices converge with or exceed taxi fares. The subsidy era is over.",
+        "entityName": null,
+        "rank": null
+      }
+    ]
+  },
+  "copy": {
+    "platformTitle": "全球打车3公里价格排位赛：从出租车到网约车时代：谁守住了第一？",
+    "coverKicker": "2007 → 2025 · 动态排名",
+    "coverHeadline": "全球打车3公里价格排…\n谁守住第一？",
+    "coverSubline": "把时间轴拉长，看谁守住王座",
+    "coverBadge": "历史浓缩成 90 秒",
+    "hook": "全球打车3公里价格排名：从出租车到网约车时代",
+    "intro": "从2007到2025年，看全球10个城市出租车与网约车3公里价格的排名变迁——Uber和滴滴如何用补贴颠覆市场…",
+    "insight": "排名不是静止的数字，而是一段长期变化的轨迹。把时间拉长以后，很多熟悉的世界会变得陌生起来。",
+    "cta": "去 shapeof.world 打开互动数据，拖动时间线继续探索。",
+    "siteLine": "「世界的形状 Shape of World」把动态排名、时间轴和事件节点，做成可以探索的真实世界历史。",
+    "sourceLine": "原始数据：各城市交通主管部门 + Numbeo + 公开媒体报道 · 部分估算"
+  },
+  "durationSeconds": 42,
+  "musicId": "hd235-bright-life",
+  "musicSrc": "/music/HD235轻快愉悦美好生活.mp3",
+  "themeId": "tech-signal"
+}

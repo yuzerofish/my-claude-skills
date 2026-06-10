@@ -1,0 +1,117 @@
+{
+  "slug": "claude-managed-agents-use-cases",
+  "data": {
+    "slug": "claude-managed-agents-use-cases",
+    "title": "AI Agent 企业用例大拆解",
+    "titleEn": "Claude Managed Agents Use Case Breakdown",
+    "summary": "企业 AI Agent 六大核心应用场景分布，基于 Claude Managed Agents 新增定时运行与环境变量功能重新评估",
+    "sourceLabel": "Claude Blog / 2026年6月",
+    "sourceLabelEn": "Claude Blog / June 2026",
+    "sourceUrl": "https://claude.com/blog/whats-new-in-claude-managed-agents",
+    "valueKind": "percentage",
+    "unit": "%",
+    "unitShort": "%",
+    "total": 100,
+    "totalDisplay": "企业Agent用例分布",
+    "tree": {
+      "name": "Claude Managed Agents 用例",
+      "nameEn": "Claude Managed Agents Use Cases",
+      "children": [
+        {
+          "name": "数据与洞察",
+          "nameEn": "Data & Insights",
+          "children": [
+            {
+              "name": "定时数据报表生成",
+              "nameEn": "Scheduled Reports",
+              "value": 22
+            },
+            {
+              "name": "每日摘要简报",
+              "nameEn": "Daily Digests",
+              "value": 16
+            }
+          ]
+        },
+        {
+          "name": "搜索与合规",
+          "nameEn": "Search & Compliance",
+          "children": [
+            {
+              "name": "跨账户搜索汇总",
+              "nameEn": "Cross-account Search",
+              "value": 18
+            },
+            {
+              "name": "合规自动化扫描",
+              "nameEn": "Compliance Scanning",
+              "value": 14
+            }
+          ]
+        },
+        {
+          "name": "运营自动化",
+          "nameEn": "Ops Automation",
+          "children": [
+            {
+              "name": "招聘提醒筛选",
+              "nameEn": "Recruitment Alerts",
+              "value": 16
+            },
+            {
+              "name": "夜间数据同步",
+              "nameEn": "Nightly Sync",
+              "value": 14
+            }
+          ]
+        }
+      ]
+    },
+    "insights": [
+      {
+        "title": "数据生产是最大需求",
+        "titleEn": "Data Production Tops the List",
+        "detail": "定时报表+每日摘要合计占 38%，说明企业最迫不及待用 Agent 替代重复性信息汇总工作",
+        "detailEn": "Scheduled reports and daily digests together account for 38%, showing enterprises are most eager to replace repetitive information aggregation with AI Agents"
+      },
+      {
+        "title": "搜索与合规紧随其后",
+        "titleEn": "Search & Compliance Follows",
+        "detail": "跨账户搜索和合规扫描合计 32%，Agent 的多步骤推理能力在这里发挥最大价值",
+        "detailEn": "Cross-account search and compliance scanning total 32%, where multi-step reasoning capabilities deliver the most value"
+      },
+      {
+        "title": "知名团队已入局招聘自动化",
+        "titleEn": "Leading Teams Already Using Recruitment Agents",
+        "detail": "Rakuten、Actively AI 等企业已在用 Agent 实现自动化招聘筛选，16% 的用例占比显示这是快速增长的细分赛道",
+        "detailEn": "Companies like Rakuten and Actively AI are already using Agents for automated recruitment screening; 16% share signals a rapidly growing niche"
+      }
+    ]
+  },
+  "copy": {
+    "platformTitle": "企业AI Agent都在做什么？数据报表和搜索占了七成",
+    "coverHeadline": "企业AI Agent / 都在做什么",
+    "coverSubline": "数据报表38%、搜索与合规32%、运营自动化30%",
+    "coverKicker": "2026 · Claude Managed Agents",
+    "coverBadge": "企业AI用例",
+    "hook": "Claude Managed Agents 三大应用场景，企业最需要什么？",
+    "insightCards": [
+      {
+        "title": "数据报表是最热场景",
+        "detail": "定时报表+每日摘要合计 38%，企业最需要自动化信息汇总"
+      },
+      {
+        "title": "搜索与合规占32%",
+        "detail": "跨账户搜索和合规扫描是企业第二大刚需"
+      },
+      {
+        "title": "招聘自动化正在兴起",
+        "detail": "Rakuten 等团队已用 Agent 实现自动招聘提醒"
+      }
+    ],
+    "sourceDisclosure": "数据来源：Claude Blog / 2026年6月"
+  },
+  "durationSeconds": 12,
+  "musicId": "hd235-epic-inspire",
+  "musicSrc": "music/HD235大气震撼史诗宣传励志.mp3"
+}

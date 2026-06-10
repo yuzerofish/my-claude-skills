@@ -1,0 +1,10 @@
+platformTitle: 华语自媒体 YouTube 订阅排名：十年王座更替，短视频账号追上来了
+coverKicker: 2017 → 2026 · 华语自媒体 YouTube 订阅排名
+coverHeadline: 华语创作者 / 十年王座更替
+coverSubline: 李子柒、办公室小野、滇西小哥之后，短视频账号追上来了
+coverBadge: 10 年订阅排名
+hook: 华语创作者十年王座更替
+intro: 从李子柒到短视频新账号，海外订阅榜一路改写。
+insight: 早期是美食、乡村生活和知识故事占据前排；2022 年后，语言门槛更低、节奏更快的短视频账号开始大规模追上来。
+sourceDisclosure: 数据：公开频道页与订阅榜；历史序列为可视化估算
+cta: 看华语创作者的海外订阅榜如何改写。

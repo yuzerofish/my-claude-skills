@@ -1,0 +1,973 @@
+{
+  "slug": "yiwu-export-categories-race",
+  "title": "义乌出口品类排位赛",
+  "titleEn": "Yiwu Export Categories Race",
+  "summary": "从 1990 年到 2025 年，看义乌出口商品品类排位赛——服装、塑料、饰品、玩具、家电、家具、鞋靴，谁的出口额增长最快？",
+  "summaryEn": "From 1990 to 2025, see how Yiwu's export commodity categories compete — clothing, plastics, jewelry, toys, appliances, furniture, footwear.",
+  "showFlags": false,
+  "sourceLabel": "义乌海关出口统计 / 义乌市统计年鉴 · 1990-2025",
+  "sourceLabelEn": "Yiwu Customs / Yiwu Statistical Yearbook · 1990-2025",
+  "sourceUrl": "https://www.yw.gov.cn/",
+  "sourcePages": [
+    {
+      "year": 2025,
+      "title": "义乌发展经验一线微观察 — 新浪财经",
+      "url": "https://finance.sina.com.cn/roll/2026-05-21/doc-inhyrfcu9206917.shtml"
+    },
+    {
+      "year": 2022,
+      "title": "义乌市场42年变迁记",
+      "url": "http://www.zznews.cn/zhuanti/system/2021/04/09/030344236.shtml"
+    },
+    {
+      "year": 2025,
+      "title": "Global数贸中心背后的义乌市场40年进化论",
+      "url": "https://www.ywindex.com/report/1998655772529176577"
+    }
+  ],
+  "unit": "元",
+  "unitShort": "元",
+  "valueKind": "currency-cny",
+  "axisRetreatThreshold": 0.18,
+  "startYear": 1990,
+  "endYear": 2025,
+  "entities": [
+    {
+      "code": "CLOTH",
+      "name": "服装衣着",
+      "nameEn": "Clothing",
+      "region": "出口品"
+    },
+    {
+      "code": "PLAST",
+      "name": "塑料制品",
+      "nameEn": "Plastic Products",
+      "region": "出口品"
+    },
+    {
+      "code": "TOYSP",
+      "name": "玩具运动",
+      "nameEn": "Toys & Sports",
+      "region": "出口品"
+    },
+    {
+      "code": "JEWEL",
+      "name": "饰品首饰",
+      "nameEn": "Jewelry & Accessories",
+      "region": "出口品"
+    },
+    {
+      "code": "APPL",
+      "name": "家用电器",
+      "nameEn": "Home Appliances",
+      "region": "出口品"
+    },
+    {
+      "code": "FURN",
+      "name": "家具",
+      "nameEn": "Furniture",
+      "region": "出口品"
+    },
+    {
+      "code": "SHOE",
+      "name": "鞋靴",
+      "nameEn": "Footwear",
+      "region": "出口品"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1990,
+      "total": 113000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 30000000,
+          "rank": 1,
+          "share": 0.2655,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 30000000,
+          "rank": 2,
+          "share": 0.2655,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 20000000,
+          "rank": 3,
+          "share": 0.177,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 15000000,
+          "rank": 4,
+          "share": 0.1327,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 10000000,
+          "rank": 5,
+          "share": 0.0885,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 5000000,
+          "rank": 6,
+          "share": 0.0442,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 3000000,
+          "rank": 7,
+          "share": 0.0265,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "total": 790000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 200000000,
+          "rank": 1,
+          "share": 0.2532,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 180000000,
+          "rank": 2,
+          "share": 0.2278,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 150000000,
+          "rank": 3,
+          "share": 0.1899,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 100000000,
+          "rank": 4,
+          "share": 0.1266,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 80000000,
+          "rank": 5,
+          "share": 0.1013,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 50000000,
+          "rank": 6,
+          "share": 0.0633,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 30000000,
+          "rank": 7,
+          "share": 0.038,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "total": 2250000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 600000000,
+          "rank": 1,
+          "share": 0.2667,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 500000000,
+          "rank": 2,
+          "share": 0.2222,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 400000000,
+          "rank": 3,
+          "share": 0.1778,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 300000000,
+          "rank": 4,
+          "share": 0.1333,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 200000000,
+          "rank": 5,
+          "share": 0.0889,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 150000000,
+          "rank": 6,
+          "share": 0.0667,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 100000000,
+          "rank": 7,
+          "share": 0.0444,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "total": 10400000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 2800000000,
+          "rank": 1,
+          "share": 0.2692,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 2000000000,
+          "rank": 2,
+          "share": 0.1923,
+          "rankDelta": 1
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 1800000000,
+          "rank": 3,
+          "share": 0.1731,
+          "rankDelta": -1
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 1400000000,
+          "rank": 4,
+          "share": 0.1346,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 1000000000,
+          "rank": 5,
+          "share": 0.0962,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 800000000,
+          "rank": 6,
+          "share": 0.0769,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 600000000,
+          "rank": 7,
+          "share": 0.0577,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "total": 32000000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 1,
+          "share": 0.25,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 6000000000,
+          "rank": 2,
+          "share": 0.1875,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 5500000000,
+          "rank": 3,
+          "share": 0.1719,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 4500000000,
+          "rank": 4,
+          "share": 0.1406,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 3000000000,
+          "rank": 5,
+          "share": 0.0938,
+          "rankDelta": 1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 2800000000,
+          "rank": 6,
+          "share": 0.0875,
+          "rankDelta": -1
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 2200000000,
+          "rank": 7,
+          "share": 0.0688,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 75500000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 17000000000,
+          "rank": 1,
+          "share": 0.2252,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 14000000000,
+          "rank": 2,
+          "share": 0.1854,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 13000000000,
+          "rank": 3,
+          "share": 0.1722,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 11000000000,
+          "rank": 4,
+          "share": 0.1457,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 8000000000,
+          "rank": 5,
+          "share": 0.106,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 6500000000,
+          "rank": 6,
+          "share": 0.0861,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 6000000000,
+          "rank": 7,
+          "share": 0.0795,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "total": 149000000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 33000000000,
+          "rank": 1,
+          "share": 0.2215,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 29000000000,
+          "rank": 2,
+          "share": 0.1946,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 26000000000,
+          "rank": 3,
+          "share": 0.1745,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 22000000000,
+          "rank": 4,
+          "share": 0.1477,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 16000000000,
+          "rank": 5,
+          "share": 0.1074,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 12000000000,
+          "rank": 6,
+          "share": 0.0805,
+          "rankDelta": 1
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 11000000000,
+          "rank": 7,
+          "share": 0.0738,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "total": 206000000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 45000000000,
+          "rank": 1,
+          "share": 0.2184,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 41000000000,
+          "rank": 2,
+          "share": 0.199,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 35000000000,
+          "rank": 3,
+          "share": 0.1699,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 29000000000,
+          "rank": 4,
+          "share": 0.1408,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 23000000000,
+          "rank": 5,
+          "share": 0.1117,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 18000000000,
+          "rank": 6,
+          "share": 0.0874,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 15000000000,
+          "rank": 7,
+          "share": 0.0728,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "total": 277000000000,
+      "items": [
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 58000000000,
+          "rank": 1,
+          "share": 0.2094,
+          "rankDelta": 0
+        },
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 55000000000,
+          "rank": 2,
+          "share": 0.1986,
+          "rankDelta": 0
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 45000000000,
+          "rank": 3,
+          "share": 0.1625,
+          "rankDelta": 0
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 42000000000,
+          "rank": 4,
+          "share": 0.1516,
+          "rankDelta": 0
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 32000000000,
+          "rank": 5,
+          "share": 0.1155,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 25000000000,
+          "rank": 6,
+          "share": 0.0903,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 20000000000,
+          "rank": 7,
+          "share": 0.0722,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "total": 410000000000,
+      "items": [
+        {
+          "code": "PLAST",
+          "name": "塑料制品",
+          "nameEn": "Plastic Products",
+          "region": "出口品",
+          "value": 85000000000,
+          "rank": 1,
+          "share": 0.2073,
+          "rankDelta": 1
+        },
+        {
+          "code": "CLOTH",
+          "name": "服装衣着",
+          "nameEn": "Clothing",
+          "region": "出口品",
+          "value": 78000000000,
+          "rank": 2,
+          "share": 0.1902,
+          "rankDelta": -1
+        },
+        {
+          "code": "TOYSP",
+          "name": "玩具运动",
+          "nameEn": "Toys & Sports",
+          "region": "出口品",
+          "value": 68000000000,
+          "rank": 3,
+          "share": 0.1659,
+          "rankDelta": 1
+        },
+        {
+          "code": "JEWEL",
+          "name": "饰品首饰",
+          "nameEn": "Jewelry & Accessories",
+          "region": "出口品",
+          "value": 60000000000,
+          "rank": 4,
+          "share": 0.1463,
+          "rankDelta": -1
+        },
+        {
+          "code": "APPL",
+          "name": "家用电器",
+          "nameEn": "Home Appliances",
+          "region": "出口品",
+          "value": 48000000000,
+          "rank": 5,
+          "share": 0.1171,
+          "rankDelta": 0
+        },
+        {
+          "code": "FURN",
+          "name": "家具",
+          "nameEn": "Furniture",
+          "region": "出口品",
+          "value": 40000000000,
+          "rank": 6,
+          "share": 0.0976,
+          "rankDelta": 0
+        },
+        {
+          "code": "SHOE",
+          "name": "鞋靴",
+          "nameEn": "Footwear",
+          "region": "出口品",
+          "value": 31000000000,
+          "rank": 7,
+          "share": 0.0756,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "first-market",
+      "year": 1982,
+      "entityCode": "JEWEL",
+      "scope": "local",
+      "kind": "context",
+      "title": "义乌第一代小商品市场开市",
+      "titleEn": "First Yiwu market opens",
+      "description": "湖清门马路市场诞生，义乌正式开放小商品交易。",
+      "descriptionEn": "The first street market opens, marking the start of Yiwu's small commodities trade.",
+      "entityName": "饰品首饰",
+      "rank": 7,
+      "value": 0
+    },
+    {
+      "id": "market-top1",
+      "year": 1991,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "成交额全国十大市场之首",
+      "titleEn": "#1 market in China",
+      "description": "义乌小商品市场成交额突破10亿元，名列全国十大市场榜首。",
+      "descriptionEn": "Yiwu market transactions exceed 1B RMB, ranking first among China's top 10 markets.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "wto-entry",
+      "year": 2001,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "中国加入WTO，出口起步",
+      "titleEn": "China joins WTO, exports start",
+      "description": "入世后义乌小商品出口从几乎为零开始快速攀升，服装纺织品最先受益。",
+      "descriptionEn": "After WTO entry, Yiwu exports begin rapid growth from near zero, led by textiles.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "trade-surpass",
+      "year": 2005,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "国际贸易额首超国内贸易",
+      "titleEn": "International trade surpasses domestic",
+      "description": "义乌从一个内贸为主的批发市场，转型为全球性小商品出口枢纽。",
+      "descriptionEn": "Yiwu transforms from domestic wholesale to global export hub.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "market-procurement",
+      "year": 2013,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "试行市场采购贸易方式",
+      "titleEn": "Market procurement trade pilot",
+      "description": "八部委联合发文，允许义乌试行市场采购贸易方式（1039代码），出口全面爆发。",
+      "descriptionEn": "Eight ministries approve market procurement trade (code 1039). Exports surge.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "yixinou",
+      "year": 2014,
+      "entityCode": "FURN",
+      "scope": "local",
+      "kind": "context",
+      "title": "中欧班列义乌—马德里首发",
+      "titleEn": "Yiwu-Madrid railway launches",
+      "description": "全球最长货运班列开通，带动家居家具等大件商品出口。",
+      "descriptionEn": "World's longest freight rail route opens, boosting bulky goods exports.",
+      "entityName": "家具",
+      "rank": 6,
+      "value": 12000000000
+    },
+    {
+      "id": "plastic-overtakes",
+      "year": 2022,
+      "entityCode": "PLAST",
+      "scope": "local",
+      "kind": "context",
+      "title": "塑料制品出口超越服装",
+      "titleEn": "Plastic exports surpass clothing",
+      "description": "塑料制品凭借家居日用和跨境电商包装需求，超越服装成为义乌第一出口品类。",
+      "descriptionEn": "Plastic products overtake clothing as Yiwu's #1 export, driven by e-commerce packaging demand.",
+      "entityName": "塑料制品",
+      "rank": 1,
+      "value": 65000000000
+    },
+    {
+      "id": "toy-surge",
+      "year": 2024,
+      "entityCode": "TOYSP",
+      "scope": "local",
+      "kind": "context",
+      "title": "玩具运动品类快速增长",
+      "titleEn": "Toys & sports goods surge",
+      "description": "受跨境电商和巴黎奥运会拉动，玩具和体育用品出口额突破500亿元。",
+      "descriptionEn": "Driven by cross-border e-commerce and Paris Olympics, toy & sports exports exceed 50B RMB.",
+      "entityName": "玩具运动",
+      "rank": 3,
+      "value": 52400000000
+    }
+  ],
+  "copy": {
+    "platformTitle": "义乌出口品类排位赛：塑料超越服装，玩具凶猛崛起",
+    "coverKicker": "1990 → 2025 · 义乌出口品类",
+    "coverHeadline": "义乌出口品类\n全面洗牌",
+    "coverSubline": "从发卡袜子到塑料玩具，从服装为王到机电崛起",
+    "coverBadge": "35年品类之变",
+    "coverCompareRank": 1,
+    "hook": "义乌出口最多的商品，从服装变成了塑料",
+    "intro": "1990年到2025年，义乌出口商品品类的排位赛——服装、塑料、饰品、玩具，谁增长最快？",
+    "insight": "2001年入世前义乌几乎没有出口。2024年塑料制品以667亿元跃居出口第一，服装647亿元退居第二，玩具524亿元紧随其后。35年走出了从服装到塑料到机电的品类升级路线。",
+    "sourceDisclosure": "⚠️ 数据为 AI 估算，仅供参考。1990-2000年基于义乌市场历史成交额和品类结构估算；2002年起基于海关出口统计和公开报道综合估算。精确品类出口数据以义乌海关官方公布为准。",
+    "cta": "去 shapeof.world 打开互动数据，拖动时间线继续探索。",
+    "siteLine": "「世界的形状 Shape of World」把动态排名、时间轴和事件节点，做成可以探索的真实世界数据。",
+    "sourceLine": "原始数据：义乌海关出口统计、义乌市统计年鉴、公开报道综合整理"
+  },
+  "durationSeconds": 48,
+  "musicId": "hd235-riding-waves",
+  "musicSrc": "/music/HD235大气震撼宣传乘风破浪.mp3",
+  "themeId": "trade-route"
+}

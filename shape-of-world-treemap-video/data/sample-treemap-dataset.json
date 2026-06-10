@@ -1,0 +1,75 @@
+{
+  "slug": "sample-treemap-dataset",
+  "title": "义乌市场销售额大拆解",
+  "titleEn": "Yiwu Market Sales Breakdown",
+  "summary": "义乌国际商贸城2024年销售额拆解",
+  "sourceLabel": "义乌指数 / 市场调研 / 2024年估算",
+  "sourceLabelEn": "Yiwu Index / Market Research / 2024 est.",
+  "sourceUrl": "https://shapeof.world",
+  "valueKind": "currency-cny",
+  "unit": "亿元",
+  "unitShort": "亿",
+  "total": 279800000000,
+  "totalDisplay": "2,798 亿",
+  "tree": {
+    "name": "义乌国际商贸城",
+    "nameEn": "Yiwu International Trade Market",
+    "children": [
+      {
+        "name": "日用百货",
+        "nameEn": "Daily Necessities",
+        "value": 48000000000,
+        "children": [
+          {"name": "厨具", "nameEn": "Kitchenware", "value": 8000000000},
+          {"name": "清洁用品", "nameEn": "Cleaning Products", "value": 7000000000},
+          {"name": "收纳用品", "nameEn": "Storage Products", "value": 6500000000},
+          {"name": "餐具", "nameEn": "Tableware", "value": 6000000000},
+          {"name": "家居杂货", "nameEn": "Household Sundries", "value": 5500000000}
+        ]
+      },
+      {
+        "name": "饰品玩具",
+        "nameEn": "Accessories & Toys",
+        "value": 32600000000,
+        "children": [
+          {"name": "饰品", "nameEn": "Accessories", "value": 12000000000},
+          {"name": "玩具", "nameEn": "Toys", "value": 9000000000},
+          {"name": "工艺品", "nameEn": "Crafts", "value": 7000000000}
+        ]
+      },
+      {
+        "name": "五金电子",
+        "nameEn": "Hardware & Electronics",
+        "value": 31100000000,
+        "children": [
+          {"name": "五金", "nameEn": "Hardware", "value": 14000000000},
+          {"name": "电子", "nameEn": "Electronics", "value": 10000000000},
+          {"name": "箱包", "nameEn": "Luggage & Bags", "value": 7100000000}
+        ]
+      },
+      {
+        "name": "家纺进口",
+        "nameEn": "Textiles & Imports",
+        "value": 26300000000,
+        "children": [
+          {"name": "家纺", "nameEn": "Home Textiles", "value": 15000000000},
+          {"name": "进口商品", "nameEn": "Imported Goods", "value": 11300000000}
+        ]
+      },
+      {
+        "name": "文体化妆",
+        "nameEn": "Stationery & Cosmetics",
+        "value": 22800000000,
+        "children": [
+          {"name": "文体用品", "nameEn": "Stationery & Sports", "value": 9000000000},
+          {"name": "化妆品", "nameEn": "Cosmetics", "value": 7800000000},
+          {"name": "辅料", "nameEn": "Accessories Materials", "value": 6000000000}
+        ]
+      }
+    ]
+  },
+  "insights": [
+    {"title": "日用百货是最大品类", "detail": "四区日用百货贡献 480 亿，占总销售额 17.2%"},
+    {"title": "五大区域差距明显", "detail": "销售额从 228 亿到 480 亿，四区规模远超三区"}
+  ]
+}

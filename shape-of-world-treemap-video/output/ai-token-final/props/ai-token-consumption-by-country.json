@@ -1,0 +1,182 @@
+{
+  "slug": "ai-token-consumption-by-country",
+  "data": {
+    "slug": "ai-token-consumption-by-country",
+    "title": "全球AI Token消耗国家分布",
+    "titleEn": "Global AI Token Consumption by Country",
+    "summary": "全球每天AI推理Token按国家分布，中美合计超六成",
+    "sourceLabel": "AI 估算 / 多源综合 / 2026年",
+    "sourceUrl": "https://shapeof.world",
+    "valueKind": "percentage",
+    "unit": "%",
+    "unitShort": "%",
+    "total": 100,
+    "totalDisplay": "全球AI Token分布",
+    "tree": {
+      "name": "全球AI Token消耗",
+      "nameEn": "Global AI Token Consumption",
+      "children": [
+        {
+          "name": "中国",
+          "nameEn": "China",
+          "value": 32,
+          "children": [
+            {
+              "name": "中国大陆",
+              "nameEn": "Mainland China",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "name": "北美",
+          "nameEn": "North America",
+          "value": 30,
+          "children": [
+            {
+              "name": "美国",
+              "nameEn": "United States",
+              "value": 28
+            },
+            {
+              "name": "加拿大",
+              "nameEn": "Canada",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "value": 11,
+          "children": [
+            {
+              "name": "英国",
+              "nameEn": "United Kingdom",
+              "value": 3.5
+            },
+            {
+              "name": "德国",
+              "nameEn": "Germany",
+              "value": 2.5
+            },
+            {
+              "name": "法国",
+              "nameEn": "France",
+              "value": 2
+            },
+            {
+              "name": "其他欧洲",
+              "nameEn": "Other Europe",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "亚太其他",
+          "nameEn": "Asia Pacific (excl. China)",
+          "value": 17,
+          "children": [
+            {
+              "name": "印度",
+              "nameEn": "India",
+              "value": 6
+            },
+            {
+              "name": "日本",
+              "nameEn": "Japan",
+              "value": 3.5
+            },
+            {
+              "name": "韩国",
+              "nameEn": "South Korea",
+              "value": 3.5
+            },
+            {
+              "name": "其他亚太",
+              "nameEn": "Other APAC",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "name": "其他地区",
+          "nameEn": "Other Regions",
+          "value": 10,
+          "children": [
+            {
+              "name": "巴西",
+              "nameEn": "Brazil",
+              "value": 2.5
+            },
+            {
+              "name": "中东",
+              "nameEn": "Middle East",
+              "value": 2
+            },
+            {
+              "name": "拉美其他",
+              "nameEn": "Other Latin America",
+              "value": 1.5
+            },
+            {
+              "name": "非洲",
+              "nameEn": "Africa",
+              "value": 1
+            },
+            {
+              "name": "其他",
+              "nameEn": "Others",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    "insights": [
+      {
+        "title": "中美合计超六成",
+        "detail": "中国32% + 美国28%，两国占了全球AI推理Token的60%"
+      },
+      {
+        "title": "印度人口红利尚未释放",
+        "detail": "印度虽拥有全球最多的ChatGPT月活，但人均Token消耗仅为美国的1/16"
+      },
+      {
+        "title": "亚洲主导全球AI推理",
+        "detail": "中国+亚太其他合计49%，亚洲已占全球AI推理的半壁江山"
+      }
+    ]
+  },
+  "copy": {
+    "platformTitle": "全球AI Token消耗地图：中美两国拿走60%",
+    "coverHeadline": "AI Token 热力图 / 谁在消耗算力",
+    "coverSubline": "中国32%、美国28%，全球推理流量正在向少数国家集中",
+    "coverKicker": "2026 · 全球AI推理Token",
+    "coverBadge": "60%",
+    "hook": "全球 AI Token 消耗，正在被哪些国家和地区拉开差距？",
+    "metricCaption": "面积越大，AI Token 消耗占比越高",
+    "insightEyebrow": "三条算力流向",
+    "insightHeadline": "AI 的使用热力，正在向中美和亚洲集中",
+    "insightBadge": "AI",
+    "insightCards": [
+      {
+        "title": "中美合计超六成",
+        "detail": "中国32% + 美国28%，两国占了全球AI推理Token的60%"
+      },
+      {
+        "title": "印度人口红利尚未释放",
+        "detail": "印度虽拥有全球最多的ChatGPT月活，但人均消耗仅为美国的1/16"
+      },
+      {
+        "title": "亚洲主导全球AI推理",
+        "detail": "中国+亚太其他合计49%，亚洲已占全球AI推理的半壁江山"
+      }
+    ],
+    "sourceDisclosure": "数据来源：AI 估算 / OpenRouter / Anthropic / 多源综合 / 2026年"
+  },
+  "durationSeconds": 12,
+  "musicId": "hd235-uplifting-2",
+  "musicSrc": "music/HD235大气震撼宣传鼓舞人心2.mp3",
+  "themeId": "midnight-signal"
+}

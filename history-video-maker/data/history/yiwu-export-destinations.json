@@ -1,0 +1,833 @@
+{
+  "slug": "yiwu-export-destinations",
+  "title": "义乌小商品出货版图变迁",
+  "titleEn": "Yiwu Goods: From Local to Global",
+  "summary": "从 1986 年到 2025 年，看义乌小商品的出货地从浙江省内走向全国、再走向全球 233 个国家和地区。",
+  "summaryEn": "From 1986 to 2025, see how Yiwu's small commodities traveled from Zhejiang to all of China, then to 233 countries worldwide.",
+  "sourceLabel": "义乌市场历史成交额、义乌海关出口数据、公开报道综合整理",
+  "sourceLabelEn": "Yiwu market historical data, Yiwu customs data, and public reports",
+  "sourceUrl": "https://www.yw.gov.cn/",
+  "sourceNote": "⚠️ 数据为 AI 估算，仅供参考。1986-1998年数据基于义乌小商品市场历史成交额（义乌统计年鉴）；2002年起基于海关出口统计和公开报道综合估算。百分比分布为合理估算以展示趋势，非精确统计。",
+  "sourceNoteEn": "⚠️ AI-estimated data for reference only. 1986-1998 based on Yiwu market transaction records; 2002+ based on customs data and public reports. Regional splits are estimated to show trends.",
+  "sourcePages": [
+    {
+      "year": 2025,
+      "title": "义乌发展经验一线微观察 — 新浪财经",
+      "url": "https://finance.sina.com.cn/roll/2026-05-21/doc-inhyrfcu9206917.shtml"
+    },
+    {
+      "year": 2025,
+      "title": "从「世界超市」的变迁看外贸创新",
+      "url": "https://cinic.org.cn/xw/cjfx/1209200.html"
+    },
+    {
+      "year": 2022,
+      "title": "义乌市场42年变迁记",
+      "url": "http://www.zznews.cn/zhuanti/system/2021/04/09/030344236.shtml"
+    },
+    {
+      "year": 2025,
+      "title": "Global数贸中心背后的义乌市场40年进化论",
+      "url": "https://www.ywindex.com/report/1998655772529176577"
+    }
+  ],
+  "unit": "元",
+  "unitShort": "元",
+  "valueKind": "currency-cny",
+  "axisRetreatThreshold": 0.18,
+  "startYear": 1986,
+  "endYear": 2025,
+  "entities": [
+    {
+      "code": "ZJ",
+      "name": "浙江本地",
+      "nameEn": "Zhejiang Local",
+      "region": "国内"
+    },
+    {
+      "code": "CN",
+      "name": "全国各省",
+      "nameEn": "Other China",
+      "region": "国内"
+    },
+    {
+      "code": "ME",
+      "name": "中东",
+      "nameEn": "Middle East",
+      "region": "海外"
+    },
+    {
+      "code": "SEA",
+      "name": "东南亚",
+      "nameEn": "Southeast Asia",
+      "region": "海外"
+    },
+    {
+      "code": "AF",
+      "name": "非洲",
+      "nameEn": "Africa",
+      "region": "海外"
+    },
+    {
+      "code": "EUAM",
+      "name": "欧美",
+      "nameEn": "Europe & Americas",
+      "region": "海外"
+    },
+    {
+      "code": "OT",
+      "name": "其他地区",
+      "nameEn": "Other Regions",
+      "region": "海外"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1986,
+      "total": 100000000,
+      "items": [
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 60000000,
+          "rank": 1,
+          "share": 0.6,
+          "rankDelta": 0
+        },
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 40000000,
+          "rank": 2,
+          "share": 0.4,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "total": 600000000,
+      "items": [
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 350000000,
+          "rank": 1,
+          "share": 0.5833,
+          "rankDelta": 1
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 250000000,
+          "rank": 2,
+          "share": 0.4167,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "total": 10000000000,
+      "items": [
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 7000000000,
+          "rank": 1,
+          "share": 0.7,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 3000000000,
+          "rank": 2,
+          "share": 0.3,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "total": 26000000000,
+      "items": [
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 20500000000,
+          "rank": 1,
+          "share": 0.7885,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 5500000000,
+          "rank": 2,
+          "share": 0.2115,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "total": 40000000000,
+      "items": [
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 29500000000,
+          "rank": 1,
+          "share": 0.7375,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 6500000000,
+          "rank": 2,
+          "share": 0.1625,
+          "rankDelta": 0
+        },
+        {
+          "code": "ME",
+          "name": "中东",
+          "nameEn": "Middle East",
+          "region": "海外",
+          "value": 1200000000,
+          "rank": 3,
+          "share": 0.03,
+          "rankDelta": 0
+        },
+        {
+          "code": "SEA",
+          "name": "东南亚",
+          "nameEn": "Southeast Asia",
+          "region": "海外",
+          "value": 1000000000,
+          "rank": 4,
+          "share": 0.025,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUAM",
+          "name": "欧美",
+          "nameEn": "Europe & Americas",
+          "region": "海外",
+          "value": 1000000000,
+          "rank": 5,
+          "share": 0.025,
+          "rankDelta": 0
+        },
+        {
+          "code": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "海外",
+          "value": 400000000,
+          "rank": 6,
+          "share": 0.01,
+          "rankDelta": 0
+        },
+        {
+          "code": "OT",
+          "name": "其他地区",
+          "nameEn": "Other Regions",
+          "region": "海外",
+          "value": 400000000,
+          "rank": 7,
+          "share": 0.01,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "total": 100000000000,
+      "items": [
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 42000000000,
+          "rank": 1,
+          "share": 0.42,
+          "rankDelta": 0
+        },
+        {
+          "code": "ME",
+          "name": "中东",
+          "nameEn": "Middle East",
+          "region": "海外",
+          "value": 16000000000,
+          "rank": 2,
+          "share": 0.16,
+          "rankDelta": 1
+        },
+        {
+          "code": "SEA",
+          "name": "东南亚",
+          "nameEn": "Southeast Asia",
+          "region": "海外",
+          "value": 12000000000,
+          "rank": 3,
+          "share": 0.12,
+          "rankDelta": 1
+        },
+        {
+          "code": "EUAM",
+          "name": "欧美",
+          "nameEn": "Europe & Americas",
+          "region": "海外",
+          "value": 10000000000,
+          "rank": 4,
+          "share": 0.1,
+          "rankDelta": 1
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 8000000000,
+          "rank": 5,
+          "share": 0.08,
+          "rankDelta": -3
+        },
+        {
+          "code": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "海外",
+          "value": 7000000000,
+          "rank": 6,
+          "share": 0.07,
+          "rankDelta": 0
+        },
+        {
+          "code": "OT",
+          "name": "其他地区",
+          "nameEn": "Other Regions",
+          "region": "海外",
+          "value": 5000000000,
+          "rank": 7,
+          "share": 0.05,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 200000000000,
+      "items": [
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 50000000000,
+          "rank": 1,
+          "share": 0.25,
+          "rankDelta": 0
+        },
+        {
+          "code": "ME",
+          "name": "中东",
+          "nameEn": "Middle East",
+          "region": "海外",
+          "value": 36000000000,
+          "rank": 2,
+          "share": 0.18,
+          "rankDelta": 0
+        },
+        {
+          "code": "SEA",
+          "name": "东南亚",
+          "nameEn": "Southeast Asia",
+          "region": "海外",
+          "value": 30000000000,
+          "rank": 3,
+          "share": 0.15,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUAM",
+          "name": "欧美",
+          "nameEn": "Europe & Americas",
+          "region": "海外",
+          "value": 28000000000,
+          "rank": 4,
+          "share": 0.14,
+          "rankDelta": 0
+        },
+        {
+          "code": "OT",
+          "name": "其他地区",
+          "nameEn": "Other Regions",
+          "region": "海外",
+          "value": 26000000000,
+          "rank": 5,
+          "share": 0.13,
+          "rankDelta": 2
+        },
+        {
+          "code": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "海外",
+          "value": 20000000000,
+          "rank": 6,
+          "share": 0.1,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 10000000000,
+          "rank": 7,
+          "share": 0.05,
+          "rankDelta": -2
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "total": 350000000000,
+      "items": [
+        {
+          "code": "ME",
+          "name": "中东",
+          "nameEn": "Middle East",
+          "region": "海外",
+          "value": 63000000000,
+          "rank": 1,
+          "share": 0.18,
+          "rankDelta": 1
+        },
+        {
+          "code": "OT",
+          "name": "其他地区",
+          "nameEn": "Other Regions",
+          "region": "海外",
+          "value": 59500000000,
+          "rank": 2,
+          "share": 0.17,
+          "rankDelta": 3
+        },
+        {
+          "code": "SEA",
+          "name": "东南亚",
+          "nameEn": "Southeast Asia",
+          "region": "海外",
+          "value": 56000000000,
+          "rank": 3,
+          "share": 0.16,
+          "rankDelta": 0
+        },
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 52500000000,
+          "rank": 4,
+          "share": 0.15,
+          "rankDelta": -3
+        },
+        {
+          "code": "EUAM",
+          "name": "欧美",
+          "nameEn": "Europe & Americas",
+          "region": "海外",
+          "value": 52500000000,
+          "rank": 5,
+          "share": 0.15,
+          "rankDelta": -1
+        },
+        {
+          "code": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "海外",
+          "value": 45500000000,
+          "rank": 6,
+          "share": 0.13,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 21000000000,
+          "rank": 7,
+          "share": 0.06,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "total": 500000000000,
+      "items": [
+        {
+          "code": "OT",
+          "name": "其他地区",
+          "nameEn": "Other Regions",
+          "region": "海外",
+          "value": 100000000000,
+          "rank": 1,
+          "share": 0.2,
+          "rankDelta": 1
+        },
+        {
+          "code": "ME",
+          "name": "中东",
+          "nameEn": "Middle East",
+          "region": "海外",
+          "value": 90000000000,
+          "rank": 2,
+          "share": 0.18,
+          "rankDelta": -1
+        },
+        {
+          "code": "SEA",
+          "name": "东南亚",
+          "nameEn": "Southeast Asia",
+          "region": "海外",
+          "value": 80000000000,
+          "rank": 3,
+          "share": 0.16,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUAM",
+          "name": "欧美",
+          "nameEn": "Europe & Americas",
+          "region": "海外",
+          "value": 75000000000,
+          "rank": 4,
+          "share": 0.15,
+          "rankDelta": 1
+        },
+        {
+          "code": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "海外",
+          "value": 65000000000,
+          "rank": 5,
+          "share": 0.13,
+          "rankDelta": 1
+        },
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 60000000000,
+          "rank": 6,
+          "share": 0.12,
+          "rankDelta": -2
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 30000000000,
+          "rank": 7,
+          "share": 0.06,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "total": 700000000000,
+      "items": [
+        {
+          "code": "OT",
+          "name": "其他地区",
+          "nameEn": "Other Regions",
+          "region": "海外",
+          "value": 154000000000,
+          "rank": 1,
+          "share": 0.22,
+          "rankDelta": 0
+        },
+        {
+          "code": "ME",
+          "name": "中东",
+          "nameEn": "Middle East",
+          "region": "海外",
+          "value": 126000000000,
+          "rank": 2,
+          "share": 0.18,
+          "rankDelta": 0
+        },
+        {
+          "code": "SEA",
+          "name": "东南亚",
+          "nameEn": "Southeast Asia",
+          "region": "海外",
+          "value": 112000000000,
+          "rank": 3,
+          "share": 0.16,
+          "rankDelta": 0
+        },
+        {
+          "code": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "海外",
+          "value": 105000000000,
+          "rank": 4,
+          "share": 0.15,
+          "rankDelta": 1
+        },
+        {
+          "code": "EUAM",
+          "name": "欧美",
+          "nameEn": "Europe & Americas",
+          "region": "海外",
+          "value": 98000000000,
+          "rank": 5,
+          "share": 0.14,
+          "rankDelta": -1
+        },
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 56000000000,
+          "rank": 6,
+          "share": 0.08,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 49000000000,
+          "rank": 7,
+          "share": 0.07,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "total": 1000000000000,
+      "items": [
+        {
+          "code": "OT",
+          "name": "其他地区",
+          "nameEn": "Other Regions",
+          "region": "海外",
+          "value": 230000000000,
+          "rank": 1,
+          "share": 0.23,
+          "rankDelta": 0
+        },
+        {
+          "code": "ME",
+          "name": "中东",
+          "nameEn": "Middle East",
+          "region": "海外",
+          "value": 200000000000,
+          "rank": 2,
+          "share": 0.2,
+          "rankDelta": 0
+        },
+        {
+          "code": "SEA",
+          "name": "东南亚",
+          "nameEn": "Southeast Asia",
+          "region": "海外",
+          "value": 170000000000,
+          "rank": 3,
+          "share": 0.17,
+          "rankDelta": 0
+        },
+        {
+          "code": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "海外",
+          "value": 150000000000,
+          "rank": 4,
+          "share": 0.15,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUAM",
+          "name": "欧美",
+          "nameEn": "Europe & Americas",
+          "region": "海外",
+          "value": 140000000000,
+          "rank": 5,
+          "share": 0.14,
+          "rankDelta": 0
+        },
+        {
+          "code": "CN",
+          "name": "全国各省",
+          "nameEn": "Other China",
+          "region": "国内",
+          "value": 60000000000,
+          "rank": 6,
+          "share": 0.06,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "name": "浙江本地",
+          "nameEn": "Zhejiang Local",
+          "region": "国内",
+          "value": 50000000000,
+          "rank": 7,
+          "share": 0.05,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "first-market",
+      "year": 1982,
+      "entityCode": "ZJ",
+      "kind": "context",
+      "title": "义乌第一代小商品市场开市",
+      "titleEn": "First Yiwu market opens",
+      "description": "湖清门马路市场诞生，义乌正式开放小商品交易。",
+      "descriptionEn": "The first street market opens, marking the start of Yiwu's small commodities trade.",
+      "entityName": "浙江本地",
+      "rank": 1,
+      "value": 4000000
+    },
+    {
+      "id": "no1-china",
+      "year": 1991,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "成交额突破10亿，全国十大市场之首",
+      "titleEn": "Transactions exceed 1B RMB, #1 in China",
+      "description": "义乌小商品市场成交额突破10亿元，名列全国十大市场榜首。",
+      "descriptionEn": "Yiwu market transactions exceed 1 billion RMB, ranking first among China's top 10 markets.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "wto-entry",
+      "year": 2001,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "中国加入WTO，出口加速",
+      "titleEn": "China joins WTO, exports accelerate",
+      "description": "入世后义乌小商品出口从几乎为零开始快速攀升。",
+      "descriptionEn": "After WTO entry, Yiwu exports begin rapid growth from near zero.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "trade-surpass",
+      "year": 2005,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "国际贸易额首次超过国内贸易",
+      "titleEn": "International trade exceeds domestic trade",
+      "description": "义乌从一个内贸为主的批发市场，转型为全球性小商品出口枢纽。",
+      "descriptionEn": "Yiwu transforms from a domestic wholesale market into a global export hub.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "market-procurement",
+      "year": 2013,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "试行市场采购贸易方式",
+      "titleEn": "Market procurement trade pilot",
+      "description": "八部委联合发文，允许义乌试行市场采购贸易方式（1039代码），解决小商品拼箱组货出口难题。",
+      "descriptionEn": "Eight ministries approve market procurement trade (code 1039), solving the consolidation challenge for small commodities.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "yixinou",
+      "year": 2014,
+      "entityCode": "OT",
+      "kind": "context",
+      "title": "中欧班列义乌—马德里首发",
+      "titleEn": "Yiwu-Madrid railway launches",
+      "description": "全球最长货运班列开通，打通欧亚陆路物流通道。",
+      "descriptionEn": "The world's longest freight rail route opens, connecting Yiwu to Europe over land.",
+      "entityName": "其他地区",
+      "rank": 2,
+      "value": 59500000000
+    },
+    {
+      "id": "dubai-center",
+      "year": 2024,
+      "entityCode": "ME",
+      "kind": "context",
+      "title": "迪拜义乌中国小商品城运营",
+      "titleEn": "Dubai Yiwu market operational",
+      "description": "义乌在海外设立的第一个分市场，辐射中东、北非和欧洲。",
+      "descriptionEn": "Yiwu's first overseas branch market, serving the Middle East, North Africa, and Europe.",
+      "entityName": "中东",
+      "rank": 2,
+      "value": 170000000000
+    },
+    {
+      "id": "export-7307",
+      "year": 2025,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "context",
+      "title": "义乌出口额突破7307亿元",
+      "titleEn": "Yiwu exports reach 730.7B RMB",
+      "description": "义乌进出口总额达8364.99亿元，出口7307亿元，覆盖233个国家和地区。市场采购贸易占出口80.1%。",
+      "descriptionEn": "Yiwu total trade reaches 836.5B RMB, exports 730.7B RMB, reaching 233 countries. Market procurement accounts for 80.1%.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    }
+  ]
+}

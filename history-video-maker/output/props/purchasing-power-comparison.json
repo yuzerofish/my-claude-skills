@@ -1,0 +1,578 @@
+{
+  "slug": "purchasing-power-comparison",
+  "data": {
+    "slug": "purchasing-power-comparison",
+    "title": "100美元在中美泰三国购买力对比",
+    "titleEn": "100 USD Purchasing Power: USA vs China vs Thailand",
+    "summary": "从街头小吃到市中心房租，对比100美元在泰国、中国、美国三国的真实购买力。",
+    "summaryEn": "Compare how far 100 USD goes across the USA, China, and Thailand — from street food to downtown rent.",
+    "sourceLabel": "100美元实验、泰国大使馆生活成本指南、Numbeo 购买力数据",
+    "sourceLabelEn": "100 Dollar Experiment, Thai Embassy Cost of Living Guide, Numbeo",
+    "sourceUrl": "https://www.numbeo.com/cost-of-living/",
+    "sourceNote": "数据基于2025年公开物价资料整理，采用价格区间中值计算相对购买力指数（美国=100）。实际购买力受品牌、城市和促销活动影响。",
+    "sourceNoteEn": "Data compiled from 2025 public price sources. Relative purchasing power index calculated at midpoint of price ranges (US=100). Actual value varies by brand, city, and promotions.",
+    "sourcePages": [
+      {
+        "year": 2025,
+        "title": "100美元实验 — 虎嗅",
+        "url": "https://www.huxiu.com/article/4818803.html"
+      },
+      {
+        "year": 2025,
+        "title": "Thailand Cost of Living — Thai Embassy",
+        "url": "https://www.thaiembassy.com/thailand/thailand-cost-of-living"
+      },
+      {
+        "year": 2025,
+        "title": "Numbeo Cost of Living",
+        "url": "https://www.numbeo.com/cost-of-living/"
+      }
+    ],
+    "unit": "购买力指数（美国=100）",
+    "unitShort": "指数",
+    "valueKind": "count",
+    "timeLabel": "消费类别",
+    "timeLabelEn": "Category",
+    "timeValuePrefix": "类别 ",
+    "axisRetreatThreshold": 0.1,
+    "startYear": 2014,
+    "endYear": 2024,
+    "entities": [
+      {
+        "code": "USA",
+        "iso2": "US",
+        "name": "美国",
+        "nameEn": "USA",
+        "region": "北美"
+      },
+      {
+        "code": "CHN",
+        "iso2": "CN",
+        "name": "中国",
+        "nameEn": "China",
+        "region": "东亚"
+      },
+      {
+        "code": "THA",
+        "iso2": "TH",
+        "name": "泰国",
+        "nameEn": "Thailand",
+        "region": "东南亚"
+      }
+    ],
+    "frames": [
+      {
+        "year": 2014,
+        "total": 940,
+        "items": [
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 511,
+            "rank": 1,
+            "share": 0.544,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 329,
+            "rank": 2,
+            "share": 0.35,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 3,
+            "share": 0.106,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "total": 413,
+        "items": [
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 168,
+            "rank": 1,
+            "share": 0.407,
+            "rankDelta": 1
+          },
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 145,
+            "rank": 2,
+            "share": 0.351,
+            "rankDelta": -1
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 3,
+            "share": 0.242,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "total": 587,
+        "items": [
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 317,
+            "rank": 1,
+            "share": 0.54,
+            "rankDelta": 0
+          },
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 170,
+            "rank": 2,
+            "share": 0.29,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 3,
+            "share": 0.17,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "total": 286,
+        "items": [
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 105,
+            "rank": 1,
+            "share": 0.367,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 2,
+            "share": 0.35,
+            "rankDelta": 1
+          },
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 81,
+            "rank": 3,
+            "share": 0.283,
+            "rankDelta": -1
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "total": 575,
+        "items": [
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 262,
+            "rank": 1,
+            "share": 0.456,
+            "rankDelta": 2
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 213,
+            "rank": 2,
+            "share": 0.37,
+            "rankDelta": -1
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 3,
+            "share": 0.174,
+            "rankDelta": -1
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "total": 302,
+        "items": [
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 111,
+            "rank": 1,
+            "share": 0.368,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 2,
+            "share": 0.331,
+            "rankDelta": 1
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 91,
+            "rank": 3,
+            "share": 0.301,
+            "rankDelta": -1
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "total": 252,
+        "items": [
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 1,
+            "share": 0.397,
+            "rankDelta": 1
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 76,
+            "rank": 2,
+            "share": 0.302,
+            "rankDelta": 1
+          },
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 76,
+            "rank": 3,
+            "share": 0.302,
+            "rankDelta": -2
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "total": 540,
+        "items": [
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 273,
+            "rank": 1,
+            "share": 0.506,
+            "rankDelta": 2
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 167,
+            "rank": 2,
+            "share": 0.309,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 3,
+            "share": 0.185,
+            "rankDelta": -2
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "total": 604,
+        "items": [
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 273,
+            "rank": 1,
+            "share": 0.452,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 231,
+            "rank": 2,
+            "share": 0.382,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 3,
+            "share": 0.166,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "total": 1157,
+        "items": [
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 682,
+            "rank": 1,
+            "share": 0.589,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 375,
+            "rank": 2,
+            "share": 0.324,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 3,
+            "share": 0.086,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "total": 764,
+        "items": [
+          {
+            "code": "THA",
+            "iso2": "TH",
+            "name": "泰国",
+            "nameEn": "Thailand",
+            "region": "东南亚",
+            "value": 450,
+            "rank": 1,
+            "share": 0.589,
+            "rankDelta": 0
+          },
+          {
+            "code": "CHN",
+            "iso2": "CN",
+            "name": "中国",
+            "nameEn": "China",
+            "region": "东亚",
+            "value": 214,
+            "rank": 2,
+            "share": 0.28,
+            "rankDelta": 0
+          },
+          {
+            "code": "USA",
+            "iso2": "US",
+            "name": "美国",
+            "nameEn": "USA",
+            "region": "北美",
+            "value": 100,
+            "rank": 3,
+            "share": 0.131,
+            "rankDelta": 0
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "street-food",
+        "year": 2014,
+        "entityCode": "THA",
+        "kind": "context",
+        "title": "街头一餐：泰国仅$2.25",
+        "titleEn": "Street meal: Thailand $2.25",
+        "description": "泰国街头猪脚饭约$1.7，芒果糯米饭$3.5-4.3，购买力是美国5倍。",
+        "descriptionEn": "Thai street food costs $1.7-4.3, offering 5x the purchasing power of the US.",
+        "entityName": "泰国",
+        "rank": 1,
+        "value": 511
+      },
+      {
+        "id": "milk-close",
+        "year": 2017,
+        "entityCode": null,
+        "kind": "context",
+        "title": "牛奶价格三国接近",
+        "titleEn": "Milk prices nearly equal",
+        "description": "1升牛奶三国价格几乎一样，中美差距最小的一项。",
+        "descriptionEn": "Milk is one category where prices are nearly the same across all three countries.",
+        "entityName": null,
+        "rank": null,
+        "value": null
+      },
+      {
+        "id": "gas-advantage",
+        "year": 2020,
+        "entityCode": "USA",
+        "kind": "context",
+        "title": "汽油美国反而最便宜",
+        "titleEn": "Gas is cheapest in the US",
+        "description": "美国汽油$0.72/升，中泰均为$0.9-1.0，美国难得便宜的品类。",
+        "descriptionEn": "US gas at $0.72/L is cheaper than China and Thailand's $0.9-1.0.",
+        "entityName": "美国",
+        "rank": 1,
+        "value": 100
+      },
+      {
+        "id": "haircut-gap",
+        "year": 2023,
+        "entityCode": "THA",
+        "kind": "context",
+        "title": "理发价差13倍",
+        "titleEn": "13x haircut price gap",
+        "description": "美国理发$25-50，泰国仅$3-8，100美元在泰国可以理18次头。",
+        "descriptionEn": "US haircut $25-50 vs Thailand $3-8. $100 covers 18 haircuts in Thailand.",
+        "entityName": "泰国",
+        "rank": 1,
+        "value": 682
+      },
+      {
+        "id": "rent-gap",
+        "year": 2024,
+        "entityCode": "THA",
+        "kind": "context",
+        "title": "市中心房租相差4.5倍",
+        "titleEn": "4.5x downtown rent gap",
+        "description": "美国市中心一居室月租$1,500-3,000，曼谷仅$300-700。",
+        "descriptionEn": "US downtown 1BR rent $1,500-3,000 vs Bangkok $300-700.",
+        "entityName": "泰国",
+        "rank": 1,
+        "value": 450
+      }
+    ]
+  },
+  "copy": {
+    "platformTitle": "100美元在中美泰三国购买力对比：泰国≈中国>美国",
+    "coverKicker": "2014 → 2024 · 三国购买力",
+    "coverHeadline": "100美元在三国\n购买力差多少？",
+    "coverSubline": "泰国≈中国>美国，街头美食到房租差距惊人",
+    "coverBadge": "11大消费类别对比",
+    "hook": "同样100美元，在泰国、中国还是美国更经花？",
+    "intro": "从街头小吃到市中心房租，100美元在中美泰三国的真实购买力。",
+    "insight": "泰国在食品和服务上最便宜（100美元够50份街头小吃），中国在日用商品上碾压（数据线$2 vs $10+），美国只在汽油和牛肉上略有优势。整体排序：泰国≈中国>美国。",
+    "cta": "去 shapeof.world 看看100美元在不同地方到底值多少。",
+    "siteLine": "「世界的形状 Shape of World」把动态排名、时间轴和事件节点，做成可以探索的真实世界历史。",
+    "sourceLine": "原始数据：100美元实验、泰国大使馆生活成本指南、Numbeo 购买力数据"
+  },
+  "durationSeconds": 30,
+  "musicId": "hd235-epic-inspire",
+  "musicSrc": "/music/HD235大气震撼史诗宣传励志.mp3"
+}

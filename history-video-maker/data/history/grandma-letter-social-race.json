@@ -1,0 +1,856 @@
+{
+  "slug": "grandma-letter-social-race",
+  "title": "《给阿嬷的情书》各平台话题量排位赛",
+  "titleEn": "Letter to Grandma Social Platform Topic Volume Race",
+  "summary": "从4月30日上映到5月18日，看《给阿嬷的情书》在各大社交媒体平台的话题量爆发式增长与王座更替。",
+  "summaryEn": "From Apr 30 to May 18, track the explosive growth of 'Letter to Grandma' topic volume across social media platforms.",
+  "sourceLabel": "公开报道 + AI 估算",
+  "sourceLabelEn": "Public reports + AI estimates",
+  "sourceUrl": "https://shapeof.world/history/letter-to-grandma-social-race",
+  "sourceNote": "话题量口径为各平台单日活跃话题讨论量（阅读量、播放量、讨论量加权汇总），基于公开报道和AI估算。",
+  "sourceNoteEn": "Topic volume is a daily weighted aggregate of reads, plays, and discussions across platforms, based on public reports and AI estimates.",
+  "unit": "话题量",
+  "unitShort": "话题量",
+  "valueKind": "topic-volume",
+  "timeLabel": "上映第 1 — 19 天",
+  "timeLabelEn": "Day 1-19 since release",
+  "timeValuePrefix": "第 ",
+  "timeValueSuffix": " 天",
+  "timeLabels": {
+    "1": "D1 (4/30)",
+    "2": "D2 (5/1)",
+    "3": "D3 (5/2)",
+    "4": "D4 (5/3)",
+    "5": "D5 (5/4)",
+    "6": "D6 (5/5)",
+    "7": "D7 (5/6)",
+    "8": "D8 (5/7)",
+    "9": "D9 (5/8)",
+    "10": "D10 (5/9)",
+    "11": "D11 (5/10)",
+    "12": "D12 (5/11)",
+    "13": "D13 (5/12)",
+    "14": "D14 (5/13)",
+    "15": "D15 (5/14)",
+    "16": "D16 (5/15)",
+    "17": "D17 (5/16)",
+    "18": "D18 (5/17)",
+    "19": "D19 (5/18)"
+  },
+  "referenceData": {
+    "label": "累计票房",
+    "values": {
+      "1": 3770000,
+      "2": 10500000,
+      "3": 18060000,
+      "4": 28460000,
+      "5": 35000000,
+      "6": 45000000,
+      "7": 55000000,
+      "8": 70000000,
+      "9": 85000000,
+      "10": 100000000,
+      "11": 137000000,
+      "12": 160000000,
+      "13": 190000000,
+      "14": 205000000,
+      "15": 235000000,
+      "16": 300000000,
+      "17": 400000000,
+      "18": 505000000,
+      "19": 563000000
+    },
+    "format": "auto",
+    "color": "#b35d45"
+  },
+  "startYear": 1,
+  "endYear": 19,
+  "entities": [
+    {
+      "code": "DY",
+      "iso2": "DY",
+      "name": "抖音",
+      "nameEn": "Douyin",
+      "region": "短视频"
+    },
+    {
+      "code": "WB",
+      "iso2": "WB",
+      "name": "微博",
+      "nameEn": "Weibo",
+      "region": "社交平台"
+    },
+    {
+      "code": "XHS",
+      "iso2": "XHS",
+      "name": "小红书",
+      "nameEn": "Xiaohongshu",
+      "region": "生活方式"
+    },
+    {
+      "code": "BL",
+      "iso2": "BL",
+      "name": "B站",
+      "nameEn": "Bilibili",
+      "region": "视频社区"
+    },
+    {
+      "code": "ZH",
+      "iso2": "ZH",
+      "name": "知乎",
+      "nameEn": "Zhihu",
+      "region": "问答社区"
+    },
+    {
+      "code": "DB",
+      "iso2": "DB",
+      "name": "豆瓣",
+      "nameEn": "Douban",
+      "region": "影评社区"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1,
+      "total": 55561000,
+      "items": [
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 50000000,
+          "rank": 1,
+          "share": 0.9
+        },
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 5000000,
+          "rank": 2,
+          "share": 0.09
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 500000,
+          "rank": 3,
+          "share": 0.009
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 50000,
+          "rank": 4,
+          "share": 0.001
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 10000,
+          "rank": 5,
+          "share": 0.0
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 1000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 3,
+      "total": 96713000,
+      "items": [
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 80000000,
+          "rank": 1,
+          "share": 0.827
+        },
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 15000000,
+          "rank": 2,
+          "share": 0.155
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 1500000,
+          "rank": 3,
+          "share": 0.016
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 150000,
+          "rank": 4,
+          "share": 0.002
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 60000,
+          "rank": 5,
+          "share": 0.001
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 3000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 5,
+      "total": 135705000,
+      "items": [
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 100000000,
+          "rank": 1,
+          "share": 0.737
+        },
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 30000000,
+          "rank": 2,
+          "share": 0.221
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 5000000,
+          "rank": 3,
+          "share": 0.037
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 500000,
+          "rank": 4,
+          "share": 0.004
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 200000,
+          "rank": 5,
+          "share": 0.001
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 5000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 7,
+      "total": 192010000,
+      "items": [
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 120000000,
+          "rank": 1,
+          "share": 0.625
+        },
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 60000000,
+          "rank": 2,
+          "share": 0.312
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 10000000,
+          "rank": 3,
+          "share": 0.052
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 1500000,
+          "rank": 4,
+          "share": 0.008
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 500000,
+          "rank": 5,
+          "share": 0.003
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 10000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 9,
+      "total": 293320000,
+      "items": [
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 150000000,
+          "rank": 1,
+          "share": 0.511
+        },
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 120000000,
+          "rank": 2,
+          "share": 0.409
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 20000000,
+          "rank": 3,
+          "share": 0.068
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 2500000,
+          "rank": 4,
+          "share": 0.009
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 800000,
+          "rank": 5,
+          "share": 0.003
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 20000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 10,
+      "total": 386045000,
+      "items": [
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 200000000,
+          "rank": 1,
+          "share": 0.518,
+          "rankDelta": 1
+        },
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 150000000,
+          "rank": 2,
+          "share": 0.389,
+          "rankDelta": -1
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 30000000,
+          "rank": 3,
+          "share": 0.078
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 4000000,
+          "rank": 4,
+          "share": 0.01
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 2000000,
+          "rank": 5,
+          "share": 0.005
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 45000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 11,
+      "total": 1060060000,
+      "items": [
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 700000000,
+          "rank": 1,
+          "share": 0.66
+        },
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 300000000,
+          "rank": 2,
+          "share": 0.283
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 50000000,
+          "rank": 3,
+          "share": 0.047
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 6000000,
+          "rank": 4,
+          "share": 0.006
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 4000000,
+          "rank": 5,
+          "share": 0.004
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 60000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 14,
+      "total": 1434075000,
+      "items": [
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 900000000,
+          "rank": 1,
+          "share": 0.628
+        },
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 450000000,
+          "rank": 2,
+          "share": 0.314
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 70000000,
+          "rank": 3,
+          "share": 0.049
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 8000000,
+          "rank": 4,
+          "share": 0.006
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 6000000,
+          "rank": 5,
+          "share": 0.004
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 75000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 16,
+      "total": 1598080000,
+      "items": [
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 1000000000,
+          "rank": 1,
+          "share": 0.626
+        },
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 500000000,
+          "rank": 2,
+          "share": 0.313
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 80000000,
+          "rank": 3,
+          "share": 0.05
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 10000000,
+          "rank": 4,
+          "share": 0.006
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 8000000,
+          "rank": 5,
+          "share": 0.005
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 80000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 19,
+      "total": 1375140000,
+      "items": [
+        {
+          "code": "WB",
+          "iso2": "WB",
+          "name": "微博",
+          "nameEn": "Weibo",
+          "region": "社交平台",
+          "value": 800000000,
+          "rank": 1,
+          "share": 0.582
+        },
+        {
+          "code": "DY",
+          "iso2": "DY",
+          "name": "抖音",
+          "nameEn": "Douyin",
+          "region": "短视频",
+          "value": 500000000,
+          "rank": 2,
+          "share": 0.364
+        },
+        {
+          "code": "XHS",
+          "iso2": "XHS",
+          "name": "小红书",
+          "nameEn": "Xiaohongshu",
+          "region": "生活方式",
+          "value": 60000000,
+          "rank": 3,
+          "share": 0.044
+        },
+        {
+          "code": "BL",
+          "iso2": "BL",
+          "name": "B站",
+          "nameEn": "Bilibili",
+          "region": "视频社区",
+          "value": 10000000,
+          "rank": 4,
+          "share": 0.007
+        },
+        {
+          "code": "ZH",
+          "iso2": "ZH",
+          "name": "知乎",
+          "nameEn": "Zhihu",
+          "region": "问答社区",
+          "value": 5000000,
+          "rank": 5,
+          "share": 0.004
+        },
+        {
+          "code": "DB",
+          "iso2": "DB",
+          "name": "豆瓣",
+          "nameEn": "Douban",
+          "region": "影评社区",
+          "value": 140000,
+          "rank": 6,
+          "share": 0.0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "release-day",
+      "year": 1,
+      "entityCode": "DY",
+      "kind": "context",
+      "title": "全国上映·开局低调",
+      "titleEn": "Nationwide release, quiet start",
+      "description": "4/30 全国上映，首日排片仅 1.6%，全素人潮汕方言电影靠口碑缓慢开局，抖音短视频二创开始传播。",
+      "descriptionEn": "Apr 30 nationwide release with only 1.6% screening share, all-amateur Teochew-dialect film starts slow.",
+      "entityName": "抖音",
+      "rank": 1,
+      "value": 50000000
+    },
+    {
+      "id": "nationwide-expansion",
+      "year": 5,
+      "entityCode": null,
+      "kind": "context",
+      "title": "扩映全国·口碑萌芽",
+      "titleEn": "Nationwide expansion, WOM begins",
+      "description": "5/3 扩映全国，首个周末排片升至 6.4%，自来水效应在小红书、抖音开始涌现。",
+      "descriptionEn": "May 3 expansion nationwide, first weekend sees screenings rise to 6.4%, organic WOM emerges on XHS and Douyin.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "douban-rating-boom",
+      "year": 7,
+      "entityCode": "DB",
+      "kind": "context",
+      "title": "豆瓣开分 9.0",
+      "titleEn": "Douban rating hits 9.0",
+      "description": "豆瓣开分 9.0（后升至 9.1），成为 2018 年以来首部评分破 9 的国产非纪录片电影，话题全面引爆。",
+      "descriptionEn": "Douban opens at 9.0 (later rises to 9.1), first non-documentary Chinese film since 2018 to break 9.0,话题 explodes.",
+      "entityName": "豆瓣",
+      "rank": 7,
+      "value": 10000
+    },
+    {
+      "id": "weibo-overtakes",
+      "year": 10,
+      "entityCode": "WB",
+      "kind": "context",
+      "title": "微博反超抖音登顶",
+      "titleEn": "Weibo overtakes Douyin",
+      "description": "5/9 口碑持续发酵，业内人士公开力荐，微博热搜引爆讨论，微博以 2亿 反超抖音 1.5亿 登顶榜首。",
+      "descriptionEn": "May 9, word-of-mouth continues, industry insiders recommend, Weibo trending explodes as Weibo overtakes Douyin.",
+      "entityName": "微博",
+      "rank": 1,
+      "value": 200000000
+    },
+    {
+      "id": "mothers-day-explosion",
+      "year": 11,
+      "entityCode": "WB",
+      "kind": "context",
+      "title": "母亲节·全网爆火",
+      "titleEn": "Mother's Day explosion",
+      "description": "母亲节单日票房 3605 万首登日冠，韩寒、陈妍希等明星力挺，微博 7亿 断层领先。",
+      "descriptionEn": "Mother's Day single-day BO 36M takes #1, celebrities endorse, Weibo leads with 700M.",
+      "entityName": "微博",
+      "rank": 1,
+      "value": 700000000
+    },
+    {
+      "id": "cannes-milestone",
+      "year": 16,
+      "entityCode": null,
+      "kind": "context",
+      "title": "戛纳亮相·央媒定调",
+      "titleEn": "Cannes debut, state media praise",
+      "description": "票房破 3 亿，戛纳市场放映，单日票房破亿，人民日报、新华社、央视高度评价。",
+      "descriptionEn": "BO breaks 300M, Cannes market screening, single-day BO hits 100M, praised by People's Daily, Xinhua, CCTV.",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    }
+  ]
+}

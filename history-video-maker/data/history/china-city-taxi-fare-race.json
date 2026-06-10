@@ -1,0 +1,1474 @@
+{
+  "slug": "china-city-taxi-fare-race",
+  "title": "中国城市3公里打车费排名变化",
+  "titleEn": "China City 3km Taxi Fare Race",
+  "summary": "从2007到2026年，看中国主要城市3公里出租车费排名如何变化——深圳从最贵跌至中游，上海从11元涨到16元领跑全国。",
+  "summaryEn": "From 2007 to 2026, track how 3km taxi fares changed across major Chinese cities. Shenzhen fell from most expensive to mid-pack while Shanghai rose from 11 to 16 yuan to lead.",
+  "sourceLabel": "各城市发改委出租车运价调整公告 + 公开媒体报道",
+  "sourceLabelEn": "City发改委(NDRC) taxi fare adjustment notices + public media reports",
+  "sourceUrl": "https://www.autohome.com.cn/",
+  "sourceNote": "数据为城市3公里出租车巡游车价格（基础起步价体系），不含燃油附加费和夜间加价。\n网约车价格因补贴波动大，不在本数据集范围内。\n中间年份为线性插值。",
+  "sourceNoteEn": "3km taxi fare (base flag-down rate + distance charge), excluding fuel surcharges and night rates. Ride-hailing prices excluded due to subsidy volatility.",
+  "sourcePages": [
+    {
+      "year": 2006,
+      "title": "北京出租车价格上调至2元/公里",
+      "url": "https://news.sina.com.cn/c/edu/2006-05-20/09498977656s.shtml"
+    },
+    {
+      "year": 2009,
+      "title": "上海出租车调价 平均提价10%",
+      "url": "http://china.zjol.com.cn/05china/system/2009/10/10/015901370.shtml"
+    },
+    {
+      "year": 2013,
+      "title": "北京出租车30年调价历程",
+      "url": "http://politics.people.com.cn/n/2013/0610/c70731-21808246.html"
+    },
+    {
+      "year": 2017,
+      "title": "深圳红绿并轨统一运价",
+      "url": "https://news.sina.com.cn/c/2017-05-05/doc-ifyeycte8827054.shtml"
+    }
+  ],
+  "unit": "元/3公里",
+  "unitShort": "元",
+  "valueKind": "currency-cny",
+  "axisRetreatThreshold": 0.25,
+  "startYear": 2007,
+  "endYear": 2026,
+  "entities": [
+    {
+      "code": "SH",
+      "iso2": "CN",
+      "name": "上海",
+      "nameEn": "Shanghai",
+      "region": "华东"
+    },
+    {
+      "code": "BJ",
+      "iso2": "CN",
+      "name": "北京",
+      "nameEn": "Beijing",
+      "region": "华北"
+    },
+    {
+      "code": "SZ",
+      "iso2": "CN",
+      "name": "深圳",
+      "nameEn": "Shenzhen",
+      "region": "华南"
+    },
+    {
+      "code": "HZ",
+      "iso2": "CN",
+      "name": "杭州",
+      "nameEn": "Hangzhou",
+      "region": "华东"
+    },
+    {
+      "code": "GZ",
+      "iso2": "CN",
+      "name": "广州",
+      "nameEn": "Guangzhou",
+      "region": "华南"
+    },
+    {
+      "code": "CD",
+      "iso2": "CN",
+      "name": "成都",
+      "nameEn": "Chengdu",
+      "region": "西南"
+    }
+  ],
+  "frames": [
+    {
+      "year": 2007,
+      "total": 59.2,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 11,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 10,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 10,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 8.8,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 7,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "total": 59.2,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 11,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 10,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 10,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 8.8,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 7,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "total": 60.2,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 12,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 10,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 10,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 8.8,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 7,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 63.1,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 12,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 10,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 10,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 5,
+          "rankDelta": 1
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 8.8,
+          "rank": 6,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "total": 65.1,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 12,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 11,
+          "rank": 3,
+          "rankDelta": 1
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 10,
+          "rank": 4,
+          "rankDelta": -1
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 9.8,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "total": 65.1,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 12,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 11,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 10,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 9.8,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "total": 68.1,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 1,
+          "rankDelta": 3
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 2,
+          "rankDelta": -1
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 12,
+          "rank": 3,
+          "rankDelta": -1
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 11,
+          "rank": 4,
+          "rankDelta": -1
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 9.8,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "total": 69.6,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 12,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 11.3,
+          "rank": 4,
+          "rankDelta": 2
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 11,
+          "rank": 5,
+          "rankDelta": -1
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "total": 71.6,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 14,
+          "rank": 1,
+          "rankDelta": 2
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": -1
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 3,
+          "rankDelta": -1
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 11.3,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 11,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "total": 71.6,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 14,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.4,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 11.3,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 11,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "total": 71.8,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 14,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 11.3,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 11,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "total": 71.8,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 14,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 11.3,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 11,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "total": 75.8,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 16,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 13,
+          "rank": 3,
+          "rankDelta": 2
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 4,
+          "rankDelta": -1
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 11.3,
+          "rank": 5,
+          "rankDelta": -1
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "total": 76.5,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 16,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 13,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 12,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "total": 76.5,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 16,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 13,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 12,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "total": 76.5,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 16,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 13,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 12,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 9.9,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "total": 76.6,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 16,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 13,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 12,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 10,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "total": 76.6,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 16,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 13,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 12,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 10,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "total": 76.6,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 16,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 13,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 12,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 10,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "total": 76.6,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 16,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 13,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "华东",
+          "value": 13,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 12.6,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 12,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "code": "CD",
+          "iso2": "CN",
+          "name": "成都",
+          "nameEn": "Chengdu",
+          "region": "西南",
+          "value": 10,
+          "rank": 6,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "e01",
+      "year": 2010,
+      "entityCode": null,
+      "kind": "milestone",
+      "title": "成都调价，垫底城市追赶",
+      "titleEn": "Chengdu adjusts, catching up",
+      "description": "成都起步价从7元涨至9.9元，仍是全国最低梯队",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e02",
+      "year": 2012,
+      "entityCode": null,
+      "kind": "milestone",
+      "title": "滴滴出行成立",
+      "titleEn": "Didi Chuxing Founded",
+      "description": "网约车开始改变出行市场，后来逐步推高打车价格",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e03",
+      "year": 2013,
+      "entityCode": "BJ",
+      "kind": "milestone",
+      "title": "北京大幅涨价",
+      "titleEn": "Beijing big price hike",
+      "description": "北京起步价从10涨至13元，深圳保持最贵",
+      "entityName": "北京",
+      "rank": 1
+    },
+    {
+      "id": "e04",
+      "year": 2015,
+      "entityCode": "SH",
+      "kind": "milestone",
+      "title": "上海涨价至14元",
+      "titleEn": "Shanghai rises to 14 yuan",
+      "description": "上海超越深圳成为全国打车最贵城市",
+      "entityName": "上海",
+      "rank": 1
+    },
+    {
+      "id": "e05",
+      "year": 2019,
+      "entityCode": null,
+      "kind": "milestone",
+      "title": "上海16元领跑，杭州涨至13元",
+      "titleEn": "Shanghai 16 leads, Hangzhou 13",
+      "description": "上海3公里打车费达16元，杭州北京并列13元",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e06",
+      "year": 2020,
+      "entityCode": "GZ",
+      "kind": "milestone",
+      "title": "广州涨至12元",
+      "titleEn": "Guangzhou rises to 12 yuan",
+      "description": "广州12元/3公里，各城市从成本差异转向趋同",
+      "entityName": "广州",
+      "rank": 4
+    }
+  ]
+}

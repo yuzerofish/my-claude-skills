@@ -1,0 +1,229 @@
+{
+  "slug": "yiwu-six-untold-stories",
+  "title": "六个被遗漏的义乌故事",
+  "titleEn": "Six Untold Stories About Yiwu",
+  "summary": "六个被中外媒体遗漏的义乌故事——从圣诞工厂劳工的隐痛，到农妇拍桌改变一座城市。排名从第6位到第1位，故事性越来越强。",
+  "summaryEn": "Six untold stories about Yiwu that both Chinese and Western media missed — ranked from 6th to 1st by emotional impact.",
+  "showFlags": false,
+  "sourceLabel": "义乌叙事缺席者分析报告 / 公开报道综合整理",
+  "sourceLabelEn": "Yiwu Narrative Absence Analysis Report / Public Reports",
+  "sourceUrl": "https://shapeof.world/history/yiwu-six-untold-stories",
+  "sourceNote": "基于义乌叙事缺席者分析报告改编。故事内容综合自新华社、人民日报、Daily Mail、CNN、SCMP、World Press Photo等媒体公开报道及当事人访谈。",
+  "sourceNoteEn": "Based on the Yiwu Narrative Absence Analysis Report. Sourced from Xinhua, People's Daily, Daily Mail, CNN, SCMP, World Press Photo, and interviews.",
+  "sourcePages": [
+    {
+      "year": 2025,
+      "title": "义乌叙事缺席者分析报告 — 六个被遗漏的故事",
+      "url": "https://shapeof.world/"
+    }
+  ],
+  "unit": "分",
+  "unitShort": "",
+  "valueKind": "count",
+  "axisRetreatThreshold": 0.18,
+  "startYear": 6,
+  "endYear": 1,
+  "timeLabel": "排名",
+  "timeLabelEn": "Rank",
+  "timeValueSuffix": "",
+  "themeId": "trade-route",
+  "musicId": "hd235-riding-waves",
+  "entities": [
+    {
+      "code": "S06",
+      "name": "圣诞工厂",
+      "nameEn": "Christmas Factory",
+      "region": ""
+    },
+    {
+      "code": "S05",
+      "name": "直播村兴衰",
+      "nameEn": "Live Village",
+      "region": ""
+    },
+    {
+      "code": "S04",
+      "name": "个体突围",
+      "nameEn": "Individual Breakthrough",
+      "region": ""
+    },
+    {
+      "code": "S03",
+      "name": "三代传承",
+      "nameEn": "Three Generations",
+      "region": ""
+    },
+    {
+      "code": "S02",
+      "name": "商户韧性",
+      "nameEn": "Merchant Resilience",
+      "region": ""
+    },
+    {
+      "code": "S01",
+      "name": "拍桌变革",
+      "nameEn": "Desk Reform",
+      "region": ""
+    }
+  ],
+  "frames": [
+    {
+      "year": 6,
+      "total": 250,
+      "items": [
+        {"code": "S06", "name": "圣诞工厂", "nameEn": "Christmas Factory", "region": "", "value": 100, "rank": 1, "share": 0.40, "rankDelta": 0},
+        {"code": "S05", "name": "直播村兴衰", "nameEn": "Live Village", "region": "", "value": 30, "rank": 2, "share": 0.12, "rankDelta": 0},
+        {"code": "S04", "name": "个体突围", "nameEn": "Individual Breakthrough", "region": "", "value": 30, "rank": 3, "share": 0.12, "rankDelta": 0},
+        {"code": "S03", "name": "三代传承", "nameEn": "Three Generations", "region": "", "value": 30, "rank": 4, "share": 0.12, "rankDelta": 0},
+        {"code": "S02", "name": "商户韧性", "nameEn": "Merchant Resilience", "region": "", "value": 30, "rank": 5, "share": 0.12, "rankDelta": 0},
+        {"code": "S01", "name": "拍桌变革", "nameEn": "Desk Reform", "region": "", "value": 30, "rank": 6, "share": 0.12, "rankDelta": 0}
+      ]
+    },
+    {
+      "year": 5,
+      "total": 260,
+      "items": [
+        {"code": "S05", "name": "直播村兴衰", "nameEn": "Live Village", "region": "", "value": 100, "rank": 1, "share": 0.38, "rankDelta": 1},
+        {"code": "S06", "name": "圣诞工厂", "nameEn": "Christmas Factory", "region": "", "value": 40, "rank": 2, "share": 0.15, "rankDelta": -1},
+        {"code": "S04", "name": "个体突围", "nameEn": "Individual Breakthrough", "region": "", "value": 30, "rank": 3, "share": 0.12, "rankDelta": 0},
+        {"code": "S03", "name": "三代传承", "nameEn": "Three Generations", "region": "", "value": 30, "rank": 4, "share": 0.12, "rankDelta": 0},
+        {"code": "S02", "name": "商户韧性", "nameEn": "Merchant Resilience", "region": "", "value": 30, "rank": 5, "share": 0.12, "rankDelta": 0},
+        {"code": "S01", "name": "拍桌变革", "nameEn": "Desk Reform", "region": "", "value": 30, "rank": 6, "share": 0.12, "rankDelta": 0}
+      ]
+    },
+    {
+      "year": 4,
+      "total": 270,
+      "items": [
+        {"code": "S04", "name": "个体突围", "nameEn": "Individual Breakthrough", "region": "", "value": 100, "rank": 1, "share": 0.37, "rankDelta": 2},
+        {"code": "S05", "name": "直播村兴衰", "nameEn": "Live Village", "region": "", "value": 40, "rank": 2, "share": 0.15, "rankDelta": -1},
+        {"code": "S06", "name": "圣诞工厂", "nameEn": "Christmas Factory", "region": "", "value": 40, "rank": 3, "share": 0.15, "rankDelta": -1},
+        {"code": "S03", "name": "三代传承", "nameEn": "Three Generations", "region": "", "value": 30, "rank": 4, "share": 0.11, "rankDelta": 0},
+        {"code": "S02", "name": "商户韧性", "nameEn": "Merchant Resilience", "region": "", "value": 30, "rank": 5, "share": 0.11, "rankDelta": 0},
+        {"code": "S01", "name": "拍桌变革", "nameEn": "Desk Reform", "region": "", "value": 30, "rank": 6, "share": 0.11, "rankDelta": 0}
+      ]
+    },
+    {
+      "year": 3,
+      "total": 280,
+      "items": [
+        {"code": "S03", "name": "三代传承", "nameEn": "Three Generations", "region": "", "value": 100, "rank": 1, "share": 0.36, "rankDelta": 3},
+        {"code": "S04", "name": "个体突围", "nameEn": "Individual Breakthrough", "region": "", "value": 40, "rank": 2, "share": 0.14, "rankDelta": -1},
+        {"code": "S05", "name": "直播村兴衰", "nameEn": "Live Village", "region": "", "value": 40, "rank": 3, "share": 0.14, "rankDelta": -1},
+        {"code": "S06", "name": "圣诞工厂", "nameEn": "Christmas Factory", "region": "", "value": 40, "rank": 4, "share": 0.14, "rankDelta": -1},
+        {"code": "S02", "name": "商户韧性", "nameEn": "Merchant Resilience", "region": "", "value": 30, "rank": 5, "share": 0.11, "rankDelta": 0},
+        {"code": "S01", "name": "拍桌变革", "nameEn": "Desk Reform", "region": "", "value": 30, "rank": 6, "share": 0.11, "rankDelta": 0}
+      ]
+    },
+    {
+      "year": 2,
+      "total": 290,
+      "items": [
+        {"code": "S02", "name": "商户韧性", "nameEn": "Merchant Resilience", "region": "", "value": 100, "rank": 1, "share": 0.34, "rankDelta": 4},
+        {"code": "S03", "name": "三代传承", "nameEn": "Three Generations", "region": "", "value": 40, "rank": 2, "share": 0.14, "rankDelta": -1},
+        {"code": "S04", "name": "个体突围", "nameEn": "Individual Breakthrough", "region": "", "value": 40, "rank": 3, "share": 0.14, "rankDelta": -1},
+        {"code": "S05", "name": "直播村兴衰", "nameEn": "Live Village", "region": "", "value": 40, "rank": 4, "share": 0.14, "rankDelta": -1},
+        {"code": "S06", "name": "圣诞工厂", "nameEn": "Christmas Factory", "region": "", "value": 40, "rank": 5, "share": 0.14, "rankDelta": -1},
+        {"code": "S01", "name": "拍桌变革", "nameEn": "Desk Reform", "region": "", "value": 30, "rank": 6, "share": 0.10, "rankDelta": 0}
+      ]
+    },
+    {
+      "year": 1,
+      "total": 300,
+      "items": [
+        {"code": "S01", "name": "拍桌变革", "nameEn": "Desk Reform", "region": "", "value": 100, "rank": 1, "share": 0.33, "rankDelta": 5},
+        {"code": "S02", "name": "商户韧性", "nameEn": "Merchant Resilience", "region": "", "value": 40, "rank": 2, "share": 0.13, "rankDelta": -1},
+        {"code": "S03", "name": "三代传承", "nameEn": "Three Generations", "region": "", "value": 40, "rank": 3, "share": 0.13, "rankDelta": -1},
+        {"code": "S04", "name": "个体突围", "nameEn": "Individual Breakthrough", "region": "", "value": 40, "rank": 4, "share": 0.13, "rankDelta": -1},
+        {"code": "S05", "name": "直播村兴衰", "nameEn": "Live Village", "region": "", "value": 40, "rank": 5, "share": 0.13, "rankDelta": -1},
+        {"code": "S06", "name": "圣诞工厂", "nameEn": "Christmas Factory", "region": "", "value": 40, "rank": 6, "share": 0.13, "rankDelta": -1}
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "e06",
+      "year": 6,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "trend",
+      "title": "全球80%圣诞用品产自义乌",
+      "titleEn": "80% of world Christmas goods from Yiwu",
+      "description": "工人每天工作12-16小时，月薪低至165美元",
+      "descriptionEn": "Workers 12-16h days, $165-240/month",
+      "entityName": null,
+      "rank": 1,
+      "value": 100
+    },
+    {
+      "id": "e05",
+      "year": 5,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "trend",
+      "title": "直播第一村热极而衰",
+      "titleEn": "Live-streaming village boom to bust",
+      "description": "北下朱从全村直播到鬼城，走播新模式逆势爆发",
+      "descriptionEn": "From live-streaming hub to ghost town",
+      "entityName": null,
+      "rank": 1,
+      "value": 100
+    },
+    {
+      "id": "e04",
+      "year": 4,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "trend",
+      "title": "小学学历自学多国语言",
+      "titleEn": "Primary school to multilingual trader",
+      "description": "张吉英苦学英语阿拉伯语，终与法国设计团合作",
+      "descriptionEn": "Self-taught trader partners with French designers",
+      "entityName": null,
+      "rank": 1,
+      "value": 100
+    },
+    {
+      "id": "e03",
+      "year": 3,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "trend",
+      "title": "外婆摆摊三代传承",
+      "titleEn": "Grandma's stall, three generations",
+      "description": "00后何涛继承外婆和母亲的毛绒玩具生意",
+      "descriptionEn": "Young man inherits family plush toy business",
+      "entityName": null,
+      "rank": 1,
+      "value": 100
+    },
+    {
+      "id": "e02",
+      "year": 2,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "trend",
+      "title": "小商贩说'Never'惊美国记者",
+      "titleEn": "Merchant's 'Never' shocks US journalist",
+      "description": "面对关税威胁，连夜启动备用方案3天交付2万套",
+      "descriptionEn": "Switches supply chain overnight, delivers 20k sets in 3 days",
+      "entityName": null,
+      "rank": 1,
+      "value": 100
+    },
+    {
+      "id": "e01",
+      "year": 1,
+      "entityCode": null,
+      "scope": "global",
+      "kind": "geopolitical",
+      "title": "农妇拍桌改变一城之命",
+      "titleEn": "A peasant woman who changed Yiwu",
+      "description": "1982年拍书记桌子理论，三个月后'四个允许'出台",
+      "descriptionEn": "1982: bangs desk, 3 months later market reforms",
+      "entityName": null,
+      "rank": 1,
+      "value": 100
+    }
+  ]
+}

@@ -1,0 +1,3976 @@
+{
+  "slug": "shenzhen-export-race",
+  "title": "深圳出口产品三代更替",
+  "titleEn": "Shenzhen Export Evolution 1980-2025",
+  "summary": "从1980年特区成立到2025年，看深圳出口商品从服装玩具（第一代）、到计算机通信半导体（第二代）、再到新能源三样和智能硬件（第三代）的完整进化史。",
+  "summaryEn": "From 1980 to 2025, see Shenzhen's exports evolve from garments & toys (Gen 1) through computers & semiconductors (Gen 2) to EVs, batteries, solar & drones (Gen 3).",
+  "showFlags": false,
+  "sourceLabel": "深圳海关 · 深圳统计年鉴 · AI估算补充",
+  "sourceLabelEn": "Shenzhen Customs · Statistical Yearbook · AI estimates",
+  "sourceUrl": "https://tjj.sz.gov.cn/",
+  "sourceNote": "本数据基于官方统计公报和海关数据，早期细分品类和部分年份为AI估算。品类为互斥分类，加总等于出口总额。",
+  "sourceNoteEn": "Based on official statistics and customs data. Early year category splits are AI-estimated. Categories are mutually exclusive.",
+  "unit": "元",
+  "unitShort": "元",
+  "valueKind": "currency-cny",
+  "axisRetreatThreshold": 0.18,
+  "startYear": 1980,
+  "endYear": 2025,
+  "entities": [
+    {
+      "code": "GAR",
+      "iso2": "CN",
+      "name": "服装·玩具·轻工",
+      "nameEn": "Garments, Toys & Light Industry",
+      "region": "深圳"
+    },
+    {
+      "code": "ELE",
+      "iso2": "CN",
+      "name": "电子·家电",
+      "nameEn": "Electronics & Home Appliances",
+      "region": "深圳"
+    },
+    {
+      "code": "COM",
+      "iso2": "CN",
+      "name": "计算机·通信·半导体",
+      "nameEn": "Computers, Phones & Semiconductors",
+      "region": "深圳"
+    },
+    {
+      "code": "MEC",
+      "iso2": "CN",
+      "name": "机电装备",
+      "nameEn": "Machinery & Equipment",
+      "region": "深圳"
+    },
+    {
+      "code": "NEV",
+      "iso2": "CN",
+      "name": "新三样",
+      "nameEn": "EVs, Batteries & Solar",
+      "region": "深圳"
+    },
+    {
+      "code": "DRO",
+      "iso2": "CN",
+      "name": "无人机·智能硬件",
+      "nameEn": "Drones & Smart Hardware",
+      "region": "深圳"
+    },
+    {
+      "code": "OTH",
+      "iso2": "CN",
+      "name": "其他",
+      "nameEn": "Other",
+      "region": "深圳"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1980,
+      "total": 17000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 10000000.0,
+          "rank": 1,
+          "share": 0.588235,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 3000000.0,
+          "rank": 2,
+          "share": 0.176471,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 2000000.0,
+          "rank": 3,
+          "share": 0.117647,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 4,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 5,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1981,
+      "total": 32000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 20000000.0,
+          "rank": 1,
+          "share": 0.625,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 6000000.0,
+          "rank": 2,
+          "share": 0.1875,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 5000000.0,
+          "rank": 3,
+          "share": 0.15625,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 1000000.0,
+          "rank": 4,
+          "share": 0.03125,
+          "rankDelta": 1
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 5,
+          "share": 0.0,
+          "rankDelta": -1
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "total": 63000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 37000000.0,
+          "rank": 1,
+          "share": 0.587302,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 12000000.0,
+          "rank": 2,
+          "share": 0.190476,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 10000000.0,
+          "rank": 3,
+          "share": 0.15873,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 2000000.0,
+          "rank": 4,
+          "share": 0.031746,
+          "rankDelta": 1
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 2000000.0,
+          "rank": 5,
+          "share": 0.031746,
+          "rankDelta": -1
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1983,
+      "total": 123000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 71000000.0,
+          "rank": 1,
+          "share": 0.577236,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 23000000.0,
+          "rank": 2,
+          "share": 0.186992,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 20000000.0,
+          "rank": 3,
+          "share": 0.162602,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 5000000.0,
+          "rank": 4,
+          "share": 0.04065,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 4000000.0,
+          "rank": 5,
+          "share": 0.03252,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1984,
+      "total": 241000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 137000000.0,
+          "rank": 1,
+          "share": 0.568465,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 43000000.0,
+          "rank": 2,
+          "share": 0.178423,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 41000000.0,
+          "rank": 3,
+          "share": 0.170124,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 11000000.0,
+          "rank": 4,
+          "share": 0.045643,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 9000000.0,
+          "rank": 5,
+          "share": 0.037344,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1985,
+      "total": 470000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 260000000.0,
+          "rank": 1,
+          "share": 0.553191,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 82000000.0,
+          "rank": 2,
+          "share": 0.174468,
+          "rankDelta": 1
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 82000000.0,
+          "rank": 3,
+          "share": 0.174468,
+          "rankDelta": -1
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 26000000.0,
+          "rank": 4,
+          "share": 0.055319,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 19000000.0,
+          "rank": 5,
+          "share": 0.040426,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1986,
+      "total": 918000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 498000000.0,
+          "rank": 1,
+          "share": 0.542484,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 165000000.0,
+          "rank": 2,
+          "share": 0.179739,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 156000000.0,
+          "rank": 3,
+          "share": 0.169935,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 59000000.0,
+          "rank": 4,
+          "share": 0.06427,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 40000000.0,
+          "rank": 5,
+          "share": 0.043573,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1987,
+      "total": 1794000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 949000000.0,
+          "rank": 1,
+          "share": 0.528986,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 332000000.0,
+          "rank": 2,
+          "share": 0.185061,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 296000000.0,
+          "rank": 3,
+          "share": 0.164994,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 131000000.0,
+          "rank": 4,
+          "share": 0.073021,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 86000000.0,
+          "rank": 5,
+          "share": 0.047938,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1988,
+      "total": 3506000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 1809000000.0,
+          "rank": 1,
+          "share": 0.515973,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 666000000.0,
+          "rank": 2,
+          "share": 0.18996,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 561000000.0,
+          "rank": 3,
+          "share": 0.160011,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 287000000.0,
+          "rank": 4,
+          "share": 0.08186,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 182000000.0,
+          "rank": 5,
+          "share": 0.051911,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "total": 6850000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 3446000000.0,
+          "rank": 1,
+          "share": 0.503066,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 1336000000.0,
+          "rank": 2,
+          "share": 0.195036,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 1062000000.0,
+          "rank": 3,
+          "share": 0.155036,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 623000000.0,
+          "rank": 4,
+          "share": 0.090949,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 384000000.0,
+          "rank": 5,
+          "share": 0.056058,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "total": 13384000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 6558000000.0,
+          "rank": 1,
+          "share": 0.489988,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 2677000000.0,
+          "rank": 2,
+          "share": 0.200015,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 2008000000.0,
+          "rank": 3,
+          "share": 0.15003,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1338000000.0,
+          "rank": 4,
+          "share": 0.09997,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 803000000.0,
+          "rank": 5,
+          "share": 0.059997,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "total": 22288000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 10208000000.0,
+          "rank": 1,
+          "share": 0.458004,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 4368000000.0,
+          "rank": 2,
+          "share": 0.19598,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 3209000000.0,
+          "rank": 3,
+          "share": 0.143979,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 2987000000.0,
+          "rank": 4,
+          "share": 0.134018,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 1516000000.0,
+          "rank": 5,
+          "share": 0.068019,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "total": 37116000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 15811000000.0,
+          "rank": 1,
+          "share": 0.425989,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 7126000000.0,
+          "rank": 2,
+          "share": 0.191993,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 6236000000.0,
+          "rank": 3,
+          "share": 0.168014,
+          "rankDelta": 1
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 5122000000.0,
+          "rank": 4,
+          "share": 0.138,
+          "rankDelta": -1
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 2821000000.0,
+          "rank": 5,
+          "share": 0.076005,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "total": 61808000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 24352000000.0,
+          "rank": 1,
+          "share": 0.393994,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 12485000000.0,
+          "rank": 2,
+          "share": 0.201997,
+          "rankDelta": 1
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 11620000000.0,
+          "rank": 3,
+          "share": 0.188002,
+          "rankDelta": -1
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 8159000000.0,
+          "rank": 4,
+          "share": 0.132006,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 5192000000.0,
+          "rank": 5,
+          "share": 0.084002,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "total": 102926000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 37259000000.0,
+          "rank": 1,
+          "share": 0.361998,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 24291000000.0,
+          "rank": 2,
+          "share": 0.236005,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 18938000000.0,
+          "rank": 3,
+          "share": 0.183996,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 12969000000.0,
+          "rank": 4,
+          "share": 0.126003,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 9469000000.0,
+          "rank": 5,
+          "share": 0.091998,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "total": 171400000000.0,
+      "items": [
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 56562000000.0,
+          "rank": 1,
+          "share": 0.33,
+          "rankDelta": 0
+        },
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 46278000000.0,
+          "rank": 2,
+          "share": 0.27,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 30852000000.0,
+          "rank": 3,
+          "share": 0.18,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 20568000000.0,
+          "rank": 4,
+          "share": 0.12,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 17140000000.0,
+          "rank": 5,
+          "share": 0.1,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 6,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "total": 185931000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 57266000000.0,
+          "rank": 1,
+          "share": 0.307996,
+          "rankDelta": 1
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 55779000000.0,
+          "rank": 2,
+          "share": 0.299998,
+          "rankDelta": -1
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 30493000000.0,
+          "rank": 3,
+          "share": 0.164002,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 21494000000.0,
+          "rank": 4,
+          "share": 0.115602,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 20824000000.0,
+          "rank": 5,
+          "share": 0.111999,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 74000000.0,
+          "rank": 6,
+          "share": 0.000398,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "total": 201693000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 69786000000.0,
+          "rank": 1,
+          "share": 0.346001,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 54457000000.0,
+          "rank": 2,
+          "share": 0.269999,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 29851000000.0,
+          "rank": 3,
+          "share": 0.148002,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 25010000000.0,
+          "rank": 4,
+          "share": 0.124,
+          "rankDelta": 1
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 22428000000.0,
+          "rank": 5,
+          "share": 0.111199,
+          "rankDelta": -1
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 161000000.0,
+          "rank": 6,
+          "share": 0.000798,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "total": 218791000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 84015000000.0,
+          "rank": 1,
+          "share": 0.383997,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 52510000000.0,
+          "rank": 2,
+          "share": 0.240001,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 29756000000.0,
+          "rank": 3,
+          "share": 0.136002,
+          "rankDelta": 1
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 28880000000.0,
+          "rank": 4,
+          "share": 0.131998,
+          "rankDelta": -1
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 23367000000.0,
+          "rank": 5,
+          "share": 0.106801,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 263000000.0,
+          "rank": 6,
+          "share": 0.001202,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "total": 233496000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 98536000000.0,
+          "rank": 1,
+          "share": 0.422003,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 49035000000.0,
+          "rank": 2,
+          "share": 0.210004,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 34557000000.0,
+          "rank": 3,
+          "share": 0.147998,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 27086000000.0,
+          "rank": 4,
+          "share": 0.116002,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 23910000000.0,
+          "rank": 5,
+          "share": 0.1024,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 374000000.0,
+          "rank": 6,
+          "share": 0.001602,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "total": 286182000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 131644000000.0,
+          "rank": 1,
+          "share": 0.460001,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 51513000000.0,
+          "rank": 2,
+          "share": 0.180001,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 45789000000.0,
+          "rank": 3,
+          "share": 0.16,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 28618000000.0,
+          "rank": 4,
+          "share": 0.099999,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 28046000000.0,
+          "rank": 5,
+          "share": 0.098001,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 572000000.0,
+          "rank": 6,
+          "share": 0.001999,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 0.0,
+          "rank": 7,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "total": 354250000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 168623000000.0,
+          "rank": 1,
+          "share": 0.476,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 59515000000.0,
+          "rank": 2,
+          "share": 0.168003,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 56680000000.0,
+          "rank": 3,
+          "share": 0.16,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 34362000000.0,
+          "rank": 4,
+          "share": 0.096999,
+          "rankDelta": 1
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 34008000000.0,
+          "rank": 5,
+          "share": 0.096,
+          "rankDelta": -1
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 1027000000.0,
+          "rank": 6,
+          "share": 0.002899,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 35000000.0,
+          "rank": 7,
+          "share": 9.9e-05,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "total": 438510000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 215747000000.0,
+          "rank": 1,
+          "share": 0.492,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 70162000000.0,
+          "rank": 2,
+          "share": 0.160001,
+          "rankDelta": 1
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 68408000000.0,
+          "rank": 3,
+          "share": 0.156001,
+          "rankDelta": -1
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 42097000000.0,
+          "rank": 4,
+          "share": 0.096,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 40343000000.0,
+          "rank": 5,
+          "share": 0.092,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 1666000000.0,
+          "rank": 6,
+          "share": 0.003799,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 88000000.0,
+          "rank": 7,
+          "share": 0.000201,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "total": 542810000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 275748000000.0,
+          "rank": 1,
+          "share": 0.508001,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 86850000000.0,
+          "rank": 2,
+          "share": 0.160001,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 78164000000.0,
+          "rank": 3,
+          "share": 0.143999,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 51567000000.0,
+          "rank": 4,
+          "share": 0.095,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 47767000000.0,
+          "rank": 5,
+          "share": 0.087999,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 2552000000.0,
+          "rank": 6,
+          "share": 0.004701,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 163000000.0,
+          "rank": 7,
+          "share": 0.0003,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "total": 671918000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 352085000000.0,
+          "rank": 1,
+          "share": 0.524,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 107507000000.0,
+          "rank": 2,
+          "share": 0.16,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 88693000000.0,
+          "rank": 3,
+          "share": 0.132,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 63160000000.0,
+          "rank": 4,
+          "share": 0.094,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 56441000000.0,
+          "rank": 5,
+          "share": 0.084,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 3763000000.0,
+          "rank": 6,
+          "share": 0.0056,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 269000000.0,
+          "rank": 7,
+          "share": 0.0004,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "total": 831735000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 449137000000.0,
+          "rank": 1,
+          "share": 0.54,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 133078000000.0,
+          "rank": 2,
+          "share": 0.16,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 99808000000.0,
+          "rank": 3,
+          "share": 0.12,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 77351000000.0,
+          "rank": 4,
+          "share": 0.093,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 66539000000.0,
+          "rank": 5,
+          "share": 0.08,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 5407000000.0,
+          "rank": 6,
+          "share": 0.006501,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 416000000.0,
+          "rank": 7,
+          "share": 0.0005,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "total": 921751000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 501202000000.0,
+          "rank": 1,
+          "share": 0.54375,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 145176000000.0,
+          "rank": 2,
+          "share": 0.1575,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 106001000000.0,
+          "rank": 3,
+          "share": 0.115,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 89179000000.0,
+          "rank": 4,
+          "share": 0.09675,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 71436000000.0,
+          "rank": 5,
+          "share": 0.0775,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 7662000000.0,
+          "rank": 6,
+          "share": 0.008312,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 1095000000.0,
+          "rank": 7,
+          "share": 0.001188,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "total": 1021508000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 559276000000.0,
+          "rank": 1,
+          "share": 0.5475,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 158334000000.0,
+          "rank": 2,
+          "share": 0.155,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 112366000000.0,
+          "rank": 3,
+          "share": 0.11,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 102662000000.0,
+          "rank": 4,
+          "share": 0.1005,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 76613000000.0,
+          "rank": 5,
+          "share": 0.075,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 10343000000.0,
+          "rank": 6,
+          "share": 0.010125,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 1915000000.0,
+          "rank": 7,
+          "share": 0.001875,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "total": 1132062000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 624049000000.0,
+          "rank": 1,
+          "share": 0.55125,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 172639000000.0,
+          "rank": 2,
+          "share": 0.1525,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 118866000000.0,
+          "rank": 3,
+          "share": 0.105,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 118017000000.0,
+          "rank": 4,
+          "share": 0.10425,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 82074000000.0,
+          "rank": 5,
+          "share": 0.0725,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 13515000000.0,
+          "rank": 6,
+          "share": 0.011938,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 2901000000.0,
+          "rank": 7,
+          "share": 0.002563,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "total": 1254580000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 696292000000.0,
+          "rank": 1,
+          "share": 0.555,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 188187000000.0,
+          "rank": 2,
+          "share": 0.15,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 135495000000.0,
+          "rank": 3,
+          "share": 0.108,
+          "rankDelta": 1
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 125458000000.0,
+          "rank": 4,
+          "share": 0.1,
+          "rankDelta": -1
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 87821000000.0,
+          "rank": 5,
+          "share": 0.07,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 17250000000.0,
+          "rank": 6,
+          "share": 0.01375,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 4077000000.0,
+          "rank": 7,
+          "share": 0.00325,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 1390358000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 776863000000.0,
+          "rank": 1,
+          "share": 0.55875,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 205078000000.0,
+          "rank": 2,
+          "share": 0.1475,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 155373000000.0,
+          "rank": 3,
+          "share": 0.11175,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 132084000000.0,
+          "rank": 4,
+          "share": 0.095,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 93849000000.0,
+          "rank": 5,
+          "share": 0.0675,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 21638000000.0,
+          "rank": 6,
+          "share": 0.015563,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 5475000000.0,
+          "rank": 7,
+          "share": 0.003938,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "total": 1540831000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 866717000000.0,
+          "rank": 1,
+          "share": 0.5625,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 223421000000.0,
+          "rank": 2,
+          "share": 0.145,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 177966000000.0,
+          "rank": 3,
+          "share": 0.1155,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 138675000000.0,
+          "rank": 4,
+          "share": 0.09,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 100154000000.0,
+          "rank": 5,
+          "share": 0.065,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 26772000000.0,
+          "rank": 6,
+          "share": 0.017375,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 7126000000.0,
+          "rank": 7,
+          "share": 0.004625,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "total": 1707589000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 966922000000.0,
+          "rank": 1,
+          "share": 0.56625,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 243331000000.0,
+          "rank": 2,
+          "share": 0.1425,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 203630000000.0,
+          "rank": 3,
+          "share": 0.11925,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 145145000000.0,
+          "rank": 4,
+          "share": 0.085,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 106724000000.0,
+          "rank": 5,
+          "share": 0.0625,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 32764000000.0,
+          "rank": 6,
+          "share": 0.019187,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 9072000000.0,
+          "rank": 7,
+          "share": 0.005313,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "total": 1892394000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1078665000000.0,
+          "rank": 1,
+          "share": 0.57,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 264935000000.0,
+          "rank": 2,
+          "share": 0.14,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 232765000000.0,
+          "rank": 3,
+          "share": 0.123,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 151392000000.0,
+          "rank": 4,
+          "share": 0.08,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 113544000000.0,
+          "rank": 5,
+          "share": 0.06,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 39741000000.0,
+          "rank": 6,
+          "share": 0.021,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 11354000000.0,
+          "rank": 7,
+          "share": 0.006,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "total": 1762509000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1000224000000.0,
+          "rank": 1,
+          "share": 0.5675,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 246751000000.0,
+          "rank": 2,
+          "share": 0.14,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 222517000000.0,
+          "rank": 3,
+          "share": 0.12625,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 133510000000.0,
+          "rank": 4,
+          "share": 0.07575,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 103547000000.0,
+          "rank": 5,
+          "share": 0.05875,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 43622000000.0,
+          "rank": 6,
+          "share": 0.02475,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 12338000000.0,
+          "rank": 7,
+          "share": 0.007,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "total": 1641539000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 927469000000.0,
+          "rank": 1,
+          "share": 0.565,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 229815000000.0,
+          "rank": 2,
+          "share": 0.14,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 212579000000.0,
+          "rank": 3,
+          "share": 0.1295,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 117370000000.0,
+          "rank": 4,
+          "share": 0.0715,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 94388000000.0,
+          "rank": 5,
+          "share": 0.0575,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 46784000000.0,
+          "rank": 6,
+          "share": 0.0285,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 13132000000.0,
+          "rank": 7,
+          "share": 0.008,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "total": 1647437000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 926684000000.0,
+          "rank": 1,
+          "share": 0.5625,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 230641000000.0,
+          "rank": 2,
+          "share": 0.14,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 218697000000.0,
+          "rank": 3,
+          "share": 0.13275,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 110790000000.0,
+          "rank": 4,
+          "share": 0.06725,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 92668000000.0,
+          "rank": 5,
+          "share": 0.05625,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 53130000000.0,
+          "rank": 6,
+          "share": 0.03225,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 14827000000.0,
+          "rank": 7,
+          "share": 0.009,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "total": 1653357000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 925880000000.0,
+          "rank": 1,
+          "share": 0.56,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 231470000000.0,
+          "rank": 2,
+          "share": 0.14,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 224857000000.0,
+          "rank": 3,
+          "share": 0.136,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 104161000000.0,
+          "rank": 4,
+          "share": 0.063,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 90935000000.0,
+          "rank": 5,
+          "share": 0.055,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 59521000000.0,
+          "rank": 6,
+          "share": 0.036,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 16534000000.0,
+          "rank": 7,
+          "share": 0.01,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "total": 1765984000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 983065000000.0,
+          "rank": 1,
+          "share": 0.556667,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 259011000000.0,
+          "rank": 2,
+          "share": 0.146667,
+          "rankDelta": 1
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 244295000000.0,
+          "rank": 3,
+          "share": 0.138334,
+          "rankDelta": -1
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 105665000000.0,
+          "rank": 4,
+          "share": 0.059833,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 94186000000.0,
+          "rank": 5,
+          "share": 0.053333,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 63575000000.0,
+          "rank": 6,
+          "share": 0.036,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 16188000000.0,
+          "rank": 7,
+          "share": 0.009167,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "total": 1886284000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1043744000000.0,
+          "rank": 1,
+          "share": 0.553333,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 296775000000.0,
+          "rank": 2,
+          "share": 0.157333,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 257792000000.0,
+          "rank": 3,
+          "share": 0.136667,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 106890000000.0,
+          "rank": 4,
+          "share": 0.056667,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 97458000000.0,
+          "rank": 5,
+          "share": 0.051667,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 67906000000.0,
+          "rank": 6,
+          "share": 0.036,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 15719000000.0,
+          "rank": 7,
+          "share": 0.008333,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "total": 2014779000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1108129000000.0,
+          "rank": 1,
+          "share": 0.55,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 338483000000.0,
+          "rank": 2,
+          "share": 0.168,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 271995000000.0,
+          "rank": 3,
+          "share": 0.135,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 107791000000.0,
+          "rank": 4,
+          "share": 0.0535,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 100739000000.0,
+          "rank": 5,
+          "share": 0.05,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 72532000000.0,
+          "rank": 6,
+          "share": 0.036,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 15111000000.0,
+          "rank": 7,
+          "share": 0.0075,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "total": 2152027000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1176441000000.0,
+          "rank": 1,
+          "share": 0.546666,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 384495000000.0,
+          "rank": 2,
+          "share": 0.178666,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 286937000000.0,
+          "rank": 3,
+          "share": 0.133333,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 108318000000.0,
+          "rank": 4,
+          "share": 0.050333,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 104015000000.0,
+          "rank": 5,
+          "share": 0.048334,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 77473000000.0,
+          "rank": 6,
+          "share": 0.036,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 14347000000.0,
+          "rank": 7,
+          "share": 0.006667,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "total": 2298624000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1248919000000.0,
+          "rank": 1,
+          "share": 0.543333,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 435206000000.0,
+          "rank": 2,
+          "share": 0.189333,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 302652000000.0,
+          "rank": 3,
+          "share": 0.131667,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 108418000000.0,
+          "rank": 4,
+          "share": 0.047166,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 107269000000.0,
+          "rank": 5,
+          "share": 0.046667,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 82751000000.0,
+          "rank": 6,
+          "share": 0.036,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 13409000000.0,
+          "rank": 7,
+          "share": 0.005833,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "total": 2455207000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1325812000000.0,
+          "rank": 1,
+          "share": 0.54,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 491041000000.0,
+          "rank": 2,
+          "share": 0.2,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 319177000000.0,
+          "rank": 3,
+          "share": 0.13,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 110484000000.0,
+          "rank": 4,
+          "share": 0.045,
+          "rankDelta": 1
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 108029000000.0,
+          "rank": 5,
+          "share": 0.044,
+          "rankDelta": -1
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 88387000000.0,
+          "rank": 6,
+          "share": 0.036,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 12276000000.0,
+          "rank": 7,
+          "share": 0.005,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "total": 2812216000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1490475000000.0,
+          "rank": 1,
+          "share": 0.53,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 627124000000.0,
+          "rank": 2,
+          "share": 0.223,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 365588000000.0,
+          "rank": 3,
+          "share": 0.13,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 118113000000.0,
+          "rank": 4,
+          "share": 0.042,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 112489000000.0,
+          "rank": 5,
+          "share": 0.04,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 99690000000.0,
+          "rank": 6,
+          "share": 0.035449,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 14570000000.0,
+          "rank": 7,
+          "share": 0.005181,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "total": 2738781000000.0,
+      "items": [
+        {
+          "code": "COM",
+          "iso2": "CN",
+          "name": "计算机·通信·半导体",
+          "nameEn": "Computers, Phones & Semiconductors",
+          "region": "深圳",
+          "value": 1437860000000.0,
+          "rank": 1,
+          "share": 0.525,
+          "rankDelta": 0
+        },
+        {
+          "code": "OTH",
+          "iso2": "CN",
+          "name": "其他",
+          "nameEn": "Other",
+          "region": "深圳",
+          "value": 620334000000.0,
+          "rank": 2,
+          "share": 0.2265,
+          "rankDelta": 0
+        },
+        {
+          "code": "MEC",
+          "iso2": "CN",
+          "name": "机电装备",
+          "nameEn": "Machinery & Equipment",
+          "region": "深圳",
+          "value": 356042000000.0,
+          "rank": 3,
+          "share": 0.13,
+          "rankDelta": 0
+        },
+        {
+          "code": "ELE",
+          "iso2": "CN",
+          "name": "电子·家电",
+          "nameEn": "Electronics & Home Appliances",
+          "region": "深圳",
+          "value": 109551000000.0,
+          "rank": 4,
+          "share": 0.04,
+          "rankDelta": 0
+        },
+        {
+          "code": "GAR",
+          "iso2": "CN",
+          "name": "服装·玩具·轻工",
+          "nameEn": "Garments, Toys & Light Industry",
+          "region": "深圳",
+          "value": 101335000000.0,
+          "rank": 5,
+          "share": 0.037,
+          "rankDelta": 0
+        },
+        {
+          "code": "NEV",
+          "iso2": "CN",
+          "name": "新三样",
+          "nameEn": "EVs, Batteries & Solar",
+          "region": "深圳",
+          "value": 94488000000.0,
+          "rank": 6,
+          "share": 0.0345,
+          "rankDelta": 0
+        },
+        {
+          "code": "DRO",
+          "iso2": "CN",
+          "name": "无人机·智能硬件",
+          "nameEn": "Drones & Smart Hardware",
+          "region": "深圳",
+          "value": 19171000000.0,
+          "rank": 7,
+          "share": 0.007,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "e01",
+      "year": 1980,
+      "entityCode": null,
+      "kind": "milestone",
+      "title": "特区成立",
+      "titleEn": "SEZ Established",
+      "description": "深圳经济特区成立，出口从服装玩具起步",
+      "descriptionEn": "Shenzhen SEZ established, exports began with garments & toys",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e02",
+      "year": 2001,
+      "entityCode": null,
+      "kind": "milestone",
+      "title": "加入WTO",
+      "titleEn": "WTO Accession",
+      "description": "中国加入WTO，深圳计算机通信出口爆发",
+      "descriptionEn": "China joined WTO, computer & telecom exports surged",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e03",
+      "year": 2008,
+      "entityCode": null,
+      "kind": "crisis",
+      "title": "全球金融危机",
+      "titleEn": "Global Financial Crisis",
+      "description": "金融危机冲击深圳出口",
+      "descriptionEn": "Financial crisis hit Shenzhen exports",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e04",
+      "year": 2013,
+      "entityCode": "COM",
+      "kind": "milestone",
+      "title": "计算机通信占比45%",
+      "titleEn": "Computers & Comms peaked",
+      "description": "计算机、手机、通信设备占出口比重达历史峰值",
+      "descriptionEn": "Computers, phones & communications peaked as export share",
+      "entityName": "计算机·通信·半导体",
+      "rank": 1
+    },
+    {
+      "id": "e05",
+      "year": 2020,
+      "entityCode": "NEV",
+      "kind": "milestone",
+      "title": "新三样起步",
+      "titleEn": "New Three emerging",
+      "description": "新能源汽车、锂电池、光伏出口开始快速增长",
+      "descriptionEn": "EVs, batteries & solar exports began rapid growth",
+      "entityName": "新三样",
+      "rank": 5
+    },
+    {
+      "id": "e06",
+      "year": 2023,
+      "entityCode": "DRO",
+      "kind": "milestone",
+      "title": "无人机出口爆发",
+      "titleEn": "Drone exports surged",
+      "description": "以大疆为代表的无人机和智能硬件出口快速增长",
+      "descriptionEn": "DJI-led drone & smart hardware exports surged",
+      "entityName": "无人机·智能硬件",
+      "rank": 5
+    },
+    {
+      "id": "e07",
+      "year": 2024,
+      "entityCode": null,
+      "kind": "milestone",
+      "title": "重返外贸第一城",
+      "titleEn": "Back to #1 trade city",
+      "description": "深圳进出口4.5万亿元，时隔9年重返中国外贸第一城",
+      "descriptionEn": "Shenzhen regained #1 trade city with 4.5T yuan",
+      "entityName": null,
+      "rank": null
+    }
+  ]
+}

@@ -1,0 +1,1890 @@
+{
+  "slug": "us-immigrant-origins-race",
+  "title": "美国人口来源演变：本土与移民",
+  "titleEn": "US Population: Native-Born vs Immigrant Origins",
+  "summary": "从 1850 年到 2024 年，看美国人口结构如何演变——本土出生与各来源地移民人口的长期变迁。",
+  "summaryEn": "From 1850 to 2024, see how the US population composition evolved — native-born vs immigrant origins.",
+  "sourceLabel": "美国人口普查局 (U.S. Census Bureau)",
+  "sourceLabelEn": "U.S. Census Bureau",
+  "sourceUrl": "https://www.census.gov/programs-surveys/acs.html",
+  "sourceNote": "1850-2000 年数据基于十年一次的人口普查；2010 年及以后基于美国社区调查 (ACS) 年度估算。部分中间年份为合理插值。",
+  "sourceNoteEn": "1850-2000 data based on decennial census; 2010 onward based on ACS 1-year estimates.",
+  "sourcePages": [
+    {
+      "year": 2024,
+      "title": "ACS 2024 1-Year Estimates",
+      "url": "https://www.census.gov/programs-surveys/acs.html"
+    },
+    {
+      "year": 1850,
+      "title": "Historical Census Statistics, Gibson & Jung (2006)",
+      "url": "https://www.census.gov/population/www/documentation/twps0081/twps0081.html"
+    }
+  ],
+  "unit": "人",
+  "unitShort": "人",
+  "valueKind": "people",
+  "timeLabel": "年",
+  "showFlags": false,
+  "startYear": 1850,
+  "endYear": 2024,
+  "entities": [
+    {
+      "code": "USA",
+      "iso2": "US",
+      "name": "美国本土出生",
+      "nameEn": "US Native-Born",
+      "region": "美国"
+    },
+    {
+      "code": "EUR",
+      "iso2": "EU",
+      "name": "欧洲",
+      "nameEn": "Europe",
+      "region": "欧洲"
+    },
+    {
+      "code": "LAT",
+      "iso2": "LA",
+      "name": "拉丁美洲",
+      "nameEn": "Latin America",
+      "region": "美洲"
+    },
+    {
+      "code": "ASI",
+      "iso2": "AS",
+      "name": "亚洲",
+      "nameEn": "Asia",
+      "region": "亚洲"
+    },
+    {
+      "code": "CAN",
+      "iso2": "CA",
+      "name": "加拿大",
+      "nameEn": "Canada",
+      "region": "北美洲"
+    },
+    {
+      "code": "AFR",
+      "iso2": "AF",
+      "name": "非洲",
+      "nameEn": "Africa",
+      "region": "非洲"
+    },
+    {
+      "code": "OCE",
+      "iso2": "OC",
+      "name": "大洋洲",
+      "nameEn": "Oceania",
+      "region": "大洋洲"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1850,
+      "total": 23191876,
+      "totalFB": 2204000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 20987876,
+          "rank": 1,
+          "share": 0.905,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 2032000,
+          "rank": 2,
+          "share": 0.0876,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 148000,
+          "rank": 3,
+          "share": 0.0064,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 21000,
+          "rank": 4,
+          "share": 0.0009,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 1000,
+          "rank": 5,
+          "share": 0,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 1000,
+          "rank": 6,
+          "share": 0,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 1000,
+          "rank": 7,
+          "share": 0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1860,
+      "total": 31443321,
+      "totalFB": 3906000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 27537321,
+          "rank": 1,
+          "share": 0.8758,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 3500000,
+          "rank": 2,
+          "share": 0.1113,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 340000,
+          "rank": 3,
+          "share": 0.0108,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 37000,
+          "rank": 4,
+          "share": 0.0012,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 25000,
+          "rank": 5,
+          "share": 0.0008,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 3000,
+          "rank": 6,
+          "share": 0.0001,
+          "rankDelta": 1
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 1000,
+          "rank": 7,
+          "share": 0,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 1870,
+      "total": 38558371,
+      "totalFB": 5263000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 33295371,
+          "rank": 1,
+          "share": 0.8635,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 4600000,
+          "rank": 2,
+          "share": 0.1193,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 528000,
+          "rank": 3,
+          "share": 0.0137,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 66000,
+          "rank": 4,
+          "share": 0.0017,
+          "rankDelta": 1
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 63000,
+          "rank": 5,
+          "share": 0.0016,
+          "rankDelta": -1
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 5000,
+          "rank": 6,
+          "share": 0.0001,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 1000,
+          "rank": 7,
+          "share": 0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1880,
+      "total": 50189209,
+      "totalFB": 6676000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 43513209,
+          "rank": 1,
+          "share": 0.867,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 5752000,
+          "rank": 2,
+          "share": 0.1146,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 717000,
+          "rank": 3,
+          "share": 0.0143,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 108000,
+          "rank": 4,
+          "share": 0.0022,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 90000,
+          "rank": 5,
+          "share": 0.0018,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 7000,
+          "rank": 6,
+          "share": 0.0001,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 2000,
+          "rank": 7,
+          "share": 0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1890,
+      "total": 62979766,
+      "totalFB": 8486000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 54493766,
+          "rank": 1,
+          "share": 0.8653,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 7300000,
+          "rank": 2,
+          "share": 0.1159,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 949000,
+          "rank": 3,
+          "share": 0.0151,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 114000,
+          "rank": 4,
+          "share": 0.0018,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 113000,
+          "rank": 5,
+          "share": 0.0018,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 8000,
+          "rank": 6,
+          "share": 0.0001,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 2000,
+          "rank": 7,
+          "share": 0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1900,
+      "total": 76212168,
+      "totalFB": 10331000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 65881168,
+          "rank": 1,
+          "share": 0.8644,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 8882000,
+          "rank": 2,
+          "share": 0.1165,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 1180000,
+          "rank": 3,
+          "share": 0.0155,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 137000,
+          "rank": 4,
+          "share": 0.0018,
+          "rankDelta": 1
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 120000,
+          "rank": 5,
+          "share": 0.0016,
+          "rankDelta": -1
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 9000,
+          "rank": 6,
+          "share": 0.0001,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 3000,
+          "rank": 7,
+          "share": 0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1910,
+      "total": 92228496,
+      "totalFB": 13473000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 78755496,
+          "rank": 1,
+          "share": 0.8539,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 11810000,
+          "rank": 2,
+          "share": 0.1281,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 1210000,
+          "rank": 3,
+          "share": 0.0131,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 247000,
+          "rank": 4,
+          "share": 0.0027,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 191000,
+          "rank": 5,
+          "share": 0.0021,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 11000,
+          "rank": 6,
+          "share": 0.0001,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 4000,
+          "rank": 7,
+          "share": 0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1920,
+      "total": 106021537,
+      "totalFB": 13844000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 92177537,
+          "rank": 1,
+          "share": 0.8694,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 11916000,
+          "rank": 2,
+          "share": 0.1124,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 1138000,
+          "rank": 3,
+          "share": 0.0107,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 521000,
+          "rank": 4,
+          "share": 0.0049,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 238000,
+          "rank": 5,
+          "share": 0.0022,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 16000,
+          "rank": 6,
+          "share": 0.0002,
+          "rankDelta": 1
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 15000,
+          "rank": 7,
+          "share": 0.0001,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 1930,
+      "total": 123202624,
+      "totalFB": 14197000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 109005624,
+          "rank": 1,
+          "share": 0.8848,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 11784000,
+          "rank": 2,
+          "share": 0.0956,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 1310000,
+          "rank": 3,
+          "share": 0.0106,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 792000,
+          "rank": 4,
+          "share": 0.0064,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 276000,
+          "rank": 5,
+          "share": 0.0022,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 18000,
+          "rank": 6,
+          "share": 0.0001,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 17000,
+          "rank": 7,
+          "share": 0.0001,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1940,
+      "total": 132164569,
+      "totalFB": 12352000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 119812569,
+          "rank": 1,
+          "share": 0.9065,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 9910000,
+          "rank": 2,
+          "share": 0.075,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 1155000,
+          "rank": 3,
+          "share": 0.0087,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 850000,
+          "rank": 4,
+          "share": 0.0064,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 390000,
+          "rank": 5,
+          "share": 0.003,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 27000,
+          "rank": 6,
+          "share": 0.0002,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 20000,
+          "rank": 7,
+          "share": 0.0002,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1950,
+      "total": 151325798,
+      "totalFB": 10504000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 140821798,
+          "rank": 1,
+          "share": 0.9306,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 8035000,
+          "rank": 2,
+          "share": 0.0531,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 1000000,
+          "rank": 3,
+          "share": 0.0066,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 908000,
+          "rank": 4,
+          "share": 0.006,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 504000,
+          "rank": 5,
+          "share": 0.0033,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 35000,
+          "rank": 6,
+          "share": 0.0002,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 22000,
+          "rank": 7,
+          "share": 0.0001,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1960,
+      "total": 179323175,
+      "totalFB": 10572000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 168751175,
+          "rank": 1,
+          "share": 0.941,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 7256000,
+          "rank": 2,
+          "share": 0.0405,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 1804000,
+          "rank": 3,
+          "share": 0.0101,
+          "rankDelta": 1
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 950000,
+          "rank": 4,
+          "share": 0.0053,
+          "rankDelta": -1
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 491000,
+          "rank": 5,
+          "share": 0.0027,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 36000,
+          "rank": 6,
+          "share": 0.0002,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 35000,
+          "rank": 7,
+          "share": 0.0002,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1970,
+      "total": 203211926,
+      "totalFB": 10499000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 192712926,
+          "rank": 1,
+          "share": 0.9483,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 5741000,
+          "rank": 2,
+          "share": 0.0283,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 3000000,
+          "rank": 3,
+          "share": 0.0148,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 825000,
+          "rank": 4,
+          "share": 0.0041,
+          "rankDelta": 1
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 812000,
+          "rank": 5,
+          "share": 0.004,
+          "rankDelta": -1
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 80000,
+          "rank": 6,
+          "share": 0.0004,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 41000,
+          "rank": 7,
+          "share": 0.0002,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1980,
+      "total": 226545805,
+      "totalFB": 11793000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 214752805,
+          "rank": 1,
+          "share": 0.9479,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 4300000,
+          "rank": 2,
+          "share": 0.019,
+          "rankDelta": 1
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 4250000,
+          "rank": 3,
+          "share": 0.0188,
+          "rankDelta": -1
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 2100000,
+          "rank": 4,
+          "share": 0.0093,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 843000,
+          "rank": 5,
+          "share": 0.0037,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 250000,
+          "rank": 6,
+          "share": 0.0011,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 50000,
+          "rank": 7,
+          "share": 0.0002,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "total": 248709873,
+      "totalFB": 17335000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 231374873,
+          "rank": 1,
+          "share": 0.9303,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 8810000,
+          "rank": 2,
+          "share": 0.0354,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 4020000,
+          "rank": 3,
+          "share": 0.0162,
+          "rankDelta": 1
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 3310000,
+          "rank": 4,
+          "share": 0.0133,
+          "rankDelta": -1
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 745000,
+          "rank": 5,
+          "share": 0.003,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 380000,
+          "rank": 6,
+          "share": 0.0015,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 70000,
+          "rank": 7,
+          "share": 0.0003,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "total": 281421906,
+      "totalFB": 28081000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 253340906,
+          "rank": 1,
+          "share": 0.9002,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 14500000,
+          "rank": 2,
+          "share": 0.0515,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 7980000,
+          "rank": 3,
+          "share": 0.0284,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 4030000,
+          "rank": 4,
+          "share": 0.0143,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 821000,
+          "rank": 5,
+          "share": 0.0029,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 650000,
+          "rank": 6,
+          "share": 0.0023,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 100000,
+          "rank": 7,
+          "share": 0.0004,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 308745538,
+      "totalFB": 39790000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 268955538,
+          "rank": 1,
+          "share": 0.8711,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 21200000,
+          "rank": 2,
+          "share": 0.0687,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 11200000,
+          "rank": 3,
+          "share": 0.0363,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 4800000,
+          "rank": 4,
+          "share": 0.0155,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 1600000,
+          "rank": 5,
+          "share": 0.0052,
+          "rankDelta": 1
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 820000,
+          "rank": 6,
+          "share": 0.0027,
+          "rankDelta": -1
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 170000,
+          "rank": 7,
+          "share": 0.0006,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "total": 331449281,
+      "totalFB": 45168000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 286281281,
+          "rank": 1,
+          "share": 0.8637,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 22500000,
+          "rank": 2,
+          "share": 0.0679,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 14500000,
+          "rank": 3,
+          "share": 0.0437,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 4730000,
+          "rank": 4,
+          "share": 0.0143,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 2400000,
+          "rank": 5,
+          "share": 0.0072,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 810000,
+          "rank": 6,
+          "share": 0.0024,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 228000,
+          "rank": 7,
+          "share": 0.0007,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "total": 340110988,
+      "totalFB": 50229000,
+      "items": [
+        {
+          "code": "USA",
+          "iso2": "US",
+          "name": "美国本土出生",
+          "nameEn": "US Native-Born",
+          "region": "美国",
+          "value": 289881988,
+          "rank": 1,
+          "share": 0.8523,
+          "rankDelta": 0
+        },
+        {
+          "code": "LAT",
+          "iso2": "LA",
+          "name": "拉丁美洲",
+          "nameEn": "Latin America",
+          "region": "美洲",
+          "value": 25799000,
+          "rank": 2,
+          "share": 0.0759,
+          "rankDelta": 0
+        },
+        {
+          "code": "ASI",
+          "iso2": "AS",
+          "name": "亚洲",
+          "nameEn": "Asia",
+          "region": "亚洲",
+          "value": 15471000,
+          "rank": 3,
+          "share": 0.0455,
+          "rankDelta": 0
+        },
+        {
+          "code": "EUR",
+          "iso2": "EU",
+          "name": "欧洲",
+          "nameEn": "Europe",
+          "region": "欧洲",
+          "value": 4862000,
+          "rank": 4,
+          "share": 0.0143,
+          "rankDelta": 0
+        },
+        {
+          "code": "AFR",
+          "iso2": "AF",
+          "name": "非洲",
+          "nameEn": "Africa",
+          "region": "非洲",
+          "value": 2969000,
+          "rank": 5,
+          "share": 0.0087,
+          "rankDelta": 0
+        },
+        {
+          "code": "CAN",
+          "iso2": "CA",
+          "name": "加拿大",
+          "nameEn": "Canada",
+          "region": "北美洲",
+          "value": 824000,
+          "rank": 6,
+          "share": 0.0024,
+          "rankDelta": 0
+        },
+        {
+          "code": "OCE",
+          "iso2": "OC",
+          "name": "大洋洲",
+          "nameEn": "Oceania",
+          "region": "大洋洲",
+          "value": 304000,
+          "rank": 7,
+          "share": 0.0009,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "european-wave",
+      "year": 1880,
+      "entityCode": null,
+      "kind": "context",
+      "title": "德国和爱尔兰移民潮",
+      "titleEn": "German and Irish immigration wave",
+      "description": "德国和爱尔兰移民占欧洲移民一半以上，欧洲裔占全部外国出生人口86%",
+      "descriptionEn": "Germany and Ireland account for over half of all European immigrants",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "ellis-island",
+      "year": 1892,
+      "entityCode": null,
+      "kind": "context",
+      "title": "埃利斯岛开放",
+      "titleEn": "Ellis Island opens",
+      "description": "纽约港的埃利斯岛移民站开放，1892-1924年间迎接超过1200万欧洲移民",
+      "descriptionEn": "Ellis Island opens in NY harbor, processing over 12 million European immigrants by 1924",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "southern-europe-wave",
+      "year": 1900,
+      "entityCode": null,
+      "kind": "context",
+      "title": "南欧东欧移民涌入",
+      "titleEn": "Southern and Eastern European wave",
+      "description": "意大利、波兰、俄罗斯犹太人开始大规模移民美国，欧洲占比仍高达86%",
+      "descriptionEn": "Italians, Poles, and Russian Jews begin mass migration to America",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "quota-acts",
+      "year": 1924,
+      "entityCode": null,
+      "kind": "geopolitical",
+      "title": "移民配额法：关上一扇门",
+      "titleEn": "Immigration Quota Act closes the door",
+      "description": "Johnson-Reed法案限制南欧东欧移民，将移民来源锁定为西北欧，亚裔几乎被禁止",
+      "descriptionEn": "Johnson-Reed Act restricts Southern/Eastern Europe, nearly bans Asian immigration",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "great-depression",
+      "year": 1930,
+      "entityCode": null,
+      "kind": "crisis",
+      "title": "大萧条与战争时代",
+      "titleEn": "Great Depression and war era",
+      "description": "经济大萧条和二战使移民跌至百年最低，外国出生人口从1400万降到不足1000万",
+      "descriptionEn": "Great Depression and WWII reduce foreign-born population from 14M to under 10M",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "bracero",
+      "year": 1942,
+      "entityCode": null,
+      "kind": "context",
+      "title": "引进墨西哥临时劳工",
+      "titleEn": "Bracero Program brings Mexican workers",
+      "description": "美墨季节工计划启动，数百万墨西哥劳工进入农业和铁路行业，拉美裔移民开始增长",
+      "descriptionEn": "US-Mexico Bracero Program brings millions of Mexican farm and railroad workers",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "1965-act",
+      "year": 1965,
+      "entityCode": null,
+      "kind": "geopolitical",
+      "title": "1965年移民法：打开新的大门",
+      "titleEn": "Immigration Act of 1965 opens new doors",
+      "description": "废除歧视性的国家配额制，改为家庭团聚和技能优先，亚洲和拉美移民开始涌入",
+      "descriptionEn": "Abolishes national origins quotas, prioritizes family reunification and skills",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "vietnam-refugees",
+      "year": 1975,
+      "entityCode": null,
+      "kind": "crisis",
+      "title": "越战结束与难民潮",
+      "titleEn": "Vietnam War ends, refugee wave begins",
+      "description": "越战结束后超过百万东南亚难民进入美国，亚裔人口开始显著增长",
+      "descriptionEn": "Over 1 million Southeast Asian refugees arrive after the Vietnam War",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "mexican-wave",
+      "year": 1980,
+      "entityCode": null,
+      "kind": "trend",
+      "title": "拉美移民开始爆发",
+      "titleEn": "Latin American immigration explodes",
+      "description": "墨西哥移民从70年代的76万暴增到220万，拉美裔首次与欧洲裔平分秋色",
+      "descriptionEn": "Mexican immigration surges from 760K to 2.2M, Latin America nearly matches Europe",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "irca-1986",
+      "year": 1986,
+      "entityCode": null,
+      "kind": "geopolitical",
+      "title": "大赦法案：300万人获身份",
+      "titleEn": "IRCA grants amnesty to 3 million",
+      "description": "移民改革与控制法实施，约300万长期居住的非法移民多数为墨西哥裔获得合法身份",
+      "descriptionEn": "Immigration Reform and Control Act legalizes ~3 million long-term residents",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "latin-america-overtakes",
+      "year": 1990,
+      "entityCode": null,
+      "kind": "trend",
+      "title": "拉丁美洲超越欧洲",
+      "titleEn": "Latin America overtakes Europe",
+      "description": "拉美裔外国出生人口（881万）首次超越欧洲裔（331万），移民来源地历史性逆转",
+      "descriptionEn": "Latin American foreign-born (8.8M) surpasses Europe (3.3M) for the first time",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "asia-tech-boom",
+      "year": 1993,
+      "entityCode": null,
+      "kind": "trend",
+      "title": "亚洲科技移民崛起",
+      "titleEn": "Asian tech immigration rises",
+      "description": "H1B签证和科技行业繁荣推动印度、中国、菲律宾移民快速增长，亚裔跃升至第二名",
+      "descriptionEn": "H1B visas and tech boom drive rapid growth from India, China, Philippines",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "latin-domination",
+      "year": 2000,
+      "entityCode": null,
+      "kind": "trend",
+      "title": "拉美移民占半壁江山",
+      "titleEn": "Latin America dominates at 52%",
+      "description": "拉美裔外国出生人口突破1450万，占全国外国出生人口52%，墨西哥一国有917万",
+      "descriptionEn": "Latin American foreign-born reaches 14.5M, 52% of all foreign-born. Mexico alone: 9.2M",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "mexico-peak",
+      "year": 2010,
+      "entityCode": null,
+      "kind": "trend",
+      "title": "墨西哥移民达峰，亚洲追赶",
+      "titleEn": "Mexican immigration peaks, Asia rises",
+      "description": "墨西哥移民达1170万峰值后趋稳，印度和中国成为增长最快的来源国",
+      "descriptionEn": "Mexican immigrant population peaks at 11.7M; India and China become fastest-growing sources",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "asian-rising",
+      "year": 2020,
+      "entityCode": null,
+      "kind": "trend",
+      "title": "亚裔快速追赶",
+      "titleEn": "Asia closes the gap",
+      "description": "亚裔外国出生人口达1450万，印度超过中国成亚裔第一大来源国",
+      "descriptionEn": "Asian foreign-born reaches 14.5M; India surpasses China as top Asian source",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "total-record",
+      "year": 2024,
+      "entityCode": null,
+      "kind": "trend",
+      "title": "突破5000万创历史新高",
+      "titleEn": "Record high: 50 million foreign-born",
+      "description": "美国外国出生人口突破5000万，占总人口约15%。拉美51%，亚洲31%，欧洲仅10%",
+      "descriptionEn": "US foreign-born exceeds 50M, ~15% of total population",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    }
+  ]
+}

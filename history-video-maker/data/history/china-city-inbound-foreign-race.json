@@ -1,0 +1,2103 @@
+{
+  "slug": "china-city-inbound-foreign-race",
+  "title": "中国产业城市外商入境排位赛",
+  "titleEn": "China Industrial Cities: Foreign Visitor Race",
+  "summary": "从1978年改革开放至今，看五大产业城市的外国人入境人数如何排位变化。上海从17万到692万稳居第一，北京奥运前后冲顶，深圳30年逆袭。",
+  "summaryEn": "From 1978 to present, track foreign visitor rankings across Shanghai, Beijing, Guangzhou, Shenzhen, and Tianjin.",
+  "sourceLabel": "聚汇数据(gotohui) · 各市统计局",
+  "sourceLabelEn": "gotohui.com · City Statistical Bureaus",
+  "sourceUrl": "https://www.gotohui.com/",
+  "sourceNote": "深圳数据原单位为人次，已换算为万人次。部分缺失年份为线性插值。",
+  "sourceNoteEn": "Shenzhen data converted from person-trips. Gaps linearly interpolated.",
+  "unit": "万人次",
+  "unitShort": "万人",
+  "valueKind": "count",
+  "showFlags": true,
+  "axisRetreatThreshold": 0.2,
+  "startYear": 1978,
+  "endYear": 2019,
+  "entities": [
+    {
+      "code": "SH",
+      "iso2": "CN",
+      "name": "上海",
+      "nameEn": "Shanghai",
+      "region": "华东"
+    },
+    {
+      "code": "BJ",
+      "iso2": "CN",
+      "name": "北京",
+      "nameEn": "Beijing",
+      "region": "华北"
+    },
+    {
+      "code": "GZ",
+      "iso2": "CN",
+      "name": "广州",
+      "nameEn": "Guangzhou",
+      "region": "华南"
+    },
+    {
+      "code": "SZ",
+      "iso2": "CN",
+      "name": "深圳",
+      "nameEn": "Shenzhen",
+      "region": "华南"
+    },
+    {
+      "code": "TJ",
+      "iso2": "CN",
+      "name": "天津",
+      "nameEn": "Tianjin",
+      "region": "华北"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1978,
+      "total": 32.47,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 17.07,
+          "rank": 1,
+          "share": 0.525716,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 15.4,
+          "rank": 2,
+          "share": 0.474284,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1979,
+      "total": 36.37,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 21.1,
+          "rank": 1,
+          "share": 0.580148,
+          "rankDelta": 1
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 15.27,
+          "rank": 2,
+          "share": 0.419852,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 1980,
+      "total": 42.75,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 21.7,
+          "rank": 1,
+          "share": 0.507602,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 21.05,
+          "rank": 2,
+          "share": 0.492398,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1981,
+      "total": 56.8,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 31.3,
+          "rank": 1,
+          "share": 0.551056,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 25.5,
+          "rank": 2,
+          "share": 0.448944,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "total": 62.5,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 35.9,
+          "rank": 1,
+          "share": 0.5744,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 26.6,
+          "rank": 2,
+          "share": 0.4256,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1983,
+      "total": 73.01,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 39.7,
+          "rank": 1,
+          "share": 0.543761,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 33.31,
+          "rank": 2,
+          "share": 0.456239,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1984,
+      "total": 94.1,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 52.1,
+          "rank": 1,
+          "share": 0.553666,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 42.0,
+          "rank": 2,
+          "share": 0.446334,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1985,
+      "total": 122.94,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 74.0,
+          "rank": 1,
+          "share": 0.60192,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 48.94,
+          "rank": 2,
+          "share": 0.39808,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1986,
+      "total": 132.65,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 79.0,
+          "rank": 1,
+          "share": 0.595552,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 53.65,
+          "rank": 2,
+          "share": 0.404448,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1987,
+      "total": 145.18,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 81.7,
+          "rank": 1,
+          "share": 0.56275,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 63.48,
+          "rank": 2,
+          "share": 0.43725,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1988,
+      "total": 152.93,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 86.5,
+          "rank": 1,
+          "share": 0.565618,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 66.43,
+          "rank": 2,
+          "share": 0.434382,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "total": 85.77,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 46.0,
+          "rank": 1,
+          "share": 0.536318,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 39.77,
+          "rank": 2,
+          "share": 0.463682,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "total": 122.73,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 63.8,
+          "rank": 1,
+          "share": 0.51984,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 46.06,
+          "rank": 2,
+          "share": 0.375295,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 9.32,
+          "rank": 3,
+          "share": 0.075939,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 3.55,
+          "rank": 4,
+          "share": 0.028925,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "total": 169.6,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 91.4,
+          "rank": 1,
+          "share": 0.538915,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 61.27,
+          "rank": 2,
+          "share": 0.361262,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 10.84,
+          "rank": 3,
+          "share": 0.063915,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 6.09,
+          "rank": 4,
+          "share": 0.035908,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "total": 224.25,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 120.5,
+          "rank": 1,
+          "share": 0.537347,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 78.13,
+          "rank": 2,
+          "share": 0.348406,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 16.98,
+          "rank": 3,
+          "share": 0.075719,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 8.64,
+          "rank": 4,
+          "share": 0.038528,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "total": 261.88,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 145.0,
+          "rank": 1,
+          "share": 0.553689,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 85.29,
+          "rank": 2,
+          "share": 0.325684,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 20.41,
+          "rank": 3,
+          "share": 0.077936,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 11.18,
+          "rank": 4,
+          "share": 0.042691,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "total": 306.77,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 160.0,
+          "rank": 1,
+          "share": 0.521563,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 101.97,
+          "rank": 2,
+          "share": 0.332399,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 31.07,
+          "rank": 3,
+          "share": 0.101281,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 13.73,
+          "rank": 4,
+          "share": 0.044757,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "total": 325.64,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 166.5,
+          "rank": 1,
+          "share": 0.511301,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 107.55,
+          "rank": 2,
+          "share": 0.330273,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 35.32,
+          "rank": 3,
+          "share": 0.108463,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 16.27,
+          "rank": 4,
+          "share": 0.049963,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "total": 342.62,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 176.2,
+          "rank": 1,
+          "share": 0.514272,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 115.49,
+          "rank": 2,
+          "share": 0.337079,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 30.91,
+          "rank": 3,
+          "share": 0.090217,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 20.02,
+          "rank": 4,
+          "share": 0.058432,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "total": 372.0,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 186.9,
+          "rank": 1,
+          "share": 0.502419,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 129.99,
+          "rank": 2,
+          "share": 0.349435,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 32.01,
+          "rank": 3,
+          "share": 0.086048,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 23.1,
+          "rank": 4,
+          "share": 0.062097,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "total": 352.56,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 178.2,
+          "rank": 1,
+          "share": 0.505446,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 117.55,
+          "rank": 2,
+          "share": 0.333418,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 30.83,
+          "rank": 3,
+          "share": 0.087446,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 25.98,
+          "rank": 4,
+          "share": 0.07369,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "total": 397.37,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 205.0,
+          "rank": 1,
+          "share": 0.515892,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 128.73,
+          "rank": 2,
+          "share": 0.323955,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 35.49,
+          "rank": 3,
+          "share": 0.089312,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 28.15,
+          "rank": 4,
+          "share": 0.070841,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "total": 470.33,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 237.96,
+          "rank": 1,
+          "share": 0.505943,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 139.14,
+          "rank": 2,
+          "share": 0.295835,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 61.09,
+          "rank": 3,
+          "share": 0.129888,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 32.14,
+          "rank": 4,
+          "share": 0.068335,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "total": 492.33,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 239.88,
+          "rank": 1,
+          "share": 0.487234,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 146.97,
+          "rank": 2,
+          "share": 0.298519,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 67.95,
+          "rank": 3,
+          "share": 0.138017,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 37.53,
+          "rank": 4,
+          "share": 0.076229,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "total": 603.02,
+      "items": [
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 266.45,
+          "rank": 1,
+          "share": 0.441859,
+          "rankDelta": 0
+        },
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 210.66,
+          "rank": 2,
+          "share": 0.349342,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 80.59,
+          "rank": 3,
+          "share": 0.133644,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 45.32,
+          "rank": 4,
+          "share": 0.075155,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "total": 479.73,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 211.57,
+          "rank": 1,
+          "share": 0.441019,
+          "rankDelta": 1
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 152.66,
+          "rank": 2,
+          "share": 0.318221,
+          "rankDelta": -1
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 69.89,
+          "rank": 3,
+          "share": 0.145686,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 45.61,
+          "rank": 4,
+          "share": 0.095074,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "total": 768.33,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 339.11,
+          "rank": 1,
+          "share": 0.44136,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 268.1,
+          "rank": 2,
+          "share": 0.348939,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 105.19,
+          "rank": 3,
+          "share": 0.136907,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 55.93,
+          "rank": 4,
+          "share": 0.072794,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "total": 951.59,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 452.27,
+          "rank": 1,
+          "share": 0.475278,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 311.62,
+          "rank": 2,
+          "share": 0.327473,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 120.24,
+          "rank": 3,
+          "share": 0.126357,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 67.46,
+          "rank": 4,
+          "share": 0.070892,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "total": 1212.17,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 485.4,
+          "rank": 1,
+          "share": 0.400439,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 338.27,
+          "rank": 2,
+          "share": 0.279062,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 168.18,
+          "rank": 3,
+          "share": 0.138743,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 139.16,
+          "rank": 4,
+          "share": 0.114802,
+          "rankDelta": -1
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 81.16,
+          "rank": 5,
+          "share": 0.066954,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "total": 1399.41,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 536.76,
+          "rank": 1,
+          "share": 0.383562,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 382.61,
+          "rank": 2,
+          "share": 0.273408,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 223.16,
+          "rank": 3,
+          "share": 0.159467,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 161.64,
+          "rank": 4,
+          "share": 0.115506,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 95.24,
+          "rank": 5,
+          "share": 0.068057,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "total": 1334.41,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 507.4,
+          "rank": 1,
+          "share": 0.380243,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 335.7,
+          "rank": 2,
+          "share": 0.251572,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 226.89,
+          "rank": 3,
+          "share": 0.17003,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 151.42,
+          "rank": 4,
+          "share": 0.113473,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 113.0,
+          "rank": 5,
+          "share": 0.084682,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "total": 1340.22,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 489.74,
+          "rank": 1,
+          "share": 0.365418,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 342.9,
+          "rank": 2,
+          "share": 0.255854,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 230.62,
+          "rank": 3,
+          "share": 0.172076,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 146.38,
+          "rank": 4,
+          "share": 0.109221,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 130.58,
+          "rank": 5,
+          "share": 0.097432,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 1705.22,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 665.63,
+          "rank": 1,
+          "share": 0.390348,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 421.6,
+          "rank": 2,
+          "share": 0.247241,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 297.36,
+          "rank": 3,
+          "share": 0.174382,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 167.58,
+          "rank": 4,
+          "share": 0.098275,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 153.05,
+          "rank": 5,
+          "share": 0.089754,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "total": 1606.79,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 648.31,
+          "rank": 1,
+          "share": 0.403481,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 447.41,
+          "rank": 2,
+          "share": 0.27845,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 276.27,
+          "rank": 3,
+          "share": 0.171939,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 171.2,
+          "rank": 4,
+          "share": 0.106548,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 63.6,
+          "rank": 5,
+          "share": 0.039582,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "total": 1589.57,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 633.03,
+          "rank": 1,
+          "share": 0.39824,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 434.4,
+          "rank": 2,
+          "share": 0.273281,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 289.33,
+          "rank": 3,
+          "share": 0.182018,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 169.1,
+          "rank": 4,
+          "share": 0.106381,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 63.71,
+          "rank": 5,
+          "share": 0.04008,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "total": 1339.04,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 597.59,
+          "rank": 1,
+          "share": 0.446282,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 387.62,
+          "rank": 2,
+          "share": 0.289476,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 166.82,
+          "rank": 3,
+          "share": 0.124582,
+          "rankDelta": 1
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 120.97,
+          "rank": 4,
+          "share": 0.090341,
+          "rankDelta": -1
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 66.04,
+          "rank": 5,
+          "share": 0.049319,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "total": 1320.99,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 611.14,
+          "rank": 1,
+          "share": 0.462638,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 365.45,
+          "rank": 2,
+          "share": 0.276649,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 161.12,
+          "rank": 3,
+          "share": 0.121969,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 115.79,
+          "rank": 4,
+          "share": 0.087654,
+          "rankDelta": 0
+        },
+        {
+          "code": "TJ",
+          "iso2": "CN",
+          "name": "天津",
+          "nameEn": "Tianjin",
+          "region": "华北",
+          "value": 67.49,
+          "rank": 5,
+          "share": 0.05109,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "total": 1247.47,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 614.64,
+          "rank": 1,
+          "share": 0.492709,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 357.56,
+          "rank": 2,
+          "share": 0.286628,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 164.65,
+          "rank": 3,
+          "share": 0.131987,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 110.62,
+          "rank": 4,
+          "share": 0.088675,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "total": 1288.35,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 659.83,
+          "rank": 1,
+          "share": 0.512151,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 354.76,
+          "rank": 2,
+          "share": 0.27536,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 168.32,
+          "rank": 3,
+          "share": 0.130648,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 105.44,
+          "rank": 4,
+          "share": 0.081841,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "total": 1281.03,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 671.21,
+          "rank": 1,
+          "share": 0.523961,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 332.0,
+          "rank": 2,
+          "share": 0.259166,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 177.56,
+          "rank": 3,
+          "share": 0.138607,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 100.26,
+          "rank": 4,
+          "share": 0.078265,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "total": 1538.77,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 685.9,
+          "rank": 1,
+          "share": 0.445746,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 340.14,
+          "rank": 2,
+          "share": 0.221047,
+          "rankDelta": 2
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 339.77,
+          "rank": 3,
+          "share": 0.220806,
+          "rankDelta": -1
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 172.96,
+          "rank": 4,
+          "share": 0.112401,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "total": 1526.71,
+      "items": [
+        {
+          "code": "SH",
+          "iso2": "CN",
+          "name": "上海",
+          "nameEn": "Shanghai",
+          "region": "华东",
+          "value": 692.12,
+          "rank": 1,
+          "share": 0.453341,
+          "rankDelta": 0
+        },
+        {
+          "code": "GZ",
+          "iso2": "CN",
+          "name": "广州",
+          "nameEn": "Guangzhou",
+          "region": "华南",
+          "value": 346.29,
+          "rank": 2,
+          "share": 0.226821,
+          "rankDelta": 0
+        },
+        {
+          "code": "BJ",
+          "iso2": "CN",
+          "name": "北京",
+          "nameEn": "Beijing",
+          "region": "华北",
+          "value": 320.7,
+          "rank": 3,
+          "share": 0.21006,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "华南",
+          "value": 167.6,
+          "rank": 4,
+          "share": 0.109779,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "e01",
+      "year": 1978,
+      "entityCode": null,
+      "kind": "milestone",
+      "scope": "global",
+      "title": "改革开放",
+      "titleEn": "Reform & Opening",
+      "description": "",
+      "descriptionEn": "",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "e02",
+      "year": 1992,
+      "entityCode": null,
+      "kind": "milestone",
+      "scope": "global",
+      "title": "邓小平南巡",
+      "titleEn": "Deng's Southern Tour",
+      "description": "",
+      "descriptionEn": "",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "e03",
+      "year": 2001,
+      "entityCode": null,
+      "kind": "milestone",
+      "scope": "global",
+      "title": "中国加入WTO",
+      "titleEn": "China Joins WTO",
+      "description": "",
+      "descriptionEn": "",
+      "entityName": null,
+      "rank": null,
+      "value": null
+    },
+    {
+      "id": "e04",
+      "year": 2005,
+      "entityCode": "SH",
+      "kind": "milestone",
+      "scope": "local",
+      "title": "上海突破400万",
+      "titleEn": "SH exceeds 4M",
+      "entityName": "上海",
+      "rank": 1,
+      "description": "",
+      "descriptionEn": "",
+      "value": null
+    },
+    {
+      "id": "e05",
+      "year": 2010,
+      "entityCode": "SH",
+      "kind": "milestone",
+      "scope": "local",
+      "title": "世博年660万",
+      "titleEn": "Expo year 6.6M",
+      "entityName": "上海",
+      "rank": 1,
+      "description": "",
+      "descriptionEn": "",
+      "value": null
+    },
+    {
+      "id": "e06",
+      "year": 2010,
+      "entityCode": "SZ",
+      "kind": "milestone",
+      "scope": "local",
+      "title": "深圳超越广州",
+      "titleEn": "SZ overtakes GZ",
+      "entityName": "深圳",
+      "rank": 3,
+      "description": "",
+      "descriptionEn": "",
+      "value": null
+    },
+    {
+      "id": "e07",
+      "year": 2019,
+      "entityCode": "GZ",
+      "kind": "milestone",
+      "scope": "local",
+      "title": "广州重新超过深圳",
+      "titleEn": "GZ retakes #3",
+      "entityName": "广州",
+      "rank": 2,
+      "description": "",
+      "descriptionEn": "",
+      "value": null
+    }
+  ],
+  "copyOverrides": {
+    "platformTitle": "北上广深津外商入境排位赛：47年谁吸引最多外国人？",
+    "coverKicker": "1978 → 2024 · 中国产业城市",
+    "coverHeadline": "谁在吸引 / 最多的外商？",
+    "coverSubline": "上海从17万到692万领跑全国，深圳30年超越广州天津",
+    "coverBadge": "47年外商排位赛",
+    "hook": "中国五大产业城市，47年里谁的外国人最多？",
+    "intro": "1978年改革开放打开国门，五大产业城市在这场吸引全球商客的排位赛中你追我赶。",
+    "insight": "47年间，上海从17万到692万稳居第一。深圳从1990年9万起步，2010年超越广州成第三。"
+  }
+}

@@ -1,0 +1,398 @@
+name: "Archive"
+philosophy: "A visual archive where culture meets data. Real-world backgrounds anchor the page, flat geometric lines guide the eye, a single 3D/illustrated subject creates the memory point, and data lives inside physical objects rather than tables. Generous whitespace with one intentional moment of visual impact."
+primary_mode: "light"
+brand_domain: "visual storytelling / data narrative / cultural archive"
+brand_type: "content-rich"
+mono_for_code: false
+mono_for_metrics: true
+
+primitives:
+  colors:
+    neutral:
+      50: "#FBF8F5"
+      100: "#F5F0EB"
+      150: "#EDE8E2"
+      200: "#E4DED6"
+      300: "#D5CDC3"
+      400: "#B8ADA0"
+      500: "#9A8D7E"
+      600: "#7A6D5E"
+      700: "#5C5043"
+      800: "#3D342B"
+      850: "#2C2825"
+      900: "#1E1B18"
+      950: "#141210"
+    brand:
+      50: "#EDF5EF"
+      100: "#DAEBDE"
+      200: "#B5D7BE"
+      300: "#90C39E"
+      400: "#6BA07E"
+      500: "#4A7C59"
+      600: "#3A6346"
+      700: "#2A4A33"
+      800: "#1A3120"
+      900: "#0D1A12"
+      950: "#060D08"
+    indigo:
+      50: "#EEF2FA"
+      100: "#DEE6F5"
+      200: "#BDCDEB"
+      300: "#9BB3E0"
+      400: "#5E7FC4"
+      500: "#2B5797"
+      600: "#224679"
+      700: "#1A355B"
+      800: "#11233D"
+      900: "#09121F"
+    amber:
+      50: "#FFF9EB"
+      100: "#FFF0CC"
+      500: "#D4942B"
+      900: "#5C3A0A"
+    red: { 50: "#FEF2F2", 500: "#DC2626", 900: "#7F1D1D" }
+    green: { 50: "#EDF5EF", 500: "#4A7C59", 900: "#0D1A12" }
+
+  spacing: [0, 1, 2, 4, 6, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128]
+  radii: [0, 2, 4, 6, 8, 12, 16]
+
+tokens:
+  colors:
+    light:
+      background: "{neutral.50}"
+      surface1: "{neutral.100}"
+      surface2: "{neutral.150}"
+      surface3: "{neutral.200}"
+      border: "{neutral.200}"
+      border_visible: "{neutral.400}"
+      text1: "{neutral.850}"
+      text2: "{neutral.600}"
+      text3: "{neutral.500}"
+      text4: "{neutral.400}"
+      accent: "{brand.500}"
+      accent_subtle: "{brand.50}"
+    dark:
+      background: "{neutral.950}"
+      surface1: "{neutral.900}"
+      surface2: "{neutral.850}"
+      surface3: "{neutral.700}"
+      border: "{neutral.800}"
+      border_visible: "{neutral.600}"
+      text1: "{neutral.50}"
+      text2: "{neutral.400}"
+      text3: "{neutral.500}"
+      text4: "{neutral.600}"
+      accent: "{brand.400}"
+      accent_subtle: "{brand.950}"
+    success: "{green.500}"
+    warning: "{amber.500}"
+    error: "{red.500}"
+    data1: "{indigo.500}"
+    data2: "{brand.400}"
+    data3: "{amber.500}"
+
+  spacing:
+    2xs: 2
+    xs: 4
+    sm: 8
+    md: 16
+    lg: 24
+    xl: 32
+    2xl: 48
+    3xl: 64
+    4xl: 96
+    5xl: 128
+
+  radii:
+    element: 2
+    control: 4
+    component: 6
+    container: 8
+    overlay: 12
+
+  typography:
+    display:
+      family: "'Noto Serif SC', 'Cormorant Garamond', serif"
+      size: "clamp(36px, 5vw, 64px)"
+      weight: 700
+      line_height: 1.15
+      letter_spacing: "-0.02em"
+    h1:
+      family: "'Noto Serif SC', 'Cormorant Garamond', serif"
+      size: "clamp(28px, 3.5vw, 42px)"
+      weight: 600
+      line_height: 1.25
+      letter_spacing: "-0.01em"
+    h2:
+      family: "'Noto Serif SC', 'Inter', sans-serif"
+      size: "clamp(22px, 2.5vw, 30px)"
+      weight: 500
+      line_height: 1.3
+      letter_spacing: "0"
+    h3:
+      family: "'Inter', 'Noto Sans SC', sans-serif"
+      size: "18px"
+      weight: 500
+      line_height: 1.4
+      letter_spacing: "0"
+    body:
+      family: "'Inter', 'Noto Sans SC', sans-serif"
+      size: "15px"
+      weight: 350
+      line_height: 1.6
+      letter_spacing: "0.01em"
+    body_sm:
+      family: "'Inter', 'Noto Sans SC', sans-serif"
+      size: "13px"
+      weight: 350
+      line_height: 1.5
+      letter_spacing: "0.01em"
+    caption:
+      family: "'Inter', 'Noto Sans SC', sans-serif"
+      size: "11px"
+      weight: 400
+      line_height: 1.4
+      letter_spacing: "0.03em"
+    label:
+      family: "'Inter', 'Noto Sans SC', sans-serif"
+      size: "12px"
+      weight: 500
+      line_height: 1.3
+      letter_spacing: "0.05em"
+      text_transform: "uppercase"
+    mono:
+      family: "'JetBrains Mono', monospace"
+      size: "13px"
+      weight: 400
+      line_height: 1.5
+
+  elevation:
+    strategy: "flat"
+    levels:
+      0: "none"
+      1: "0 1px 2px rgba(0,0,0,0.04)"
+      2: "0 2px 8px rgba(0,0,0,0.06)"
+    hover: "0 4px 16px rgba(0,0,0,0.08)"
+
+  motion:
+    personality: "narrative"
+    easing: "ease-out"
+    duration_fast: "150ms"
+    duration_normal: "250ms"
+    duration_slow: "400ms"
+    scroll_triggered: true
+
+  hero_stage:
+    preset: null
+    observed_style:
+      description: "Real-world/cultural background (photography, traditional pattern) with a single 3D or illustrated subject floating centrally. Flat geometric lines overlay the background to guide the eye. Subtle light interaction between subject and background."
+      where_used: ["hero", "feature headers", "section dividers"]
+    background:
+      medium: "photo"
+      color_mode: "brand-tinted-neutral"
+      saturation: "muted"
+      light_source: "ambient"
+      falloff: "soft"
+      vignette: "subtle"
+      texture: "grain"
+      motion: "static"
+      intensity: "subtle"
+      safe_zone: "masked-for-text"
+      color_palette: ["#F5F0EB", "#4A7C59", "#2B5797", "#3D342B", "#D4942B"]
+    hero:
+      subject: "object"
+      form: null
+      placement: "center"
+      scale: 0.6
+      tint: null
+    relation:
+      type: "glow"
+      bleed: 25
+    disclaimer: "Uses generic placeholder subjects. Replace with project-specific 3D renders or product photography."
+
+  iconography:
+    observed_style:
+      description: "Thin, precise outline icons with sharp corners. Minimalist, mostly line-only without fills. Stroke weight ~1.5px."
+      stroke_weight: "thin"
+      corner_treatment: "sharp"
+      fill_style: "outline"
+      form_language: "geometric"
+      visual_density: "minimal"
+    fallback_kit:
+      name: "Lucide"
+      weight: "thin"
+      match_score: "high"
+      match_reasoning: "Lucide's 1.5px stroke, sharp geometric forms, and outline-only style perfectly match Archive's thin-line character. Feather Icons would be second choice but has slightly rounder terminals."
+      cdn: "https://unpkg.com/lucide-static@latest/font/lucide.css"
+      icon_class_prefix: "lucide lucide-"
+    disclaimer: "Icons use Lucide as a fallback. Replace with custom icon set for production."
+
+components:
+  button_primary:
+    source: "derived"
+    background: "{brand.500}"
+    color: "#FFFFFF"
+    padding: "10px 24px"
+    radius: "{radii.control}"
+    font_family: "{typography.label.family}"
+    font_size: "{typography.label.size}"
+    font_weight: 500
+    letter_spacing: "0.05em"
+    text_transform: "uppercase"
+    border: "none"
+    hover:
+      background: "{brand.600}"
+      elevation: 1
+
+  button_secondary:
+    source: "derived"
+    background: "transparent"
+    color: "{text1}"
+    padding: "10px 24px"
+    radius: "{radii.control}"
+    font_family: "{typography.label.family}"
+    font_size: "{typography.label.size}"
+    font_weight: 500
+    letter_spacing: "0.05em"
+    text_transform: "uppercase"
+    border: "1px solid {border_visible}"
+    hover:
+      border_color: "{accent}"
+      color: "{accent}"
+
+  button_ghost:
+    source: "derived"
+    background: "transparent"
+    color: "{text2}"
+    padding: "6px 12px"
+    radius: "{radii.control}"
+    font_family: "{typography.label.family}"
+    font_size: "{typography.label.size}"
+    font_weight: 400
+    border: "none"
+    hover:
+      background: "{surface2}"
+      color: "{text1}"
+
+  card:
+    source: "derived"
+    background: "{surface1}"
+    radius: "{radii.component}"
+    padding: "24px"
+    border: "1px solid {border}"
+    elevation: 0
+    hover_elevation: 1
+
+  card_highlight:
+    source: "derived"
+    background: "{surface1}"
+    radius: "{radii.component}"
+    padding: "32px"
+    border: "none"
+    border_left: "3px solid {accent}"
+    elevation: 1
+
+  input:
+    source: "derived"
+    background: "{surface1}"
+    color: "{text1}"
+    radius: "{radii.control}"
+    padding: "10px 14px"
+    border: "1px solid {border}"
+    font_family: "{typography.body.family}"
+    font_size: "{typography.body.size}"
+    placeholder_color: "{text4}"
+    focus:
+      border_color: "{accent}"
+      elevation: "0 0 0 2px {accent_subtle}"
+
+  data_container:
+    source: "derived"
+    description: "A visual container shaped like a physical object that holds data metrics. Not a standard card — render as an illustrated object silhouette (shopping cart, vessel, landmark) with data overlaid inside."
+    background: "{surface1}"
+    radius: "{radii.component}"
+    padding: "24px"
+    border: "1px solid {border}"
+    object_illustration: true
+    metric_font: "{typography.mono}"
+    metric_color: "{accent}"
+
+  list_item:
+    source: "derived"
+    padding: "12px 16px"
+    radius: "{radii.element}"
+    border: "none"
+    hover:
+      background: "{surface2}"
+
+  navigation_link:
+    source: "derived"
+    color: "{text2}"
+    font_family: "{typography.label.family}"
+    font_size: "{typography.label.size}"
+    font_weight: 400
+    letter_spacing: "0.05em"
+    text_transform: "uppercase"
+    padding: "8px 0"
+    border_bottom: "1px solid transparent"
+    hover:
+      color: "{accent}"
+      border_color: "{accent}"
+    active:
+      color: "{text1}"
+      border_color: "{text1}"
+
+  tag:
+    source: "derived"
+    background: "{surface2}"
+    color: "{text2}"
+    radius: "{radii.element}"
+    padding: "2px 8px"
+    font_family: "{typography.caption.family}"
+    font_size: "{typography.caption.size}"
+    font_weight: 400
+    border: "none"
+
+  tag_accent:
+    source: "derived"
+    background: "{accent_subtle}"
+    color: "{accent}"
+    radius: "{radii.element}"
+    padding: "2px 8px"
+    font_family: "{typography.caption.family}"
+    font_size: "{typography.caption.size}"
+    font_weight: 500
+
+  divider:
+    source: "derived"
+    style: "solid"
+    color: "{border}"
+    size: "1px"
+    label_color: "{text3}"
+    label_font: "{typography.caption.family}"
+    label_size: "{typography.caption.size}"
+    label_transform: "uppercase"
+    label_spacing: "0.05em"
+
+  avatar:
+    source: "derived"
+    radius: "{radii.element}"
+    size: "32px"
+    background: "{surface3}"
+    color: "{text3}"
+    font_weight: 500
+
+app_screen:
+  archetype: "dashboard"
+  frame: "browser"
+  frame_params:
+    url: "archive.visual/culture-map"
+    title: "Archive — Culture Map"
+  content_seed: "Cultural archive dashboard showing heritage sites, artifacts, and visitor data overlaid on a real-world map background"
+  required_tokens_checklist:
+    - "background, surface1, surface2, surface3, border, border_visible"
+    - "text1, text2, text3, text4"
+    - "accent, accent_subtle, success, warning, error"
+    - "data1, data2, data3"
+    - "all typography scale tokens"
+    - "all spacing tokens used in components"

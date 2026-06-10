@@ -1,0 +1,5995 @@
+{
+  "slug": "shenzhen-zhejiang-gdp-race",
+  "title": "深圳 vs 浙江城市 GDP 排位赛（含义乌）",
+  "titleEn": "Shenzhen vs Zhejiang Cities GDP Race (with Yiwu)",
+  "summary": "从1987年义乌小商品市场崛起到2025年，看深圳如何超越浙江所有城市，以及义乌如何从金华独立崛起。金华拆分为[金华(不含义乌)]和[义乌]，展示义乌作为世界超市的经济实力。数据来源：各市统计局。",
+  "summaryEn": "From 1987 to 2025, watch Shenzhen surpass all Zhejiang cities, with Yiwu split from Jinhua. Jinhua is split into [Jinhua excl. Yiwu] and [Yiwu].",
+  "showFlags": false,
+  "sourceLabel": "各市统计局 · 深圳 · 浙江 · 义乌 · 1987-2025",
+  "sourceLabelEn": "City Statistics · Shenzhen · Zhejiang · Yiwu · 1987-2025",
+  "sourceUrl": "https://tjj.sz.gov.cn/",
+  "sourcePages": [
+    {
+      "year": 2025,
+      "title": "2025年金华市GDP",
+      "url": "http://fgw.jinhua.gov.cn/"
+    },
+    {
+      "year": 2025,
+      "title": "2025年义乌市GDP",
+      "url": "http://sjb1.ywcity.cn/content/202603/02/content_607495.html"
+    },
+    {
+      "year": 2024,
+      "title": "2024年浙江各市GDP排行",
+      "url": "https://www.sohu.com/a/854778866_100182943"
+    }
+  ],
+  "unit": "元",
+  "unitShort": "CNY",
+  "valueKind": "currency-cny",
+  "startYear": 1987,
+  "endYear": 2025,
+  "entities": [
+    {
+      "code": "SZ",
+      "iso2": "CN",
+      "name": "深圳",
+      "nameEn": "Shenzhen",
+      "region": "广东"
+    },
+    {
+      "code": "HZ",
+      "iso2": "CN",
+      "name": "杭州",
+      "nameEn": "Hangzhou",
+      "region": "浙江"
+    },
+    {
+      "code": "NB",
+      "iso2": "CN",
+      "name": "宁波",
+      "nameEn": "Ningbo",
+      "region": "浙江"
+    },
+    {
+      "code": "WZ",
+      "iso2": "CN",
+      "name": "温州",
+      "nameEn": "Wenzhou",
+      "region": "浙江"
+    },
+    {
+      "code": "SX",
+      "iso2": "CN",
+      "name": "绍兴",
+      "nameEn": "Shaoxing",
+      "region": "浙江"
+    },
+    {
+      "code": "JX",
+      "iso2": "CN",
+      "name": "嘉兴",
+      "nameEn": "Jiaxing",
+      "region": "浙江"
+    },
+    {
+      "code": "TZZ",
+      "iso2": "CN",
+      "name": "台州",
+      "nameEn": "Taizhou",
+      "region": "浙江"
+    },
+    {
+      "code": "JH",
+      "iso2": "CN",
+      "name": "金华(不含义乌)",
+      "nameEn": "Jinhua (excl. Yiwu)",
+      "region": "浙江"
+    },
+    {
+      "code": "HUZ",
+      "iso2": "CN",
+      "name": "湖州",
+      "nameEn": "Huzhou",
+      "region": "浙江"
+    },
+    {
+      "code": "YW",
+      "iso2": "CN",
+      "name": "义乌",
+      "nameEn": "Yiwu",
+      "region": "浙江"
+    },
+    {
+      "code": "QZ",
+      "iso2": "CN",
+      "name": "衢州",
+      "nameEn": "Quzhou",
+      "region": "浙江"
+    },
+    {
+      "code": "ZS",
+      "iso2": "CN",
+      "name": "舟山",
+      "nameEn": "Zhoushan",
+      "region": "浙江"
+    },
+    {
+      "code": "LS",
+      "iso2": "CN",
+      "name": "丽水",
+      "nameEn": "Lishui",
+      "region": "浙江"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1987,
+      "total": 55110000000,
+      "items": [
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 10000000000,
+          "rank": 1,
+          "share": 0.181455
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 8000000000,
+          "rank": 2,
+          "share": 0.145164
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 6775000000.0,
+          "rank": 3,
+          "share": 0.122936
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 5500000000,
+          "rank": 4,
+          "share": 0.0998
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 5000000000,
+          "rank": 5,
+          "share": 0.090728
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 4500000000,
+          "rank": 6,
+          "share": 0.081655
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 4345000000.0,
+          "rank": 7,
+          "share": 0.078842
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 4000000000,
+          "rank": 8,
+          "share": 0.072582
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 2500000000,
+          "rank": 9,
+          "share": 0.045364
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 1500000000,
+          "rank": 10,
+          "share": 0.027218
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 1200000000,
+          "rank": 11,
+          "share": 0.021775
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 1000000000,
+          "rank": 12,
+          "share": 0.018146
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 790000000.0,
+          "rank": 13,
+          "share": 0.014335
+        }
+      ]
+    },
+    {
+      "year": 1988,
+      "total": 71588852832,
+      "items": [
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 12164403991.15,
+          "rank": 1,
+          "share": 0.16992,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 10745000000.0,
+          "rank": 2,
+          "share": 0.150093,
+          "rankDelta": 1
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 9640569056.7,
+          "rank": 3,
+          "share": 0.134666,
+          "rankDelta": -1
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 6712873444.59,
+          "rank": 4,
+          "share": 0.09377,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 6192811648.15,
+          "rank": 5,
+          "share": 0.086505,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 6045000000.0,
+          "rank": 6,
+          "share": 0.084441,
+          "rankDelta": 1
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 5451361778.5,
+          "rank": 7,
+          "share": 0.076148,
+          "rankDelta": -1
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 5039684199.58,
+          "rank": 8,
+          "share": 0.070398,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 3347164750.41,
+          "rank": 9,
+          "share": 0.046755,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 2080083823.05,
+          "rank": 10,
+          "share": 0.029056,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 1628650569.96,
+          "rank": 11,
+          "share": 0.02275,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 1442249570.31,
+          "rank": 12,
+          "share": 0.020146,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 1099000000.0,
+          "rank": 13,
+          "share": 0.015352,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "total": 89231105156,
+      "items": [
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 14797272445.98,
+          "rank": 1,
+          "share": 0.165831,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 13666000000.0,
+          "rank": 2,
+          "share": 0.153153,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 11617571467.13,
+          "rank": 3,
+          "share": 0.130196,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 8193212706.01,
+          "rank": 4,
+          "share": 0.09182,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 7670183221.89,
+          "rank": 5,
+          "share": 0.085959,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 7342000000.0,
+          "rank": 6,
+          "share": 0.082281,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 6603854497.79,
+          "rank": 7,
+          "share": 0.074008,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 6349604207.87,
+          "rank": 8,
+          "share": 0.071159,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 4481404746.56,
+          "rank": 9,
+          "share": 0.050222,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 2884499140.61,
+          "rank": 10,
+          "share": 0.032326,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 2210418899.18,
+          "rank": 11,
+          "share": 0.024772,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 2080083823.05,
+          "rank": 12,
+          "share": 0.023311,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 1335000000.0,
+          "rank": 13,
+          "share": 0.014961,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "total": 111067000000,
+      "items": [
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 18000000000,
+          "rank": 1,
+          "share": 0.162064,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 17167000000.0,
+          "rank": 2,
+          "share": 0.154564,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 14000000000,
+          "rank": 3,
+          "share": 0.12605,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 10000000000,
+          "rank": 4,
+          "share": 0.090036,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 9500000000,
+          "rank": 5,
+          "share": 0.085534,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 8800000000.0,
+          "rank": 6,
+          "share": 0.079231,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 8000000000,
+          "rank": 7,
+          "share": 0.072029,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 8000000000,
+          "rank": 8,
+          "share": 0.072029,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 6000000000,
+          "rank": 9,
+          "share": 0.054021,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 4000000000,
+          "rank": 10,
+          "share": 0.036014,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 3000000000,
+          "rank": 11,
+          "share": 0.027011,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 3000000000,
+          "rank": 12,
+          "share": 0.027011,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 1600000000.0,
+          "rank": 13,
+          "share": 0.014406,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "total": 143934885180,
+      "items": [
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 24022053962.55,
+          "rank": 1,
+          "share": 0.166895,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 23666000000.0,
+          "rank": 2,
+          "share": 0.164422,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 18746295592.56,
+          "rank": 3,
+          "share": 0.130242,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 13206012888.35,
+          "rank": 4,
+          "share": 0.09175,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 12330835188.59,
+          "rank": 5,
+          "share": 0.08567,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 10746959159.14,
+          "rank": 6,
+          "share": 0.074665,
+          "rankDelta": 2
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 10556063286.18,
+          "rank": 7,
+          "share": 0.073339,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 8667000000.0,
+          "rank": 8,
+          "share": 0.060215,
+          "rankDelta": -2
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 7633557819.24,
+          "rank": 9,
+          "share": 0.053035,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 5063335016.63,
+          "rank": 10,
+          "share": 0.035178,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 3816778909.62,
+          "rank": 11,
+          "share": 0.026517,
+          "rankDelta": 1
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 3553993357.63,
+          "rank": 12,
+          "share": 0.024692,
+          "rankDelta": -1
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 1926000000.0,
+          "rank": 13,
+          "share": 0.013381,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "total": 191015992606,
+      "items": [
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 32058837587.76,
+          "rank": 1,
+          "share": 0.167833,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 31732000000.0,
+          "rank": 2,
+          "share": 0.166122,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 25101685603.11,
+          "rank": 3,
+          "share": 0.131411,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 17439877640.72,
+          "rank": 4,
+          "share": 0.091301,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 16005210152.44,
+          "rank": 5,
+          "share": 0.08379,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 14437141396.04,
+          "rank": 6,
+          "share": 0.075581,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 13928809012.74,
+          "rank": 7,
+          "share": 0.07292,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 12375000000.0,
+          "rank": 8,
+          "share": 0.064785,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 9711867496.6,
+          "rank": 9,
+          "share": 0.050843,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 6409340372.66,
+          "rank": 10,
+          "share": 0.033554,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 4855933748.3,
+          "rank": 11,
+          "share": 0.025422,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 4210289595.35,
+          "rank": 12,
+          "share": 0.022042,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 2750000000.0,
+          "rank": 13,
+          "share": 0.014397,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "total": 257034253051,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 44929000000.0,
+          "rank": 1,
+          "share": 0.174798,
+          "rankDelta": 1
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 42784395917.21,
+          "rank": 2,
+          "share": 0.166454,
+          "rankDelta": -1
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 33611687013.38,
+          "rank": 3,
+          "share": 0.130767,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 23031124889.45,
+          "rank": 4,
+          "share": 0.089603,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 20774485110.36,
+          "rank": 5,
+          "share": 0.080824,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 19394421119.74,
+          "rank": 6,
+          "share": 0.075455,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 18405000000.0,
+          "rank": 7,
+          "share": 0.071605,
+          "rankDelta": 1
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 18379173679.95,
+          "rank": 8,
+          "share": 0.071505,
+          "rankDelta": -1
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 12356017011.35,
+          "rank": 9,
+          "share": 0.048071,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 8113159385.6,
+          "rank": 10,
+          "share": 0.031565,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 6178008505.67,
+          "rank": 11,
+          "share": 0.024036,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 4987780418.52,
+          "rank": 12,
+          "share": 0.019405,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 4090000000.0,
+          "rank": 13,
+          "share": 0.015912,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "total": 345487090840,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 61519000000.0,
+          "rank": 1,
+          "share": 0.178065,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 57098281526.57,
+          "rank": 2,
+          "share": 0.165269,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 45006758579.81,
+          "rank": 3,
+          "share": 0.13027,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 30414933212.31,
+          "rank": 4,
+          "share": 0.088035,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 28161000000.0,
+          "rank": 5,
+          "share": 0.081511,
+          "rankDelta": 2
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 26964921265.65,
+          "rank": 6,
+          "share": 0.078049,
+          "rankDelta": -1
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 26053881461.14,
+          "rank": 7,
+          "share": 0.075412,
+          "rankDelta": -1
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 24251465064.17,
+          "rank": 8,
+          "share": 0.070195,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 15720061711.93,
+          "rank": 9,
+          "share": 0.045501,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 10269911003.16,
+          "rank": 10,
+          "share": 0.029726,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 7860030855.97,
+          "rank": 11,
+          "share": 0.022751,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 6258000000.0,
+          "rank": 12,
+          "share": 0.018114,
+          "rankDelta": 1
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 5908846158.91,
+          "rank": 13,
+          "share": 0.017103,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "total": 458623000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 84248000000.0,
+          "rank": 1,
+          "share": 0.183698,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 76201000000.0,
+          "rank": 2,
+          "share": 0.166152,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 60265000000.0,
+          "rank": 3,
+          "share": 0.131404,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 40166000000.0,
+          "rank": 4,
+          "share": 0.08758,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 37426000000.0,
+          "rank": 5,
+          "share": 0.081605,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 35000000000,
+          "rank": 6,
+          "share": 0.076315,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 35000000000,
+          "rank": 7,
+          "share": 0.076315,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 32000000000,
+          "rank": 8,
+          "share": 0.069774,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 20000000000,
+          "rank": 9,
+          "share": 0.043609,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 13000000000,
+          "rank": 10,
+          "share": 0.028346,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 10000000000,
+          "rank": 11,
+          "share": 0.021804,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 8317000000.0,
+          "rank": 12,
+          "share": 0.018135,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 7000000000,
+          "rank": 13,
+          "share": 0.015263,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "total": 519810179237,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 104844000000.0,
+          "rank": 1,
+          "share": 0.201697,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 85811274801.56,
+          "rank": 2,
+          "share": 0.165082,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 68514201472.99,
+          "rank": 3,
+          "share": 0.131806,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 46100418139.21,
+          "rank": 4,
+          "share": 0.088687,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 39612942797.09,
+          "rank": 5,
+          "share": 0.076207,
+          "rankDelta": 1
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 38983846251.1,
+          "rank": 6,
+          "share": 0.074996,
+          "rankDelta": 1
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 36286930484.26,
+          "rank": 7,
+          "share": 0.069808,
+          "rankDelta": 1
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 34195000000.0,
+          "rank": 8,
+          "share": 0.065784,
+          "rankDelta": -3
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 22739489776.2,
+          "rank": 9,
+          "share": 0.043746,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 14169700831.63,
+          "rank": 10,
+          "share": 0.027259,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 10985605433.06,
+          "rank": 11,
+          "share": 0.021134,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 9770000000.0,
+          "rank": 12,
+          "share": 0.018795,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 7796769250.22,
+          "rank": 13,
+          "share": 0.014999,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "total": 594750405760,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 129742000000.0,
+          "rank": 1,
+          "share": 0.218145,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 96633572828.04,
+          "rank": 2,
+          "share": 0.162478,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 77892571201.89,
+          "rank": 3,
+          "share": 0.130967,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 52911630548.48,
+          "rank": 4,
+          "share": 0.088964,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 44833863915.58,
+          "rank": 5,
+          "share": 0.075383,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 43421150529.41,
+          "rank": 6,
+          "share": 0.073007,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 41148166374.04,
+          "rank": 7,
+          "share": 0.069186,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 35868000000.0,
+          "rank": 8,
+          "share": 0.060308,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 25854219764.1,
+          "rank": 9,
+          "share": 0.043471,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 15444647819.83,
+          "rank": 10,
+          "share": 0.025968,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 12068352673.09,
+          "rank": 11,
+          "share": 0.020291,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 10248000000.0,
+          "rank": 12,
+          "share": 0.017231,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 8684230105.88,
+          "rank": 13,
+          "share": 0.014601,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "total": 675425091855,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 153473000000.0,
+          "rank": 1,
+          "share": 0.227224,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 108820751341.9,
+          "rank": 2,
+          "share": 0.161114,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 88554672140.97,
+          "rank": 3,
+          "share": 0.13111,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 60729181215.76,
+          "rank": 4,
+          "share": 0.089913,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 50742893904.57,
+          "rank": 5,
+          "share": 0.075127,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 48363527322.42,
+          "rank": 6,
+          "share": 0.071605,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 46660645399.04,
+          "rank": 7,
+          "share": 0.069083,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 38049000000.0,
+          "rank": 8,
+          "share": 0.056333,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 29395588299.87,
+          "rank": 9,
+          "share": 0.043522,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 16834310696.69,
+          "rank": 10,
+          "share": 0.024924,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 13257816069.36,
+          "rank": 11,
+          "share": 0.019629,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 10871000000.0,
+          "rank": 12,
+          "share": 0.016095,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 9672705464.48,
+          "rank": 13,
+          "share": 0.014321,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "total": 766218978558,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 180402000000.0,
+          "rank": 1,
+          "share": 0.235444,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 122544945571.75,
+          "rank": 2,
+          "share": 0.159935,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 100676224150.68,
+          "rank": 3,
+          "share": 0.131394,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 69701753903.76,
+          "rank": 4,
+          "share": 0.090968,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 57430724388.58,
+          "rank": 5,
+          "share": 0.074953,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 53868466094.23,
+          "rank": 6,
+          "share": 0.070304,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 52911612373.3,
+          "rank": 7,
+          "share": 0.069055,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 40113000000.0,
+          "rank": 8,
+          "share": 0.052352,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 33422033980.52,
+          "rank": 9,
+          "share": 0.043619,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 18349011252.21,
+          "rank": 10,
+          "share": 0.023947,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 14564513624.21,
+          "rank": 11,
+          "share": 0.019008,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 11461000000.0,
+          "rank": 12,
+          "share": 0.014958,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 10773693218.85,
+          "rank": 13,
+          "share": 0.014061,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "total": 877202000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 218745000000.0,
+          "rank": 1,
+          "share": 0.249367,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 138000000000,
+          "rank": 2,
+          "share": 0.157318,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 114457000000.0,
+          "rank": 3,
+          "share": 0.13048,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 80000000000,
+          "rank": 4,
+          "share": 0.091199,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 65000000000,
+          "rank": 5,
+          "share": 0.074099,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 60000000000,
+          "rank": 6,
+          "share": 0.068399,
+          "rankDelta": 1
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 60000000000,
+          "rank": 7,
+          "share": 0.068399,
+          "rankDelta": -1
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 41902000000.0,
+          "rank": 8,
+          "share": 0.047768,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 38000000000,
+          "rank": 9,
+          "share": 0.04332,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 20000000000,
+          "rank": 10,
+          "share": 0.0228,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 16000000000,
+          "rank": 11,
+          "share": 0.01824,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 13098000000.0,
+          "rank": 12,
+          "share": 0.014932,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 12000000000,
+          "rank": 13,
+          "share": 0.01368,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "total": 1009195813191,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 248249000000.0,
+          "rank": 1,
+          "share": 0.245987,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 160578024055.92,
+          "rank": 2,
+          "share": 0.159115,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 133405787757.96,
+          "rank": 3,
+          "share": 0.13219,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 91895868399.76,
+          "rank": 4,
+          "share": 0.091059,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 75780295152.15,
+          "rank": 5,
+          "share": 0.07509,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 68921901299.82,
+          "rank": 6,
+          "share": 0.068294,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 68921901299.82,
+          "rank": 7,
+          "share": 0.068294,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 48225000000.0,
+          "rank": 8,
+          "share": 0.047786,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 43535058258.92,
+          "rank": 9,
+          "share": 0.043138,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 22368538294.4,
+          "rank": 10,
+          "share": 0.022165,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 18143465242.13,
+          "rank": 11,
+          "share": 0.017978,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 14955000000.0,
+          "rank": 12,
+          "share": 0.014819,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 14215973430.51,
+          "rank": 13,
+          "share": 0.014086,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "total": 1176422890540,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 296952000000.0,
+          "rank": 1,
+          "share": 0.252419,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 186850013113.79,
+          "rank": 2,
+          "share": 0.158829,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 155491618750.47,
+          "rank": 3,
+          "share": 0.132173,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 105560632861.83,
+          "rank": 4,
+          "share": 0.08973,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 88348509743.8,
+          "rank": 5,
+          "share": 0.075099,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 79170474646.37,
+          "rank": 6,
+          "share": 0.067298,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 79170474646.37,
+          "rank": 7,
+          "share": 0.067298,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 55193000000.0,
+          "rank": 8,
+          "share": 0.046916,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 49876349937.03,
+          "rank": 9,
+          "share": 0.042397,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 25017575271.41,
+          "rank": 10,
+          "share": 0.021266,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 20574083187.02,
+          "rank": 11,
+          "share": 0.017489,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 17377000000.0,
+          "rank": 12,
+          "share": 0.014771,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 16841158381.41,
+          "rank": 13,
+          "share": 0.014316,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "total": 1375133744111,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 358572000000.0,
+          "rank": 1,
+          "share": 0.260754,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 217420332613.3,
+          "rank": 2,
+          "share": 0.158108,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 181233842309.04,
+          "rank": 3,
+          "share": 0.131794,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 121257325320.83,
+          "rank": 4,
+          "share": 0.088179,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 103001171455.96,
+          "rank": 5,
+          "share": 0.074903,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 90942993990.62,
+          "rank": 6,
+          "share": 0.066134,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 90942993990.62,
+          "rank": 7,
+          "share": 0.066134,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 62299000000.0,
+          "rank": 8,
+          "share": 0.045304,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 57141310532.91,
+          "rank": 9,
+          "share": 0.041553,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 27980329524.58,
+          "rank": 10,
+          "share": 0.020347,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 23330322699.52,
+          "rank": 11,
+          "share": 0.016966,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 21061000000.0,
+          "rank": 12,
+          "share": 0.015316,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 19951121674.09,
+          "rank": 13,
+          "share": 0.014508,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "total": 1603357853733,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 428214000000.0,
+          "rank": 1,
+          "share": 0.267073,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 252992227540.76,
+          "rank": 2,
+          "share": 0.157789,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 211237788004.58,
+          "rank": 3,
+          "share": 0.131747,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 139288090127.38,
+          "rank": 4,
+          "share": 0.086873,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 120083987291.54,
+          "rank": 5,
+          "share": 0.074895,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 104466067595.53,
+          "rank": 6,
+          "share": 0.065155,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 104466067595.53,
+          "rank": 7,
+          "share": 0.065155,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 69724000000.0,
+          "rank": 8,
+          "share": 0.043486,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 65464481132.66,
+          "rank": 9,
+          "share": 0.04083,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 31293953623.03,
+          "rank": 10,
+          "share": 0.019518,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 26455806186.65,
+          "rank": 11,
+          "share": 0.0165,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 26036000000.0,
+          "rank": 12,
+          "share": 0.016238,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 23635384635.64,
+          "rank": 13,
+          "share": 0.014741,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "total": 1853684000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 495091000000.0,
+          "rank": 1,
+          "share": 0.267085,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 294384000000.0,
+          "rank": 2,
+          "share": 0.15881,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 246209000000.0,
+          "rank": 3,
+          "share": 0.132821,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 160000000000,
+          "rank": 4,
+          "share": 0.086315,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 140000000000,
+          "rank": 5,
+          "share": 0.075525,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 120000000000,
+          "rank": 6,
+          "share": 0.064736,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 120000000000,
+          "rank": 7,
+          "share": 0.064736,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 79518000000.0,
+          "rank": 8,
+          "share": 0.042897,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 75000000000,
+          "rank": 9,
+          "share": 0.04046,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 35000000000,
+          "rank": 10,
+          "share": 0.018881,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 30482000000.0,
+          "rank": 11,
+          "share": 0.016444,
+          "rankDelta": 1
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 30000000000,
+          "rank": 12,
+          "share": 0.016184,
+          "rankDelta": -1
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 28000000000,
+          "rank": 13,
+          "share": 0.015105,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "total": 2142423439735,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 581356000000.0,
+          "rank": 1,
+          "share": 0.271354,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 339050031645.15,
+          "rank": 2,
+          "share": 0.158255,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 286627506197.78,
+          "rank": 3,
+          "share": 0.133787,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 181434652421.28,
+          "rank": 4,
+          "share": 0.084687,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 160817769699.58,
+          "rank": 5,
+          "share": 0.075063,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 137843802599.64,
+          "rank": 6,
+          "share": 0.06434,
+          "rankDelta": 1
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 136675466230.55,
+          "rank": 7,
+          "share": 0.063795,
+          "rankDelta": -1
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 89630000000.0,
+          "rank": 8,
+          "share": 0.041836,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 86152376624.78,
+          "rank": 9,
+          "share": 0.040213,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 40204442424.9,
+          "rank": 10,
+          "share": 0.018766,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 35560000000.0,
+          "rank": 11,
+          "share": 0.016598,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 34460950649.91,
+          "rank": 12,
+          "share": 0.016085,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 32610441241.83,
+          "rank": 13,
+          "share": 0.015221,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "total": 2473993582416,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 680157000000.0,
+          "rank": 1,
+          "share": 0.274923,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 390493110897.94,
+          "rank": 2,
+          "share": 0.157839,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 333681251737.99,
+          "rank": 3,
+          "share": 0.134876,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 205740831870.2,
+          "rank": 4,
+          "share": 0.083161,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 184731107508.21,
+          "rank": 5,
+          "share": 0.074669,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 158340949292.75,
+          "rank": 6,
+          "share": 0.064002,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 155668192244.48,
+          "rank": 7,
+          "share": 0.062922,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 99804000000.0,
+          "rank": 8,
+          "share": 0.040341,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 98963093307.97,
+          "rank": 9,
+          "share": 0.040001,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 46182776877.05,
+          "rank": 10,
+          "share": 0.018667,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 42666000000.0,
+          "rank": 11,
+          "share": 0.017246,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 39585237323.19,
+          "rank": 12,
+          "share": 0.016001,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 37980031356.67,
+          "rank": 13,
+          "share": 0.015352,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "total": 2840143813573,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 778679000000.0,
+          "rank": 1,
+          "share": 0.274169,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 449741499562.34,
+          "rank": 2,
+          "share": 0.158352,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 388459500061.39,
+          "rank": 3,
+          "share": 0.136775,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 233303226995.22,
+          "rank": 4,
+          "share": 0.082145,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 212200319311.46,
+          "rank": 5,
+          "share": 0.074715,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 181885987981.25,
+          "rank": 6,
+          "share": 0.064041,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 177300189602.34,
+          "rank": 7,
+          "share": 0.062426,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 113678742488.28,
+          "rank": 8,
+          "share": 0.040026,
+          "rankDelta": 1
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 111907000000.0,
+          "rank": 9,
+          "share": 0.039402,
+          "rankDelta": -1
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 53050079827.86,
+          "rank": 10,
+          "share": 0.018679,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 50233000000.0,
+          "rank": 11,
+          "share": 0.017687,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 45471496995.31,
+          "rank": 12,
+          "share": 0.01601,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 44233770747.13,
+          "rank": 13,
+          "share": 0.015574,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "total": 3198211778443,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 829028000000.0,
+          "rank": 1,
+          "share": 0.259216,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 517979474627.52,
+          "rank": 2,
+          "share": 0.161959,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 452230331797.11,
+          "rank": 3,
+          "share": 0.141401,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 264558061866.52,
+          "rank": 4,
+          "share": 0.082721,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 243754157722.91,
+          "rank": 5,
+          "share": 0.076216,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 208932135191.07,
+          "rank": 6,
+          "share": 0.065328,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 201938217305.54,
+          "rank": 7,
+          "share": 0.063141,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 131175000000.0,
+          "rank": 8,
+          "share": 0.041015,
+          "rankDelta": 1
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 130582584494.42,
+          "rank": 9,
+          "share": 0.04083,
+          "rankDelta": -1
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 60938539430.73,
+          "rank": 10,
+          "share": 0.019054,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 53345000000.0,
+          "rank": 11,
+          "share": 0.01668,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 52233033797.77,
+          "rank": 12,
+          "share": 0.016332,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 51517242209.07,
+          "rank": 13,
+          "share": 0.016108,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 3681192000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 958151000000.0,
+          "rank": 1,
+          "share": 0.260283,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 596571000000.0,
+          "rank": 2,
+          "share": 0.162059,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 526470000000.0,
+          "rank": 3,
+          "share": 0.143016,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 300000000000,
+          "rank": 4,
+          "share": 0.081495,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 280000000000,
+          "rank": 5,
+          "share": 0.076062,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 240000000000,
+          "rank": 6,
+          "share": 0.065196,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 230000000000,
+          "rank": 7,
+          "share": 0.06248,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 150000000000,
+          "rank": 8,
+          "share": 0.040748,
+          "rankDelta": 1
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 149052000000.0,
+          "rank": 9,
+          "share": 0.04049,
+          "rankDelta": -1
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 70000000000,
+          "rank": 10,
+          "share": 0.019016,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 60948000000.0,
+          "rank": 11,
+          "share": 0.016557,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 60000000000,
+          "rank": 12,
+          "share": 0.016299,
+          "rankDelta": 1
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 60000000000,
+          "rank": 13,
+          "share": 0.016299,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "total": 4139998553933,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1150553000000.0,
+          "rank": 1,
+          "share": 0.277911,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 662207138404.34,
+          "rank": 2,
+          "share": 0.159953,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 576588327011.01,
+          "rank": 3,
+          "share": 0.139273,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 326774809473.88,
+          "rank": 4,
+          "share": 0.078931,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 307871103142.28,
+          "rank": 5,
+          "share": 0.074365,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 260273225087.45,
+          "rank": 6,
+          "share": 0.062868,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 252942969991.97,
+          "rank": 7,
+          "share": 0.061097,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 163387404736.94,
+          "rank": 8,
+          "share": 0.039466,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 158921000000.0,
+          "rank": 9,
+          "share": 0.038387,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 76622614895.62,
+          "rank": 10,
+          "share": 0.018508,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 70949000000.0,
+          "rank": 11,
+          "share": 0.017137,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 66453980594.9,
+          "rank": 12,
+          "share": 0.016052,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 66453980594.9,
+          "rank": 13,
+          "share": 0.016052,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "total": 4579244535488,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1297147000000.0,
+          "rank": 1,
+          "share": 0.283267,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 735064718455.42,
+          "rank": 2,
+          "share": 0.160521,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 631477764821.09,
+          "rank": 3,
+          "share": 0.1379,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 355939253688.98,
+          "rank": 4,
+          "share": 0.077729,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 338516486250.16,
+          "rank": 5,
+          "share": 0.073924,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 282258965405.92,
+          "rank": 6,
+          "share": 0.061639,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 278174548123.29,
+          "rank": 7,
+          "share": 0.060747,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 177969626844.49,
+          "rank": 8,
+          "share": 0.038864,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 173950000000.0,
+          "rank": 9,
+          "share": 0.037987,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 83871787334.89,
+          "rank": 10,
+          "share": 0.018316,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 77670000000.0,
+          "rank": 11,
+          "share": 0.016961,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 73602192281.78,
+          "rank": 12,
+          "share": 0.016073,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 73602192281.78,
+          "rank": 13,
+          "share": 0.016073,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "total": 5060860302801,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1457267000000.0,
+          "rank": 1,
+          "share": 0.287948,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 815938260073.59,
+          "rank": 2,
+          "share": 0.161225,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 691592508524.41,
+          "rank": 3,
+          "share": 0.136655,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 387706606028.3,
+          "rank": 4,
+          "share": 0.076609,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 372212300191.74,
+          "rank": 5,
+          "share": 0.073547,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 306101880150.19,
+          "rank": 6,
+          "share": 0.060484,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 305923027732.51,
+          "rank": 7,
+          "share": 0.060449,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 193853303014.15,
+          "rank": 8,
+          "share": 0.038304,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 187805000000.0,
+          "rank": 9,
+          "share": 0.037109,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 91806795165.27,
+          "rank": 10,
+          "share": 0.018141,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 87615000000.0,
+          "rank": 11,
+          "share": 0.017312,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 81519310960.59,
+          "rank": 12,
+          "share": 0.016108,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 81519310960.59,
+          "rank": 13,
+          "share": 0.016108,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "total": 5557010572442,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1600198000000.0,
+          "rank": 1,
+          "share": 0.28796,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 905709698121.35,
+          "rank": 2,
+          "share": 0.162985,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 757429991193.11,
+          "rank": 3,
+          "share": 0.136302,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 422309174388.88,
+          "rank": 4,
+          "share": 0.075996,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 409262183796.99,
+          "rank": 5,
+          "share": 0.073648,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 336439474885.2,
+          "rank": 6,
+          "share": 0.060543,
+          "rankDelta": 1
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 331958848133.42,
+          "rank": 7,
+          "share": 0.059737,
+          "rankDelta": -1
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 211154587194.44,
+          "rank": 8,
+          "share": 0.037998,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 206322000000.0,
+          "rank": 9,
+          "share": 0.037128,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 100492524439.28,
+          "rank": 10,
+          "share": 0.018084,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 95158000000.0,
+          "rank": 11,
+          "share": 0.017124,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 90288045144.74,
+          "rank": 12,
+          "share": 0.016248,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 90288045144.74,
+          "rank": 13,
+          "share": 0.016248,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "total": 6095192000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1750299000000.0,
+          "rank": 1,
+          "share": 0.287161,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 1005358000000.0,
+          "rank": 2,
+          "share": 0.164943,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 829535000000.0,
+          "rank": 3,
+          "share": 0.136097,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 460000000000,
+          "rank": 4,
+          "share": 0.075469,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 450000000000,
+          "rank": 5,
+          "share": 0.073829,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 370000000000,
+          "rank": 6,
+          "share": 0.060704,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 360000000000,
+          "rank": 7,
+          "share": 0.059063,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 230000000000,
+          "rank": 8,
+          "share": 0.037735,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 228666000000.0,
+          "rank": 9,
+          "share": 0.037516,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 110000000000,
+          "rank": 10,
+          "share": 0.018047,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 101334000000.0,
+          "rank": 11,
+          "share": 0.016625,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 100000000000,
+          "rank": 12,
+          "share": 0.016406,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 100000000000,
+          "rank": 13,
+          "share": 0.016406,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "total": 6654021793927,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1949260000000.0,
+          "rank": 1,
+          "share": 0.292945,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 1104724865716.15,
+          "rank": 2,
+          "share": 0.166024,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 899110415570.3,
+          "rank": 3,
+          "share": 0.135123,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 498435528073.01,
+          "rank": 4,
+          "share": 0.074907,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 476666615770.46,
+          "rank": 5,
+          "share": 0.071636,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 400674495735.43,
+          "rank": 6,
+          "share": 0.060215,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 388408454478.28,
+          "rank": 7,
+          "share": 0.058372,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 245719375930.47,
+          "rank": 8,
+          "share": 0.036928,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 241366000000.0,
+          "rank": 9,
+          "share": 0.036274,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 119132413118.46,
+          "rank": 10,
+          "share": 0.017904,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 112884000000.0,
+          "rank": 11,
+          "share": 0.016965,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 109019489529.99,
+          "rank": 12,
+          "share": 0.016384,
+          "rankDelta": 1
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 108620140003.98,
+          "rank": 13,
+          "share": 0.016324,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "total": 7344028896360,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2249006000000.0,
+          "rank": 1,
+          "share": 0.306236,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 1213912883700.7,
+          "rank": 2,
+          "share": 0.165292,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 974521315420.07,
+          "rank": 3,
+          "share": 0.132696,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 540082555750.91,
+          "rank": 4,
+          "share": 0.07354,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 504913472422.37,
+          "rank": 5,
+          "share": 0.068752,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 433892031169.84,
+          "rank": 6,
+          "share": 0.059081,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 419058687528.36,
+          "rank": 7,
+          "share": 0.057061,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 262513094381.13,
+          "rank": 8,
+          "share": 0.035745,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 259575000000.0,
+          "rank": 9,
+          "share": 0.035345,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 129023016867.52,
+          "rank": 10,
+          "share": 0.017568,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 120695000000.0,
+          "rank": 11,
+          "share": 0.016434,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 118852490973.79,
+          "rank": 12,
+          "share": 0.016184,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 117983348144.84,
+          "rank": 13,
+          "share": 0.016065,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "total": 7940507956938,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2422198000000.0,
+          "rank": 1,
+          "share": 0.305043,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 1333892750082.42,
+          "rank": 2,
+          "share": 0.167986,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 1056257137901.9,
+          "rank": 3,
+          "share": 0.133021,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 585209421475.5,
+          "rank": 4,
+          "share": 0.073699,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 534834213681.08,
+          "rank": 5,
+          "share": 0.067355,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 469863434574.58,
+          "rank": 6,
+          "share": 0.059173,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 452127603218.29,
+          "rank": 7,
+          "share": 0.056939,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 280454581412.65,
+          "rank": 8,
+          "share": 0.035319,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 272210000000.0,
+          "rank": 9,
+          "share": 0.034281,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 139734757702.28,
+          "rank": 10,
+          "share": 0.017598,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 136000000000,
+          "rank": 11,
+          "share": 0.017127,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 129572378953.3,
+          "rank": 12,
+          "share": 0.016318,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 128153677936.3,
+          "rank": 13,
+          "share": 0.016139,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "total": 8670164409445,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2692709000000.0,
+          "rank": 1,
+          "share": 0.310572,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 1465731101970.19,
+          "rank": 2,
+          "share": 0.169055,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 1144848371928.93,
+          "rank": 3,
+          "share": 0.132045,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 634106884840.09,
+          "rank": 4,
+          "share": 0.073137,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 566528032519.15,
+          "rank": 5,
+          "share": 0.065342,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 508817012736.99,
+          "rank": 6,
+          "share": 0.058686,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 487806065536.08,
+          "rank": 7,
+          "share": 0.056263,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 299622281398.08,
+          "rank": 8,
+          "share": 0.034558,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 296200000000.0,
+          "rank": 9,
+          "share": 0.034163,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 151335808014.51,
+          "rank": 10,
+          "share": 0.017455,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 142000000000,
+          "rank": 11,
+          "share": 0.016378,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 141259146106.75,
+          "rank": 12,
+          "share": 0.016293,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 139200704394.66,
+          "rank": 13,
+          "share": 0.016055,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "total": 9242584000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2767024000000.0,
+          "rank": 1,
+          "share": 0.299378,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 1610600000000,
+          "rank": 2,
+          "share": 0.174259,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 1240870000000.0,
+          "rank": 3,
+          "share": 0.134256,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 687090000000.0,
+          "rank": 4,
+          "share": 0.07434,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 600100000000,
+          "rank": 5,
+          "share": 0.064928,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 551000000000,
+          "rank": 6,
+          "share": 0.059615,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 526300000000,
+          "rank": 7,
+          "share": 0.056943,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 321840000000.0,
+          "rank": 8,
+          "share": 0.034821,
+          "rankDelta": 1
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 320100000000,
+          "rank": 9,
+          "share": 0.034633,
+          "rankDelta": -1
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 163900000000,
+          "rank": 10,
+          "share": 0.017733,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 154000000000,
+          "rank": 11,
+          "share": 0.016662,
+          "rankDelta": 1
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 151200000000,
+          "rank": 12,
+          "share": 0.016359,
+          "rankDelta": 1
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 148560000000.0,
+          "rank": 13,
+          "share": 0.016073,
+          "rankDelta": -2
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "total": 10087145609808,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3066485000000.0,
+          "rank": 1,
+          "share": 0.303999,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 1732852335285.72,
+          "rank": 2,
+          "share": 0.171788,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 1363214288332.91,
+          "rank": 3,
+          "share": 0.135144,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 744201342111.42,
+          "rank": 4,
+          "share": 0.073777,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 654659303416.6,
+          "rank": 5,
+          "share": 0.0649,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 598531786335.65,
+          "rank": 6,
+          "share": 0.059336,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 557057486573.63,
+          "rank": 7,
+          "share": 0.055224,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 345214666248.7,
+          "rank": 8,
+          "share": 0.034223,
+          "rankDelta": 1
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 335470000000.0,
+          "rank": 9,
+          "share": 0.033257,
+          "rankDelta": -1
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 178725246528.88,
+          "rank": 10,
+          "share": 0.017718,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 175000000000,
+          "rank": 11,
+          "share": 0.017349,
+          "rankDelta": 2
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 168718522555.45,
+          "rank": 12,
+          "share": 0.016726,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 167015632418.58,
+          "rank": 13,
+          "share": 0.016557,
+          "rankDelta": -2
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "total": 10851327926394,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3238768000000.0,
+          "rank": 1,
+          "share": 0.298467,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 1864384214519.53,
+          "rank": 2,
+          "share": 0.171812,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 1497621181844.18,
+          "rank": 3,
+          "share": 0.138013,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 806059813998.81,
+          "rank": 4,
+          "share": 0.074282,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 714178976087.16,
+          "rank": 5,
+          "share": 0.065815,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 650163882493.91,
+          "rank": 6,
+          "share": 0.059916,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 589612470734.81,
+          "rank": 7,
+          "share": 0.054336,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 372299799416.43,
+          "rank": 8,
+          "share": 0.034309,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 353950000000.0,
+          "rank": 9,
+          "share": 0.032618,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 200000000000,
+          "rank": 10,
+          "share": 0.018431,
+          "rankDelta": 1
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 194891481066.56,
+          "rank": 11,
+          "share": 0.01796,
+          "rankDelta": -1
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 188266797971.52,
+          "rank": 12,
+          "share": 0.01735,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 181131308260.9,
+          "rank": 13,
+          "share": 0.016692,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "total": 11715990000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3460640000000.0,
+          "rank": 1,
+          "share": 0.295378,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 2005900000000,
+          "rank": 2,
+          "share": 0.17121,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 1645280000000.0,
+          "rank": 3,
+          "share": 0.14043,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 873060000000.0,
+          "rank": 4,
+          "share": 0.074519,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 779110000000.0,
+          "rank": 5,
+          "share": 0.0665,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 706250000000.0,
+          "rank": 6,
+          "share": 0.060281,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 624070000000.0,
+          "rank": 7,
+          "share": 0.053267,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 401510000000.0,
+          "rank": 8,
+          "share": 0.03427,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 369568000000.0,
+          "rank": 9,
+          "share": 0.031544,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 231562000000.0,
+          "rank": 10,
+          "share": 0.019765,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 212520000000.0,
+          "rank": 11,
+          "share": 0.018139,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 210080000000.0,
+          "rank": 12,
+          "share": 0.017931,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 196440000000.0,
+          "rank": 13,
+          "share": 0.016767,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "total": 12693243000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3680187000000.0,
+          "rank": 1,
+          "share": 0.289933,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 2186000000000,
+          "rank": 2,
+          "share": 0.172218,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 1814770000000.0,
+          "rank": 3,
+          "share": 0.142971,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 971880000000.0,
+          "rank": 4,
+          "share": 0.076567,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 836900000000,
+          "rank": 5,
+          "share": 0.065933,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 756953000000.0,
+          "rank": 6,
+          "share": 0.059634,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 665640000000.0,
+          "rank": 7,
+          "share": 0.05244,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 442199000000.0,
+          "rank": 8,
+          "share": 0.034837,
+          "rankDelta": 1
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 421340000000.0,
+          "rank": 9,
+          "share": 0.033194,
+          "rankDelta": -1
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 250351000000.0,
+          "rank": 10,
+          "share": 0.019723,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 226283000000.0,
+          "rank": 11,
+          "share": 0.017827,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 222620000000.0,
+          "rank": 12,
+          "share": 0.017538,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 218120000000.0,
+          "rank": 13,
+          "share": 0.017184,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "total": 13630000000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3890000000000.0,
+          "rank": 1,
+          "share": 0.2854,
+          "rankDelta": 0
+        },
+        {
+          "code": "HZ",
+          "iso2": "CN",
+          "name": "杭州",
+          "nameEn": "Hangzhou",
+          "region": "浙江",
+          "value": 2420000000000,
+          "rank": 2,
+          "share": 0.17755,
+          "rankDelta": 0
+        },
+        {
+          "code": "NB",
+          "iso2": "CN",
+          "name": "宁波",
+          "nameEn": "Ningbo",
+          "region": "浙江",
+          "value": 1980000000000,
+          "rank": 3,
+          "share": 0.145268,
+          "rankDelta": 0
+        },
+        {
+          "code": "WZ",
+          "iso2": "CN",
+          "name": "温州",
+          "nameEn": "Wenzhou",
+          "region": "浙江",
+          "value": 1060000000000,
+          "rank": 4,
+          "share": 0.07777,
+          "rankDelta": 0
+        },
+        {
+          "code": "SX",
+          "iso2": "CN",
+          "name": "绍兴",
+          "nameEn": "Shaoxing",
+          "region": "浙江",
+          "value": 890000000000,
+          "rank": 5,
+          "share": 0.065297,
+          "rankDelta": 0
+        },
+        {
+          "code": "JX",
+          "iso2": "CN",
+          "name": "嘉兴",
+          "nameEn": "Jiaxing",
+          "region": "浙江",
+          "value": 800000000000,
+          "rank": 6,
+          "share": 0.058694,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZZ",
+          "iso2": "CN",
+          "name": "台州",
+          "nameEn": "Taizhou",
+          "region": "浙江",
+          "value": 710000000000,
+          "rank": 7,
+          "share": 0.052091,
+          "rankDelta": 0
+        },
+        {
+          "code": "JH",
+          "iso2": "CN",
+          "name": "金华(不含义乌)",
+          "nameEn": "Jinhua (excl. Yiwu)",
+          "region": "浙江",
+          "value": 460670000000.0,
+          "rank": 8,
+          "share": 0.033798,
+          "rankDelta": 0
+        },
+        {
+          "code": "HUZ",
+          "iso2": "CN",
+          "name": "湖州",
+          "nameEn": "Huzhou",
+          "region": "浙江",
+          "value": 445000000000,
+          "rank": 9,
+          "share": 0.032649,
+          "rankDelta": 0
+        },
+        {
+          "code": "YW",
+          "iso2": "CN",
+          "name": "义乌",
+          "nameEn": "Yiwu",
+          "region": "浙江",
+          "value": 269330000000.0,
+          "rank": 10,
+          "share": 0.01976,
+          "rankDelta": 0
+        },
+        {
+          "code": "QZ",
+          "iso2": "CN",
+          "name": "衢州",
+          "nameEn": "Quzhou",
+          "region": "浙江",
+          "value": 240000000000,
+          "rank": 11,
+          "share": 0.017608,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZS",
+          "iso2": "CN",
+          "name": "舟山",
+          "nameEn": "Zhoushan",
+          "region": "浙江",
+          "value": 235000000000,
+          "rank": 12,
+          "share": 0.017241,
+          "rankDelta": 0
+        },
+        {
+          "code": "LS",
+          "iso2": "CN",
+          "name": "丽水",
+          "nameEn": "Lishui",
+          "region": "浙江",
+          "value": 230000000000,
+          "rank": 13,
+          "share": 0.016875,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "sz-overtake-all",
+      "year": 1993,
+      "entityCode": "SZ",
+      "kind": "milestone",
+      "title": "深圳超越杭州登顶",
+      "titleEn": "Shenzhen overtakes all",
+      "description": "深圳GDP超越杭州，登顶浙粤城市第一",
+      "entityName": "深圳",
+      "rank": 1
+    },
+    {
+      "id": "yw-overtake-jh-excl",
+      "year": 2024,
+      "entityCode": "YW",
+      "kind": "milestone",
+      "title": "义乌超过金华(不含义乌)",
+      "titleEn": "Yiwu surpasses Jinhua excl.",
+      "description": "义乌GDP首次超过金华本级",
+      "entityName": "义乌",
+      "rank": 8
+    },
+    {
+      "id": "hz-break-trillion",
+      "year": 2015,
+      "entityCode": "HZ",
+      "kind": "milestone",
+      "title": "杭州GDP破万亿",
+      "titleEn": "Hangzhou exceeds 1 trillion",
+      "entityName": "杭州"
+    },
+    {
+      "id": "nb-break-trillion",
+      "year": 2018,
+      "entityCode": "NB",
+      "kind": "milestone",
+      "title": "宁波GDP破万亿",
+      "titleEn": "Ningbo exceeds 1 trillion",
+      "entityName": "宁波"
+    },
+    {
+      "id": "hz-break-2trillion",
+      "year": 2023,
+      "entityCode": "HZ",
+      "kind": "milestone",
+      "title": "杭州GDP破2万亿",
+      "titleEn": "Hangzhou exceeds 2 trillion",
+      "entityName": "杭州"
+    },
+    {
+      "id": "yw-break-trillion",
+      "year": 2015,
+      "entityCode": "YW",
+      "kind": "milestone",
+      "title": "义乌GDP破千亿",
+      "titleEn": "Yiwu exceeds 100 billion",
+      "entityName": "义乌"
+    },
+    {
+      "id": "yw-2500",
+      "year": 2024,
+      "entityCode": "YW",
+      "kind": "milestone",
+      "title": "义乌GDP破2500亿",
+      "titleEn": "Yiwu exceeds 250 billion",
+      "entityName": "义乌"
+    }
+  ]
+}

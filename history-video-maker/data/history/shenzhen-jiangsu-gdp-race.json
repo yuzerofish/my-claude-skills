@@ -1,0 +1,7775 @@
+{
+  "slug": "shenzhen-jiangsu-gdp-race",
+  "title": "深圳 vs 江苏城市 GDP 排位赛",
+  "titleEn": "Shenzhen vs Jiangsu Cities GDP Race",
+  "summary": "从1978年改革开放到2024年，看深圳如何从一个边陲小镇崛起为经济特区，一步步超越江苏13座城市。1978年深圳还未建市时，苏州、南京、无锡、南通已在全囯前20之列；到2024年，深圳已稳居全国第三，远超所有江苏城市。",
+  "summaryEn": "From 1978 to 2024, watch Shenzhen rise from a fishing village to China's 3rd largest city economy, surpassing all 13 Jiangsu cities along the way.",
+  "showFlags": false,
+  "sourceLabel": "各市统计局 · 深圳市统计局 · 江苏省统计局 · 1978-2024",
+  "sourceLabelEn": "City Statistics Bureaus · Shenzhen · Jiangsu · 1978-2024",
+  "sourceUrl": "https://tjj.sz.gov.cn/",
+  "sourcePages": [
+    {
+      "year": 2024,
+      "title": "2024年深圳经济运行情况",
+      "url": "https://tjj.sz.gov.cn/gkmlpt/content/11/11978/post_11978867.html"
+    },
+    {
+      "year": 2024,
+      "title": "2024年江苏各市GDP",
+      "url": "https://www.thepaper.cn/newsDetail_forward_30103182"
+    },
+    {
+      "year": 2023,
+      "title": "江苏13市去年GDP出炉",
+      "url": "https://www.thepaper.cn/newsDetail_forward_26297946"
+    }
+  ],
+  "unit": "元",
+  "unitShort": "CNY",
+  "valueKind": "currency-cny",
+  "startYear": 1978,
+  "endYear": 2024,
+  "entities": [
+    {
+      "code": "SZ",
+      "iso2": "CN",
+      "name": "深圳",
+      "nameEn": "Shenzhen",
+      "region": "广东"
+    },
+    {
+      "code": "SU",
+      "iso2": "CN",
+      "name": "苏州",
+      "nameEn": "Suzhou",
+      "region": "江苏"
+    },
+    {
+      "code": "NJ",
+      "iso2": "CN",
+      "name": "南京",
+      "nameEn": "Nanjing",
+      "region": "江苏"
+    },
+    {
+      "code": "WX",
+      "iso2": "CN",
+      "name": "无锡",
+      "nameEn": "Wuxi",
+      "region": "江苏"
+    },
+    {
+      "code": "NT",
+      "iso2": "CN",
+      "name": "南通",
+      "nameEn": "Nantong",
+      "region": "江苏"
+    },
+    {
+      "code": "CZ",
+      "iso2": "CN",
+      "name": "常州",
+      "nameEn": "Changzhou",
+      "region": "江苏"
+    },
+    {
+      "code": "XZ",
+      "iso2": "CN",
+      "name": "徐州",
+      "nameEn": "Xuzhou",
+      "region": "江苏"
+    },
+    {
+      "code": "YZ",
+      "iso2": "CN",
+      "name": "扬州",
+      "nameEn": "Yangzhou",
+      "region": "江苏"
+    },
+    {
+      "code": "ZJ",
+      "iso2": "CN",
+      "name": "镇江",
+      "nameEn": "Zhenjiang",
+      "region": "江苏"
+    },
+    {
+      "code": "YC",
+      "iso2": "CN",
+      "name": "盐城",
+      "nameEn": "Yancheng",
+      "region": "江苏"
+    },
+    {
+      "code": "TZ",
+      "iso2": "CN",
+      "name": "泰州",
+      "nameEn": "Taizhou",
+      "region": "江苏"
+    },
+    {
+      "code": "HA",
+      "iso2": "CN",
+      "name": "淮安",
+      "nameEn": "Huai'an",
+      "region": "江苏"
+    },
+    {
+      "code": "LYG",
+      "iso2": "CN",
+      "name": "连云港",
+      "nameEn": "Lianyungang",
+      "region": "江苏"
+    },
+    {
+      "code": "SQ",
+      "iso2": "CN",
+      "name": "宿迁",
+      "nameEn": "Suqian",
+      "region": "江苏"
+    }
+  ],
+  "frames": [
+    {
+      "year": 1978,
+      "total": 22735030000,
+      "items": [
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 3442000000.0,
+          "rank": 1,
+          "share": 0.151396
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 3195000000.0,
+          "rank": 2,
+          "share": 0.140532
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 2939000000.0,
+          "rank": 3,
+          "share": 0.129272
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 2493000000.0,
+          "rank": 4,
+          "share": 0.109655
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 2139000000.0,
+          "rank": 5,
+          "share": 0.094084
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 1860000000.0,
+          "rank": 6,
+          "share": 0.081812
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 1757000000.0,
+          "rank": 7,
+          "share": 0.077282
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 1438000000.0,
+          "rank": 8,
+          "share": 0.06325
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 1218000000.0,
+          "rank": 9,
+          "share": 0.053574
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 1209000000.0,
+          "rank": 10,
+          "share": 0.053178
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 1045000000.0,
+          "rank": 11,
+          "share": 0.045964
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 10000.0,
+          "rank": 12,
+          "share": 0.0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "year": 1979,
+      "total": 25974095997,
+      "items": [
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 3864000000.0,
+          "rank": 1,
+          "share": 0.148764,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 3527000000.0,
+          "rank": 2,
+          "share": 0.135789,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 3186000000.0,
+          "rank": 3,
+          "share": 0.122661,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 2954000000.0,
+          "rank": 4,
+          "share": 0.113729,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 2387000000.0,
+          "rank": 5,
+          "share": 0.091899,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 2142219423.83,
+          "rank": 6,
+          "share": 0.082475,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 1935000000.0,
+          "rank": 7,
+          "share": 0.074497,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 1737199046.43,
+          "rank": 8,
+          "share": 0.066882,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 1434365019.05,
+          "rank": 9,
+          "share": 0.055223,
+          "rankDelta": 1
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 1398471912.27,
+          "rank": 10,
+          "share": 0.053841,
+          "rankDelta": -1
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 1212820595.01,
+          "rank": 11,
+          "share": 0.046693,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 196000000.0,
+          "rank": 12,
+          "share": 0.007546,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1980,
+      "total": 29740947601,
+      "items": [
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 4200000000.0,
+          "rank": 1,
+          "share": 0.141219,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 4068000000.0,
+          "rank": 2,
+          "share": 0.136781,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 3569000000.0,
+          "rank": 3,
+          "share": 0.120003,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 3555000000.0,
+          "rank": 4,
+          "share": 0.119532,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 2557000000.0,
+          "rank": 5,
+          "share": 0.085976,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 2467260247.22,
+          "rank": 6,
+          "share": 0.082958,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 2241000000.0,
+          "rank": 7,
+          "share": 0.075351,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 2098651270.46,
+          "rank": 8,
+          "share": 0.070564,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 1701739460.6,
+          "rank": 9,
+          "share": 0.057219,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 1605684474.07,
+          "rank": 10,
+          "share": 0.053989,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 1407592148.97,
+          "rank": 11,
+          "share": 0.047328,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 270000000.0,
+          "rank": 12,
+          "share": 0.009078,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1981,
+      "total": 32963146072,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 4358000000.0,
+          "rank": 1,
+          "share": 0.132208,
+          "rankDelta": 1
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 4317000000.0,
+          "rank": 2,
+          "share": 0.130964,
+          "rankDelta": -1
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 3857000000.0,
+          "rank": 3,
+          "share": 0.117009,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 3760000000.0,
+          "rank": 4,
+          "share": 0.114067,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 2849000000.0,
+          "rank": 5,
+          "share": 0.08643,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 2841619798.51,
+          "rank": 6,
+          "share": 0.086206,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 2535309447.72,
+          "rank": 7,
+          "share": 0.076913,
+          "rankDelta": 1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 2453000000.0,
+          "rank": 8,
+          "share": 0.074416,
+          "rankDelta": -1
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 2018954138.81,
+          "rank": 9,
+          "share": 0.061249,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 1843599866.13,
+          "rank": 10,
+          "share": 0.055929,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 1633642820.71,
+          "rank": 11,
+          "share": 0.04956,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 496000000.0,
+          "rank": 12,
+          "share": 0.015047,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "total": 37282685411,
+      "items": [
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 4773000000.0,
+          "rank": 1,
+          "share": 0.128022,
+          "rankDelta": 1
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 4756000000.0,
+          "rank": 2,
+          "share": 0.127566,
+          "rankDelta": -1
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 4212000000.0,
+          "rank": 3,
+          "share": 0.112975,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 4075000000.0,
+          "rank": 4,
+          "share": 0.1093,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 3272781251.34,
+          "rank": 5,
+          "share": 0.087783,
+          "rankDelta": 1
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 3172000000.0,
+          "rank": 6,
+          "share": 0.08508,
+          "rankDelta": -1
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 3062821387.34,
+          "rank": 7,
+          "share": 0.082151,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 2725000000.0,
+          "rank": 8,
+          "share": 0.07309,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 2395299579.63,
+          "rank": 9,
+          "share": 0.064247,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 2116767348.32,
+          "rank": 10,
+          "share": 0.056776,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 1895995844.83,
+          "rank": 11,
+          "share": 0.050855,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 826000000.0,
+          "rank": 12,
+          "share": 0.022155,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1983,
+      "total": 42754163409,
+      "items": [
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 5376000000.0,
+          "rank": 1,
+          "share": 0.125742,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 5265000000.0,
+          "rank": 2,
+          "share": 0.123146,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 4674000000.0,
+          "rank": 3,
+          "share": 0.109323,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 4616000000.0,
+          "rank": 4,
+          "share": 0.107966,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 3769363207.83,
+          "rank": 5,
+          "share": 0.088164,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 3700090676.96,
+          "rank": 6,
+          "share": 0.086543,
+          "rankDelta": 1
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 3518000000.0,
+          "rank": 7,
+          "share": 0.082284,
+          "rankDelta": -1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 3051000000.0,
+          "rank": 8,
+          "share": 0.071361,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 2841798120.07,
+          "rank": 9,
+          "share": 0.066468,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 2430410247.49,
+          "rank": 10,
+          "share": 0.056846,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 2200481156.61,
+          "rank": 11,
+          "share": 0.051468,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1312000000.0,
+          "rank": 12,
+          "share": 0.030687,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1984,
+      "total": 51886183584,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 6609000000.0,
+          "rank": 1,
+          "share": 0.127375,
+          "rankDelta": 1
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 6377000000.0,
+          "rank": 2,
+          "share": 0.122904,
+          "rankDelta": -1
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 5929000000.0,
+          "rank": 3,
+          "share": 0.114269,
+          "rankDelta": 1
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 5498000000.0,
+          "rank": 4,
+          "share": 0.105963,
+          "rankDelta": -1
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 4469954099.94,
+          "rank": 5,
+          "share": 0.086149,
+          "rankDelta": 1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 4341291978.1,
+          "rank": 6,
+          "share": 0.08367,
+          "rankDelta": -1
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 4016000000.0,
+          "rank": 7,
+          "share": 0.0774,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 3588000000.0,
+          "rank": 8,
+          "share": 0.069151,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 3371526728.4,
+          "rank": 9,
+          "share": 0.064979,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 2790525834.49,
+          "rank": 10,
+          "share": 0.053782,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 2553864943.22,
+          "rank": 11,
+          "share": 0.049221,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2342000000.0,
+          "rank": 12,
+          "share": 0.045137,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1985,
+      "total": 66837020000,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 9191000000.0,
+          "rank": 1,
+          "share": 0.137514,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 7985000000.0,
+          "rank": 2,
+          "share": 0.11947,
+          "rankDelta": 1
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 7848000000.0,
+          "rank": 3,
+          "share": 0.11742,
+          "rankDelta": -1
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 6724000000.0,
+          "rank": 4,
+          "share": 0.100603,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 5557000000.0,
+          "rank": 5,
+          "share": 0.083143,
+          "rankDelta": 2
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 5400000000.0,
+          "rank": 6,
+          "share": 0.080794,
+          "rankDelta": -1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 5004000000.0,
+          "rank": 7,
+          "share": 0.074869,
+          "rankDelta": 1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 5000000000.0,
+          "rank": 8,
+          "share": 0.074809,
+          "rankDelta": -2
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 4000000000.0,
+          "rank": 9,
+          "share": 0.059847,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3960000000.0,
+          "rank": 10,
+          "share": 0.059249,
+          "rankDelta": 2
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 3204000000.0,
+          "rank": 11,
+          "share": 0.047938,
+          "rankDelta": -1
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 2964000000.0,
+          "rank": 12,
+          "share": 0.044347,
+          "rankDelta": -1
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1986,
+      "total": 76607716076,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 10443000000.0,
+          "rank": 1,
+          "share": 0.136318,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 8901000000.0,
+          "rank": 2,
+          "share": 0.116189,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 8736000000.0,
+          "rank": 3,
+          "share": 0.114036,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 7782000000.0,
+          "rank": 4,
+          "share": 0.101582,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 6389000000.0,
+          "rank": 5,
+          "share": 0.083399,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 6225776773.24,
+          "rank": 6,
+          "share": 0.081268,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 5804000000.0,
+          "rank": 7,
+          "share": 0.075763,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 5743491774.99,
+          "rank": 8,
+          "share": 0.074973,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 5096000000.0,
+          "rank": 9,
+          "share": 0.066521,
+          "rankDelta": 1
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 4336440157.49,
+          "rank": 10,
+          "share": 0.056606,
+          "rankDelta": -1
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 3690937381.6,
+          "rank": 11,
+          "share": 0.04818,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 3460049988.34,
+          "rank": 12,
+          "share": 0.045166,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1987,
+      "total": 90082567106,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 12526000000.0,
+          "rank": 1,
+          "share": 0.13905,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 10361000000.0,
+          "rank": 2,
+          "share": 0.115017,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 10126000000.0,
+          "rank": 3,
+          "share": 0.112408,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 9162000000.0,
+          "rank": 4,
+          "share": 0.101707,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 7499000000.0,
+          "rank": 5,
+          "share": 0.083246,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 7177832672.26,
+          "rank": 6,
+          "share": 0.079681,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 6866000000.0,
+          "rank": 7,
+          "share": 0.076219,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 6775000000.0,
+          "rank": 8,
+          "share": 0.075209,
+          "rankDelta": 1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 6597539553.86,
+          "rank": 9,
+          "share": 0.073239,
+          "rankDelta": -1
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 4701178309.87,
+          "rank": 10,
+          "share": 0.052187,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 4251878512.76,
+          "rank": 11,
+          "share": 0.0472,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 4039118057.28,
+          "rank": 12,
+          "share": 0.044838,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1988,
+      "total": 112931844245,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 16513000000.0,
+          "rank": 1,
+          "share": 0.146221,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 13372000000.0,
+          "rank": 2,
+          "share": 0.118408,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 12250000000.0,
+          "rank": 3,
+          "share": 0.108473,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 11490000000.0,
+          "rank": 4,
+          "share": 0.101743,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 10745000000.0,
+          "rank": 5,
+          "share": 0.095146,
+          "rankDelta": 3
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 9370000000.0,
+          "rank": 6,
+          "share": 0.08297,
+          "rankDelta": -1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 8628000000.0,
+          "rank": 7,
+          "share": 0.0764,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 8275478506.14,
+          "rank": 8,
+          "share": 0.073279,
+          "rankDelta": -2
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 7578582832.55,
+          "rank": 9,
+          "share": 0.067108,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 5096594602.61,
+          "rank": 10,
+          "share": 0.04513,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 4898070332.32,
+          "rank": 11,
+          "share": 0.043372,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 4715097971.32,
+          "rank": 12,
+          "share": 0.041752,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "total": 126761450930,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 17769000000.0,
+          "rank": 1,
+          "share": 0.140177,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 14504000000.0,
+          "rank": 2,
+          "share": 0.11442,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 13917000000.0,
+          "rank": 3,
+          "share": 0.109789,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 13666000000.0,
+          "rank": 4,
+          "share": 0.107809,
+          "rankDelta": 1
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 12234000000.0,
+          "rank": 5,
+          "share": 0.096512,
+          "rankDelta": -1
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 10420000000.0,
+          "rank": 6,
+          "share": 0.082202,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 9540978124.26,
+          "rank": 7,
+          "share": 0.075267,
+          "rankDelta": 1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 9333000000.0,
+          "rank": 8,
+          "share": 0.073626,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 8705505632.96,
+          "rank": 9,
+          "share": 0.068676,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 5642469065.94,
+          "rank": 10,
+          "share": 0.044512,
+          "rankDelta": 1
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 5525269375.3,
+          "rank": 11,
+          "share": 0.043588,
+          "rankDelta": -1
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 5504208731.66,
+          "rank": 12,
+          "share": 0.043422,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "total": 146173403724,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 20214000000.0,
+          "rank": 1,
+          "share": 0.138288,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 17652000000.0,
+          "rank": 2,
+          "share": 0.120761,
+          "rankDelta": 1
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 17167000000.0,
+          "rank": 3,
+          "share": 0.117443,
+          "rankDelta": 1
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 16044000000.0,
+          "rank": 4,
+          "share": 0.10976,
+          "rankDelta": -2
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 13425000000.0,
+          "rank": 5,
+          "share": 0.091843,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 11284000000.0,
+          "rank": 6,
+          "share": 0.077196,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 11000000000.0,
+          "rank": 7,
+          "share": 0.075253,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 10472000000.0,
+          "rank": 8,
+          "share": 0.071641,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 10000000000.0,
+          "rank": 9,
+          "share": 0.068412,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 6500000000.0,
+          "rank": 10,
+          "share": 0.044468,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 6425383723.95,
+          "rank": 11,
+          "share": 0.043957,
+          "rankDelta": 1
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 5990000000.0,
+          "rank": 12,
+          "share": 0.040979,
+          "rankDelta": -1
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "total": 176897627312,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 23666000000.0,
+          "rank": 1,
+          "share": 0.133784,
+          "rankDelta": 2
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 23499000000.0,
+          "rank": 2,
+          "share": 0.13284,
+          "rankDelta": -1
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 20233000000.0,
+          "rank": 3,
+          "share": 0.114377,
+          "rankDelta": -1
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 18482000000.0,
+          "rank": 4,
+          "share": 0.104479,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 15268000000.0,
+          "rank": 5,
+          "share": 0.08631,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 14065388007.73,
+          "rank": 6,
+          "share": 0.079511,
+          "rankDelta": 1
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 12778000000.0,
+          "rank": 7,
+          "share": 0.072234,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 12697048776.9,
+          "rank": 8,
+          "share": 0.071776,
+          "rankDelta": 1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 11856000000.0,
+          "rank": 9,
+          "share": 0.067022,
+          "rankDelta": -1
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 8715538411.26,
+          "rank": 10,
+          "share": 0.049269,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 8136907122.84,
+          "rank": 11,
+          "share": 0.045998,
+          "rankDelta": 1
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 7500724992.95,
+          "rank": 12,
+          "share": 0.042402,
+          "rankDelta": -1
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "total": 245157117098,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 35969000000.0,
+          "rank": 1,
+          "share": 0.146718,
+          "rankDelta": 1
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 31732000000.0,
+          "rank": 2,
+          "share": 0.129435,
+          "rankDelta": -1
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 30406000000.0,
+          "rank": 3,
+          "share": 0.124027,
+          "rankDelta": 1
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 26365000000.0,
+          "rank": 4,
+          "share": 0.107543,
+          "rankDelta": -1
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 21474000000.0,
+          "rank": 5,
+          "share": 0.087593,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 17985012709.82,
+          "rank": 6,
+          "share": 0.073361,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 17557000000.0,
+          "rank": 7,
+          "share": 0.071615,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 16121504764.3,
+          "rank": 8,
+          "share": 0.06576,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 16052000000.0,
+          "rank": 9,
+          "share": 0.065476,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 11686247661.24,
+          "rank": 10,
+          "share": 0.047668,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 11053298418.31,
+          "rank": 11,
+          "share": 0.045087,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 8756033543.98,
+          "rank": 12,
+          "share": 0.035716,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "total": 335718425282,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 52556000000.0,
+          "rank": 1,
+          "share": 0.156548,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 44929000000.0,
+          "rank": 2,
+          "share": 0.133829,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 44036000000.0,
+          "rank": 3,
+          "share": 0.131169,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 33705000000.0,
+          "rank": 4,
+          "share": 0.100397,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 29977000000.0,
+          "rank": 5,
+          "share": 0.089292,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 23914000000.0,
+          "rank": 6,
+          "share": 0.071232,
+          "rankDelta": 1
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 22996925644.33,
+          "rank": 7,
+          "share": 0.068501,
+          "rankDelta": -1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 22229000000.0,
+          "rank": 8,
+          "share": 0.066213,
+          "rankDelta": 1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 20469553234.93,
+          "rank": 9,
+          "share": 0.060972,
+          "rankDelta": -1
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 15669529288.46,
+          "rank": 10,
+          "share": 0.046675,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 15014968719.66,
+          "rank": 11,
+          "share": 0.044725,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 10221428394.64,
+          "rank": 12,
+          "share": 0.030446,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "total": 450536979978,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 72038000000.0,
+          "rank": 1,
+          "share": 0.159894,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 61519000000.0,
+          "rank": 2,
+          "share": 0.136546,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 60460000000.0,
+          "rank": 3,
+          "share": 0.134195,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 45258000000.0,
+          "rank": 4,
+          "share": 0.100453,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 40265000000.0,
+          "rank": 5,
+          "share": 0.089371,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 32252000000.0,
+          "rank": 6,
+          "share": 0.071586,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 30010000000.0,
+          "rank": 7,
+          "share": 0.066609,
+          "rankDelta": 1
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 29405516561.13,
+          "rank": 8,
+          "share": 0.065268,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 25990291586.53,
+          "rank": 9,
+          "share": 0.057687,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 21010520676.9,
+          "rank": 10,
+          "share": 0.046634,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 20396561923.9,
+          "rank": 11,
+          "share": 0.045272,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 11932069229.98,
+          "rank": 12,
+          "share": 0.026484,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "total": 572562020000,
+      "items": [
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 90311000000.0,
+          "rank": 1,
+          "share": 0.157731,
+          "rankDelta": 0
+        },
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 84248000000.0,
+          "rank": 2,
+          "share": 0.147142,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 75565000000.0,
+          "rank": 3,
+          "share": 0.131977,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 58459000000.0,
+          "rank": 4,
+          "share": 0.102101,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 46310000000.0,
+          "rank": 5,
+          "share": 0.080882,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 40346000000.0,
+          "rank": 6,
+          "share": 0.070466,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 37600000000.0,
+          "rank": 7,
+          "share": 0.06567,
+          "rankDelta": 1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 36915000000.0,
+          "rank": 8,
+          "share": 0.064473,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 33000000000.0,
+          "rank": 9,
+          "share": 0.057636,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 28172000000.0,
+          "rank": 10,
+          "share": 0.049203,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 27707000000.0,
+          "rank": 11,
+          "share": 0.048391,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 13929000000.0,
+          "rank": 12,
+          "share": 0.024327,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 13,
+          "share": 0.0,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 10000.0,
+          "rank": 14,
+          "share": 0.0,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "total": 692481484734,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 104844000000.0,
+          "rank": 1,
+          "share": 0.151403,
+          "rankDelta": 1
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 100214000000.0,
+          "rank": 2,
+          "share": 0.144717,
+          "rankDelta": -1
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 86178000000.0,
+          "rank": 3,
+          "share": 0.124448,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 67489000000.0,
+          "rank": 4,
+          "share": 0.09746,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 53041000000.0,
+          "rank": 5,
+          "share": 0.076596,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 45743000000.0,
+          "rank": 6,
+          "share": 0.066057,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 42367000000.0,
+          "rank": 7,
+          "share": 0.061181,
+          "rankDelta": 1
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 39481943566.63,
+          "rank": 8,
+          "share": 0.057015,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 36415804081.8,
+          "rank": 9,
+          "share": 0.052587,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 30938314258.85,
+          "rank": 10,
+          "share": 0.044677,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 30000000000.0,
+          "rank": 11,
+          "share": 0.043322,
+          "rankDelta": 2
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 27949903494.26,
+          "rank": 12,
+          "share": 0.040362,
+          "rankDelta": -1
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 15819519332.1,
+          "rank": 13,
+          "share": 0.022845,
+          "rankDelta": -1
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 12000000000.0,
+          "rank": 14,
+          "share": 0.017329,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "total": 778366817265,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 129742000000.0,
+          "rank": 1,
+          "share": 0.166685,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 113259000000.0,
+          "rank": 2,
+          "share": 0.145509,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 94784000000.0,
+          "rank": 3,
+          "share": 0.121773,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 77433000000.0,
+          "rank": 4,
+          "share": 0.099481,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 58259000000.0,
+          "rank": 5,
+          "share": 0.074848,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 50364000000.0,
+          "rank": 6,
+          "share": 0.064705,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 46873000000.0,
+          "rank": 7,
+          "share": 0.06022,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 41458081590.39,
+          "rank": 8,
+          "share": 0.053263,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 40185175361.33,
+          "rank": 9,
+          "share": 0.051628,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 33976263281.96,
+          "rank": 10,
+          "share": 0.043651,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 32237097954.71,
+          "rank": 11,
+          "share": 0.041416,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 28194936490.35,
+          "rank": 12,
+          "share": 0.036223,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 17966630188.72,
+          "rank": 13,
+          "share": 0.023082,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 13634632397.61,
+          "rank": 14,
+          "share": 0.017517,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "total": 859902585625,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 153473000000.0,
+          "rank": 1,
+          "share": 0.178477,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 125001000000.0,
+          "rank": 2,
+          "share": 0.145366,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 103827000000.0,
+          "rank": 3,
+          "share": 0.120743,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 85684000000.0,
+          "rank": 4,
+          "share": 0.099644,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 62437000000.0,
+          "rank": 5,
+          "share": 0.072609,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 54312000000.0,
+          "rank": 6,
+          "share": 0.063161,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 50998000000.0,
+          "rank": 7,
+          "share": 0.059307,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 44344711301.54,
+          "rank": 8,
+          "share": 0.051569,
+          "rankDelta": 1
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 43533128663.1,
+          "rank": 9,
+          "share": 0.050626,
+          "rankDelta": -1
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 37312519904.83,
+          "rank": 10,
+          "share": 0.043392,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 34641016151.38,
+          "rank": 11,
+          "share": 0.040285,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 28442117657.34,
+          "rank": 12,
+          "share": 0.033076,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 20405158561.5,
+          "rank": 13,
+          "share": 0.02373,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 15491933384.83,
+          "rank": 14,
+          "share": 0.018016,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "total": 944873761101,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 180402000000.0,
+          "rank": 1,
+          "share": 0.190927,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 135843000000.0,
+          "rank": 2,
+          "share": 0.143768,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 112055000000.0,
+          "rank": 3,
+          "share": 0.118593,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 93715000000.0,
+          "rank": 4,
+          "share": 0.099183,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 67080000000.0,
+          "rank": 5,
+          "share": 0.070994,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 58682000000.0,
+          "rank": 6,
+          "share": 0.062106,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 54781000000.0,
+          "rank": 7,
+          "share": 0.057977,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 48934797540.03,
+          "rank": 8,
+          "share": 0.05179,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 45712035349.88,
+          "rank": 9,
+          "share": 0.048379,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 40976376068.62,
+          "rank": 10,
+          "share": 0.043367,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 37224194364.08,
+          "rank": 11,
+          "share": 0.039396,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 28691465827.95,
+          "rank": 12,
+          "share": 0.030365,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 23174657214.31,
+          "rank": 13,
+          "share": 0.024527,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 17602234735.87,
+          "rank": 14,
+          "share": 0.018629,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "total": 1059219047226,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 218745000000.0,
+          "rank": 1,
+          "share": 0.206515,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 154068000000.0,
+          "rank": 2,
+          "share": 0.145454,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 117654000000.0,
+          "rank": 3,
+          "share": 0.111076,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 107354000000.0,
+          "rank": 4,
+          "share": 0.101352,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 73668000000.0,
+          "rank": 5,
+          "share": 0.069549,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 64450000000.0,
+          "rank": 6,
+          "share": 0.060847,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 61017000000.0,
+          "rank": 7,
+          "share": 0.057606,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 54000000000.0,
+          "rank": 8,
+          "share": 0.050981,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 48000000000.0,
+          "rank": 9,
+          "share": 0.045316,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 45000000000.0,
+          "rank": 10,
+          "share": 0.042484,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 40000000000.0,
+          "rank": 11,
+          "share": 0.037764,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 28943000000.0,
+          "rank": 12,
+          "share": 0.027325,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 26320047226.4,
+          "rank": 13,
+          "share": 0.024849,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 20000000000.0,
+          "rank": 14,
+          "share": 0.018882,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "total": 1197588605100,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 248249000000.0,
+          "rank": 1,
+          "share": 0.207291,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 176028000000.0,
+          "rank": 2,
+          "share": 0.146985,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 132865000000.0,
+          "rank": 3,
+          "share": 0.110944,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 121851000000.0,
+          "rank": 4,
+          "share": 0.101747,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 81346000000.0,
+          "rank": 5,
+          "share": 0.067925,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 71261000000.0,
+          "rank": 6,
+          "share": 0.059504,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 67614000000.0,
+          "rank": 7,
+          "share": 0.056458,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 60072066671.77,
+          "rank": 8,
+          "share": 0.050161,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 54759033418.06,
+          "rank": 9,
+          "share": 0.045724,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 51556788204.14,
+          "rank": 10,
+          "share": 0.04305,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 45947934199.88,
+          "rank": 11,
+          "share": 0.038367,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 33172468896.56,
+          "rank": 12,
+          "share": 0.027699,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 29892346609.22,
+          "rank": 13,
+          "share": 0.02496,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 22973967099.94,
+          "rank": 14,
+          "share": 0.019184,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "total": 1383653648063,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 296952000000.0,
+          "rank": 1,
+          "share": 0.214614,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 208037000000.0,
+          "rank": 2,
+          "share": 0.150353,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 153413000000.0,
+          "rank": 3,
+          "share": 0.110875,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 138514000000.0,
+          "rank": 4,
+          "share": 0.100107,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 91163000000.0,
+          "rank": 5,
+          "share": 0.065886,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 79538000000.0,
+          "rank": 6,
+          "share": 0.057484,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 76531000000.0,
+          "rank": 7,
+          "share": 0.055311,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 66826911004.02,
+          "rank": 8,
+          "share": 0.048297,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 62469827935.01,
+          "rank": 9,
+          "share": 0.045148,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 59068942442.82,
+          "rank": 10,
+          "share": 0.042691,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 52780316430.92,
+          "rank": 11,
+          "share": 0.038146,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 38019994219.44,
+          "rank": 12,
+          "share": 0.027478,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 33949497815.09,
+          "rank": 13,
+          "share": 0.024536,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 26390158215.46,
+          "rank": 14,
+          "share": 0.019073,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "total": 1663795572843,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 358572000000.0,
+          "rank": 1,
+          "share": 0.215514,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 280156000000.0,
+          "rank": 2,
+          "share": 0.168384,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 183345000000.0,
+          "rank": 3,
+          "share": 0.110197,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 169077000000.0,
+          "rank": 4,
+          "share": 0.101621,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 105408000000.0,
+          "rank": 5,
+          "share": 0.063354,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 90562000000.0,
+          "rank": 6,
+          "share": 0.054431,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 90316000000.0,
+          "rank": 7,
+          "share": 0.054283,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 74341308394.48,
+          "rank": 8,
+          "share": 0.044682,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 71266404073.2,
+          "rank": 9,
+          "share": 0.042834,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 67675665665.93,
+          "rank": 10,
+          "share": 0.040675,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 60628662660.42,
+          "rank": 11,
+          "share": 0.03644,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 43575893158.68,
+          "rank": 12,
+          "share": 0.026191,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 38557307559.82,
+          "rank": 13,
+          "share": 0.023174,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 30314331330.21,
+          "rank": 14,
+          "share": 0.01822,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "total": 1990216027943,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 428214000000.0,
+          "rank": 1,
+          "share": 0.21516,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 345000000000.0,
+          "rank": 2,
+          "share": 0.173348,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 227430000000.0,
+          "rank": 3,
+          "share": 0.114274,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 206718000000.0,
+          "rank": 4,
+          "share": 0.103867,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 125335000000.0,
+          "rank": 5,
+          "share": 0.062976,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 109609000000.0,
+          "rank": 6,
+          "share": 0.055074,
+          "rankDelta": 1
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 108171000000.0,
+          "rank": 7,
+          "share": 0.054351,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 82700667302.58,
+          "rank": 8,
+          "share": 0.041554,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 81301654213.12,
+          "rank": 9,
+          "share": 0.040851,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 77536443584.72,
+          "rank": 10,
+          "share": 0.038959,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 69644045063.69,
+          "rank": 11,
+          "share": 0.034993,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 49943681043.64,
+          "rank": 12,
+          "share": 0.025095,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 43790514203.2,
+          "rank": 13,
+          "share": 0.022003,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 34822022531.84,
+          "rank": 14,
+          "share": 0.017497,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "total": 2343437000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 495091000000.0,
+          "rank": 1,
+          "share": 0.211267,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 413527000000.0,
+          "rank": 2,
+          "share": 0.176462,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 283954000000.0,
+          "rank": 3,
+          "share": 0.12117,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 247826000000.0,
+          "rank": 4,
+          "share": 0.105753,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 149431000000.0,
+          "rank": 5,
+          "share": 0.063766,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 129382000000.0,
+          "rank": 6,
+          "share": 0.05521,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 123666000000.0,
+          "rank": 7,
+          "share": 0.052771,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 92750000000.0,
+          "rank": 8,
+          "share": 0.039579,
+          "rankDelta": 1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 92000000000.0,
+          "rank": 9,
+          "share": 0.039259,
+          "rankDelta": -1
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 88834000000.0,
+          "rank": 10,
+          "share": 0.037908,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 80000000000.0,
+          "rank": 11,
+          "share": 0.034138,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 57242000000.0,
+          "rank": 12,
+          "share": 0.024427,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 49734000000.0,
+          "rank": 13,
+          "share": 0.021223,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 40000000000.0,
+          "rank": 14,
+          "share": 0.017069,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "total": 2766763030278,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 581356000000.0,
+          "rank": 1,
+          "share": 0.210121,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 490062000000.0,
+          "rank": 2,
+          "share": 0.177125,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 335018000000.0,
+          "rank": 3,
+          "share": 0.121087,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 282280000000.0,
+          "rank": 4,
+          "share": 0.102025,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 179210000000.0,
+          "rank": 5,
+          "share": 0.064772,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 156243000000.0,
+          "rank": 6,
+          "share": 0.056471,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 146023000000.0,
+          "rank": 7,
+          "share": 0.052778,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 110503447926.29,
+          "rank": 8,
+          "share": 0.03994,
+          "rankDelta": 1
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 110239103002.28,
+          "rank": 9,
+          "share": 0.039844,
+          "rankDelta": -1
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 103960963674.11,
+          "rank": 10,
+          "share": 0.037575,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 96089954718.51,
+          "rank": 11,
+          "share": 0.03473,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 68418344811.02,
+          "rank": 12,
+          "share": 0.024729,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 59314238786.62,
+          "rank": 13,
+          "share": 0.021438,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 48044977359.26,
+          "rank": 14,
+          "share": 0.017365,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "total": 3280154916944,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 680157000000.0,
+          "rank": 1,
+          "share": 0.207355,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 585045000000.0,
+          "rank": 2,
+          "share": 0.178359,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 393199000000.0,
+          "rank": 3,
+          "share": 0.119872,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 334005000000.0,
+          "rank": 4,
+          "share": 0.101826,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 213132000000.0,
+          "rank": 5,
+          "share": 0.064976,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 189162000000.0,
+          "rank": 6,
+          "share": 0.057669,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 174396000000.0,
+          "rank": 7,
+          "share": 0.053167,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 132728391343.46,
+          "rank": 8,
+          "share": 0.040464,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 131025982002.68,
+          "rank": 9,
+          "share": 0.039945,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 121663799536.77,
+          "rank": 10,
+          "share": 0.037091,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 115415992472.58,
+          "rank": 11,
+          "share": 0.035186,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 81776840548.55,
+          "rank": 12,
+          "share": 0.024931,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 70739914803.48,
+          "rank": 13,
+          "share": 0.021566,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 57707996236.29,
+          "rank": 14,
+          "share": 0.017593,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "total": 3857471434476,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 778679000000.0,
+          "rank": 1,
+          "share": 0.201863,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 707809000000.0,
+          "rank": 2,
+          "share": 0.18349,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 452981000000.0,
+          "rank": 3,
+          "share": 0.11743,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 381462000000.0,
+          "rank": 4,
+          "share": 0.098889,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 255586000000.0,
+          "rank": 5,
+          "share": 0.066257,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 226170000000.0,
+          "rank": 6,
+          "share": 0.058632,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 207194000000.0,
+          "rank": 7,
+          "share": 0.053712,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 159423313925.68,
+          "rank": 8,
+          "share": 0.041328,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 155732471439.01,
+          "rank": 9,
+          "share": 0.040372,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 142381136097.63,
+          "rank": 10,
+          "share": 0.03691,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 138628968631.03,
+          "rank": 11,
+          "share": 0.035938,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 97743546245.89,
+          "rank": 12,
+          "share": 0.025339,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 84366513821.51,
+          "rank": 13,
+          "share": 0.021871,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 69314484315.51,
+          "rank": 14,
+          "share": 0.017969,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "total": 4314461859412,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 829028000000.0,
+          "rank": 1,
+          "share": 0.192151,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 774020000000.0,
+          "rank": 2,
+          "share": 0.179401,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 502749000000.0,
+          "rank": 3,
+          "share": 0.116526,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 423034000000.0,
+          "rank": 4,
+          "share": 0.09805,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 287280000000.0,
+          "rank": 5,
+          "share": 0.066585,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 251870000000.0,
+          "rank": 6,
+          "share": 0.058378,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 236058000000.0,
+          "rank": 7,
+          "share": 0.054713,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 191487237702.43,
+          "rank": 8,
+          "share": 0.044383,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 185097659943.56,
+          "rank": 9,
+          "share": 0.042902,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 166626293060.36,
+          "rank": 10,
+          "share": 0.03862,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 166510641480.37,
+          "rank": 11,
+          "share": 0.038594,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 116827707803.77,
+          "rank": 12,
+          "share": 0.027078,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 100617998681.06,
+          "rank": 13,
+          "share": 0.023321,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 83255320740.19,
+          "rank": 14,
+          "share": 0.019297,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 5110079000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 958151000000.0,
+          "rank": 1,
+          "share": 0.187502,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 922835000000.0,
+          "rank": 2,
+          "share": 0.180591,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 577921000000.0,
+          "rank": 3,
+          "share": 0.113094,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 501264000000.0,
+          "rank": 4,
+          "share": 0.098093,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 346567000000.0,
+          "rank": 5,
+          "share": 0.06782,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 304489000000.0,
+          "rank": 6,
+          "share": 0.059586,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 294214000000.0,
+          "rank": 7,
+          "share": 0.057575,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 230000000000.0,
+          "rank": 8,
+          "share": 0.045009,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 220000000000.0,
+          "rank": 9,
+          "share": 0.043052,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 200000000000.0,
+          "rank": 10,
+          "share": 0.039138,
+          "rankDelta": 1
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 195000000000.0,
+          "rank": 11,
+          "share": 0.03816,
+          "rankDelta": -1
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 139638000000.0,
+          "rank": 12,
+          "share": 0.027326,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 120000000000.0,
+          "rank": 13,
+          "share": 0.023483,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 100000000000.0,
+          "rank": 14,
+          "share": 0.019569,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "total": 5997199817601,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1150553000000.0,
+          "rank": 1,
+          "share": 0.191848,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1071699000000.0,
+          "rank": 2,
+          "share": 0.1787,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 679988000000.0,
+          "rank": 3,
+          "share": 0.113384,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 614552000000.0,
+          "rank": 4,
+          "share": 0.102473,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 408022000000.0,
+          "rank": 5,
+          "share": 0.068035,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 358040000000.0,
+          "rank": 6,
+          "share": 0.059701,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 355165000000.0,
+          "rank": 7,
+          "share": 0.059222,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 259591370686.87,
+          "rank": 8,
+          "share": 0.043285,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 248151429400.2,
+          "rank": 9,
+          "share": 0.041378,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 224949222628.42,
+          "rank": 10,
+          "share": 0.037509,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 213784574883.98,
+          "rank": 11,
+          "share": 0.035647,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 159972562191.09,
+          "rank": 12,
+          "share": 0.026675,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 136735431945.02,
+          "rank": 13,
+          "share": 0.0228,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 115996225865.4,
+          "rank": 14,
+          "share": 0.019342,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "total": 6751521886752,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1297147000000.0,
+          "rank": 1,
+          "share": 0.192127,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1201165000000.0,
+          "rank": 2,
+          "share": 0.17791,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 744637000000.0,
+          "rank": 3,
+          "share": 0.110292,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 720157000000.0,
+          "rank": 4,
+          "share": 0.106666,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 455867000000.0,
+          "rank": 5,
+          "share": 0.067521,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 401658000000.0,
+          "rank": 6,
+          "share": 0.059491,
+          "rankDelta": 1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 396982000000.0,
+          "rank": 7,
+          "share": 0.058799,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 292989911891.69,
+          "rank": 8,
+          "share": 0.043396,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 279905145060.73,
+          "rank": 9,
+          "share": 0.041458,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 253010763805.65,
+          "rank": 10,
+          "share": 0.037475,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 234378689529.87,
+          "rank": 11,
+          "share": 0.034715,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 183268312737.1,
+          "rank": 12,
+          "share": 0.027145,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 155804819576.59,
+          "rank": 13,
+          "share": 0.023077,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 134551244150.17,
+          "rank": 14,
+          "share": 0.019929,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "total": 7473214574447,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1457267000000.0,
+          "rank": 1,
+          "share": 0.194999,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1307722000000.0,
+          "rank": 2,
+          "share": 0.174988,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 801178000000.0,
+          "rank": 3,
+          "share": 0.107207,
+          "rankDelta": 1
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 791985000000.0,
+          "rank": 4,
+          "share": 0.105976,
+          "rankDelta": -1
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 503889000000.0,
+          "rank": 5,
+          "share": 0.067426,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 443586000000.0,
+          "rank": 6,
+          "share": 0.059357,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 436086000000.0,
+          "rank": 7,
+          "share": 0.058353,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 330685447066.91,
+          "rank": 8,
+          "share": 0.044249,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 315722099287.69,
+          "rank": 9,
+          "share": 0.042247,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 284572873173.52,
+          "rank": 10,
+          "share": 0.038079,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 256956658989.79,
+          "rank": 11,
+          "share": 0.034384,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 209956469993.79,
+          "rank": 12,
+          "share": 0.028095,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 177533660866.01,
+          "rank": 13,
+          "share": 0.023756,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 156074365069.14,
+          "rank": 14,
+          "share": 0.020885,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "total": 8191093140245,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1600198000000.0,
+          "rank": 1,
+          "share": 0.195358,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1376089000000.0,
+          "rank": 2,
+          "share": 0.167998,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 882075000000.0,
+          "rank": 3,
+          "share": 0.107687,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 835898000000.0,
+          "rank": 4,
+          "share": 0.10205,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 565269000000.0,
+          "rank": 5,
+          "share": 0.06901,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 490187000000.0,
+          "rank": 6,
+          "share": 0.059844,
+          "rankDelta": 1
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 486378000000.0,
+          "rank": 7,
+          "share": 0.059379,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 373230819436.09,
+          "rank": 8,
+          "share": 0.045565,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 356122228324.87,
+          "rank": 9,
+          "share": 0.043477,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 320072233007.59,
+          "rank": 10,
+          "share": 0.039076,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 281709590285.84,
+          "rank": 11,
+          "share": 0.034392,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 240531047805.79,
+          "rank": 12,
+          "share": 0.029365,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 202292848360.78,
+          "rank": 13,
+          "share": 0.024697,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 181040373023.58,
+          "rank": 14,
+          "share": 0.022102,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "total": 8922855000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1750299000000.0,
+          "rank": 1,
+          "share": 0.196159,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1450407000000.0,
+          "rank": 2,
+          "share": 0.16255,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 972077000000.0,
+          "rank": 3,
+          "share": 0.108942,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 868137000000.0,
+          "rank": 4,
+          "share": 0.097294,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 614840000000.0,
+          "rank": 5,
+          "share": 0.068906,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 531928000000.0,
+          "rank": 6,
+          "share": 0.059614,
+          "rankDelta": 1
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 527315000000.0,
+          "rank": 7,
+          "share": 0.059097,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 421250000000.0,
+          "rank": 8,
+          "share": 0.04721,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 401692000000.0,
+          "rank": 9,
+          "share": 0.045018,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 360000000000.0,
+          "rank": 10,
+          "share": 0.040346,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 308847000000.0,
+          "rank": 11,
+          "share": 0.034613,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 275558000000.0,
+          "rank": 12,
+          "share": 0.030882,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 230505000000.0,
+          "rank": 13,
+          "share": 0.025833,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 210000000000.0,
+          "rank": 14,
+          "share": 0.023535,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "total": 9688764803480,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 1949260000000.0,
+          "rank": 1,
+          "share": 0.201188,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1547509000000.0,
+          "rank": 2,
+          "share": 0.159722,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1050302000000.0,
+          "rank": 3,
+          "share": 0.108404,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 934016000000.0,
+          "rank": 4,
+          "share": 0.096402,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 676820000000.0,
+          "rank": 5,
+          "share": 0.069856,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 580852000000.0,
+          "rank": 6,
+          "share": 0.059951,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 577386000000.0,
+          "rank": 7,
+          "share": 0.059593,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 451424007555.87,
+          "rank": 8,
+          "share": 0.046593,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 430964768256.03,
+          "rank": 9,
+          "share": 0.044481,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 389140294817.33,
+          "rank": 10,
+          "share": 0.040164,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 327170511465.15,
+          "rank": 11,
+          "share": 0.033768,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 297256650820.21,
+          "rank": 12,
+          "share": 0.030681,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 247322230932.89,
+          "rank": 13,
+          "share": 0.025527,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 229341339632.53,
+          "rank": 14,
+          "share": 0.023671,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "total": 10829520026877,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2249006000000.0,
+          "rank": 1,
+          "share": 0.207674,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1731951000000.0,
+          "rank": 2,
+          "share": 0.159929,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1171510000000.0,
+          "rank": 3,
+          "share": 0.108177,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 1031307000000.0,
+          "rank": 4,
+          "share": 0.095231,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 773464000000.0,
+          "rank": 5,
+          "share": 0.071422,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 661842000000.0,
+          "rank": 6,
+          "share": 0.061115,
+          "rankDelta": 1
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 660595000000.0,
+          "rank": 7,
+          "share": 0.060999,
+          "rankDelta": -1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 483759369965.1,
+          "rank": 8,
+          "share": 0.04467,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 462370750420.65,
+          "rank": 9,
+          "share": 0.042695,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 420639358473.65,
+          "rank": 10,
+          "share": 0.038842,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 346581134258.61,
+          "rank": 11,
+          "share": 0.032003,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 320663948993.86,
+          "rank": 12,
+          "share": 0.02961,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 265366416839.64,
+          "rank": 13,
+          "share": 0.024504,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 250464047925.93,
+          "rank": 14,
+          "share": 0.023128,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "total": 11671578500415,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2422198000000.0,
+          "rank": 1,
+          "share": 0.20753,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1859747000000.0,
+          "rank": 2,
+          "share": 0.15934,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1282040000000.0,
+          "rank": 3,
+          "share": 0.109843,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 1143862000000.0,
+          "rank": 4,
+          "share": 0.098004,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 842700000000.0,
+          "rank": 5,
+          "share": 0.072201,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 705027000000.0,
+          "rank": 6,
+          "share": 0.060405,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 675523000000.0,
+          "rank": 7,
+          "share": 0.057878,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 518410904409.13,
+          "rank": 8,
+          "share": 0.044417,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 496065401609.7,
+          "rank": 9,
+          "share": 0.042502,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 454688122133.91,
+          "rank": 10,
+          "share": 0.038957,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 367143365354.25,
+          "rank": 11,
+          "share": 0.031456,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 345914440940.55,
+          "rank": 12,
+          "share": 0.029637,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 284727074152.18,
+          "rank": 13,
+          "share": 0.024395,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 273532191814.85,
+          "rank": 14,
+          "share": 0.023436,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "total": 12543653990470,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2692709000000.0,
+          "rank": 1,
+          "share": 0.214667,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 1923580000000.0,
+          "rank": 2,
+          "share": 0.153351,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1403015000000.0,
+          "rank": 3,
+          "share": 0.111851,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 1185233000000.0,
+          "rank": 4,
+          "share": 0.094489,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 938339000000.0,
+          "rank": 5,
+          "share": 0.074806,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 740086000000.0,
+          "rank": 6,
+          "share": 0.059001,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 715135000000.0,
+          "rank": 7,
+          "share": 0.057012,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 555544517576.34,
+          "rank": 8,
+          "share": 0.044289,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 532215505523.03,
+          "rank": 9,
+          "share": 0.042429,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 491492971936.47,
+          "rank": 10,
+          "share": 0.039183,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 388925528251.81,
+          "rank": 11,
+          "share": 0.031006,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 373153267857.71,
+          "rank": 12,
+          "share": 0.029748,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 305500250260.57,
+          "rank": 13,
+          "share": 0.024355,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 298724949064.01,
+          "rank": 14,
+          "share": 0.023815,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "total": 13185234000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 2767024000000.0,
+          "rank": 1,
+          "share": 0.209858,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 2017050000000.0,
+          "rank": 2,
+          "share": 0.152978,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1481795000000.0,
+          "rank": 3,
+          "share": 0.112383,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 1237048000000.0,
+          "rank": 4,
+          "share": 0.093821,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 1003631000000.0,
+          "rank": 5,
+          "share": 0.076118,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 780530000000.0,
+          "rank": 6,
+          "share": 0.059197,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 731977000000.0,
+          "rank": 7,
+          "share": 0.055515,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 595338000000.0,
+          "rank": 8,
+          "share": 0.045152,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 571000000000.0,
+          "rank": 9,
+          "share": 0.043306,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 531277000000.0,
+          "rank": 10,
+          "share": 0.040293,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 412000000000.0,
+          "rank": 11,
+          "share": 0.031247,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 402537000000.0,
+          "rank": 12,
+          "share": 0.030529,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 327789000000.0,
+          "rank": 13,
+          "share": 0.02486,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 326238000000.0,
+          "rank": 14,
+          "share": 0.024743,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "total": 14608866351240,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3066485000000.0,
+          "rank": 1,
+          "share": 0.209906,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 2271834000000.0,
+          "rank": 2,
+          "share": 0.155511,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1635532000000.0,
+          "rank": 3,
+          "share": 0.111955,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 1400324000000.0,
+          "rank": 4,
+          "share": 0.095854,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 1102694000000.0,
+          "rank": 5,
+          "share": 0.075481,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 880758000000.0,
+          "rank": 6,
+          "share": 0.060289,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 811744000000.0,
+          "rank": 7,
+          "share": 0.055565,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 640219155674.08,
+          "rank": 8,
+          "share": 0.043824,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 623192612095.5,
+          "rank": 9,
+          "share": 0.042659,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 574894385756.4,
+          "rank": 10,
+          "share": 0.039352,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 447066398236.33,
+          "rank": 11,
+          "share": 0.030602,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 433140953414.36,
+          "rank": 12,
+          "share": 0.029649,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 360588240725.77,
+          "rank": 13,
+          "share": 0.024683,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 360393605337.72,
+          "rank": 14,
+          "share": 0.02467,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "total": 15485939070645,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3238768000000.0,
+          "rank": 1,
+          "share": 0.209142,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 2395834000000.0,
+          "rank": 2,
+          "share": 0.15471,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1690785000000.0,
+          "rank": 3,
+          "share": 0.109182,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 1485082000000.0,
+          "rank": 4,
+          "share": 0.095899,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 1137960000000.0,
+          "rank": 5,
+          "share": 0.073483,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 955010000000.0,
+          "rank": 6,
+          "share": 0.061669,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 845784000000.0,
+          "rank": 7,
+          "share": 0.054616,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 688483797929.96,
+          "rank": 8,
+          "share": 0.044459,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 680155922540.12,
+          "rank": 9,
+          "share": 0.043921,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 622092721450.82,
+          "rank": 10,
+          "share": 0.040171,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 485117389398.06,
+          "rank": 11,
+          "share": 0.031326,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 466071654344.07,
+          "rank": 12,
+          "share": 0.030096,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 398125144122.76,
+          "rank": 13,
+          "share": 0.025709,
+          "rankDelta": 1
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 396669440858.93,
+          "rank": 14,
+          "share": 0.025615,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "total": 16356703000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3460640000000.0,
+          "rank": 1,
+          "share": 0.211573,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 2465337000000.0,
+          "rank": 2,
+          "share": 0.150723,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1742140000000.0,
+          "rank": 3,
+          "share": 0.106509,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 1545619000000.0,
+          "rank": 4,
+          "share": 0.094495,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 1181327000000.0,
+          "rank": 5,
+          "share": 0.072223,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 1011636000000.0,
+          "rank": 6,
+          "share": 0.061848,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 890044000000.0,
+          "rank": 7,
+          "share": 0.054415,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 742326000000.0,
+          "rank": 8,
+          "share": 0.045384,
+          "rankDelta": 1
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 740387000000.0,
+          "rank": 9,
+          "share": 0.045265,
+          "rankDelta": -1
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 673166000000.0,
+          "rank": 10,
+          "share": 0.041155,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 526407000000.0,
+          "rank": 11,
+          "share": 0.032183,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 501506000000.0,
+          "rank": 12,
+          "share": 0.030661,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 439807000000.0,
+          "rank": 13,
+          "share": 0.026888,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 436361000000.0,
+          "rank": 14,
+          "share": 0.026678,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "total": 17409333000000,
+      "items": [
+        {
+          "code": "SZ",
+          "iso2": "CN",
+          "name": "深圳",
+          "nameEn": "Shenzhen",
+          "region": "广东",
+          "value": 3680187000000.0,
+          "rank": 1,
+          "share": 0.211392,
+          "rankDelta": 0
+        },
+        {
+          "code": "SU",
+          "iso2": "CN",
+          "name": "苏州",
+          "nameEn": "Suzhou",
+          "region": "江苏",
+          "value": 2672698000000.0,
+          "rank": 2,
+          "share": 0.153521,
+          "rankDelta": 0
+        },
+        {
+          "code": "NJ",
+          "iso2": "CN",
+          "name": "南京",
+          "nameEn": "Nanjing",
+          "region": "江苏",
+          "value": 1850081000000.0,
+          "rank": 3,
+          "share": 0.106269,
+          "rankDelta": 0
+        },
+        {
+          "code": "WX",
+          "iso2": "CN",
+          "name": "无锡",
+          "nameEn": "Wuxi",
+          "region": "江苏",
+          "value": 1626329000000.0,
+          "rank": 4,
+          "share": 0.093417,
+          "rankDelta": 0
+        },
+        {
+          "code": "NT",
+          "iso2": "CN",
+          "name": "南通",
+          "nameEn": "Nantong",
+          "region": "江苏",
+          "value": 1242189000000.0,
+          "rank": 5,
+          "share": 0.071352,
+          "rankDelta": 0
+        },
+        {
+          "code": "CZ",
+          "iso2": "CN",
+          "name": "常州",
+          "nameEn": "Changzhou",
+          "region": "江苏",
+          "value": 1081359000000.0,
+          "rank": 6,
+          "share": 0.062114,
+          "rankDelta": 0
+        },
+        {
+          "code": "XZ",
+          "iso2": "CN",
+          "name": "徐州",
+          "nameEn": "Xuzhou",
+          "region": "江苏",
+          "value": 953712000000.0,
+          "rank": 7,
+          "share": 0.054782,
+          "rankDelta": 0
+        },
+        {
+          "code": "YZ",
+          "iso2": "CN",
+          "name": "扬州",
+          "nameEn": "Yangzhou",
+          "region": "江苏",
+          "value": 780964000000.0,
+          "rank": 8,
+          "share": 0.044859,
+          "rankDelta": 0
+        },
+        {
+          "code": "YC",
+          "iso2": "CN",
+          "name": "盐城",
+          "nameEn": "Yancheng",
+          "region": "江苏",
+          "value": 777918000000.0,
+          "rank": 9,
+          "share": 0.044684,
+          "rankDelta": 0
+        },
+        {
+          "code": "TZ",
+          "iso2": "CN",
+          "name": "泰州",
+          "nameEn": "Taizhou",
+          "region": "江苏",
+          "value": 702095000000.0,
+          "rank": 10,
+          "share": 0.040329,
+          "rankDelta": 0
+        },
+        {
+          "code": "ZJ",
+          "iso2": "CN",
+          "name": "镇江",
+          "nameEn": "Zhenjiang",
+          "region": "江苏",
+          "value": 554001000000.0,
+          "rank": 11,
+          "share": 0.031822,
+          "rankDelta": 0
+        },
+        {
+          "code": "HA",
+          "iso2": "CN",
+          "name": "淮安",
+          "nameEn": "Huai'an",
+          "region": "江苏",
+          "value": 541302000000.0,
+          "rank": 12,
+          "share": 0.031093,
+          "rankDelta": 0
+        },
+        {
+          "code": "SQ",
+          "iso2": "CN",
+          "name": "宿迁",
+          "nameEn": "Suqian",
+          "region": "江苏",
+          "value": 480185000000.0,
+          "rank": 13,
+          "share": 0.027582,
+          "rankDelta": 0
+        },
+        {
+          "code": "LYG",
+          "iso2": "CN",
+          "name": "连云港",
+          "nameEn": "Lianyungang",
+          "region": "江苏",
+          "value": 466313000000.0,
+          "rank": 14,
+          "share": 0.026785,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "sz-overtake-nj",
+      "year": 1991,
+      "entityCode": "SZ",
+      "kind": "milestone",
+      "title": "深圳超越南京",
+      "titleEn": "Shenzhen overtakes Nanjing",
+      "description": "深圳GDP首次超过南京，正式超越江苏省会",
+      "descriptionEn": "Shenzhen's GDP surpasses Nanjing, the capital of Jiangsu",
+      "entityName": "深圳",
+      "rank": 1
+    },
+    {
+      "id": "sz-overtake-su",
+      "year": 1991,
+      "entityCode": "SZ",
+      "kind": "milestone",
+      "title": "深圳超越苏州",
+      "titleEn": "Shenzhen overtakes Suzhou",
+      "description": "深圳GDP超过苏州，至此超越所有江苏城市",
+      "descriptionEn": "Shenzhen surpasses all Jiangsu cities in GDP",
+      "entityName": "深圳",
+      "rank": 1
+    },
+    {
+      "id": "sz-overtake-wx",
+      "year": 1990,
+      "entityCode": "SZ",
+      "kind": "milestone",
+      "title": "深圳超越无锡",
+      "titleEn": "Shenzhen overtakes Wuxi",
+      "description": "深圳GDP在1990年超过无锡",
+      "descriptionEn": "Shenzhen overtakes Wuxi in 1990",
+      "entityName": "深圳",
+      "rank": 1
+    },
+    {
+      "id": "sz-break-trillion",
+      "year": 2010,
+      "entityCode": "SZ",
+      "kind": "milestone",
+      "title": "深圳GDP突破万亿",
+      "titleEn": "Shenzhen GDP exceeds 1 trillion",
+      "description": "深圳成为全国第四个GDP突破万亿的城市",
+      "descriptionEn": "Shenzhen becomes China's 4th city to exceed 1 trillion GDP",
+      "entityName": "深圳",
+      "rank": 1
+    },
+    {
+      "id": "su-break-trillion",
+      "year": 2011,
+      "entityCode": "SU",
+      "kind": "milestone",
+      "title": "苏州GDP突破万亿",
+      "titleEn": "Suzhou GDP exceeds 1 trillion",
+      "description": "苏州成为全国第六个万亿城市",
+      "descriptionEn": "Suzhou becomes China's 6th trillion-yuan city",
+      "entityName": "苏州",
+      "rank": 2
+    },
+    {
+      "id": "nj-break-trillion",
+      "year": 2016,
+      "entityCode": "NJ",
+      "kind": "milestone",
+      "title": "南京GDP突破万亿",
+      "titleEn": "Nanjing GDP exceeds 1 trillion",
+      "description": "南京GDP突破万亿元大关",
+      "descriptionEn": "Nanjing joins the trillion-yuan club",
+      "entityName": "南京",
+      "rank": 3
+    },
+    {
+      "id": "wx-break-trillion",
+      "year": 2017,
+      "entityCode": "WX",
+      "kind": "milestone",
+      "title": "无锡GDP突破万亿",
+      "titleEn": "Wuxi GDP exceeds 1 trillion",
+      "description": "无锡GDP突破万亿元",
+      "descriptionEn": "Wuxi joins trillion-yuan club",
+      "entityName": "无锡",
+      "rank": 4
+    },
+    {
+      "id": "nt-break-trillion",
+      "year": 2020,
+      "entityCode": "NT",
+      "kind": "milestone",
+      "title": "南通GDP突破万亿",
+      "titleEn": "Nantong GDP exceeds 1 trillion",
+      "description": "南通成为江苏第四个万亿城市",
+      "descriptionEn": "Nantong becomes Jiangsu's 4th trillion-yuan city",
+      "entityName": "南通",
+      "rank": 5
+    },
+    {
+      "id": "cz-break-trillion",
+      "year": 2023,
+      "entityCode": "CZ",
+      "kind": "milestone",
+      "title": "常州GDP突破万亿",
+      "titleEn": "Changzhou GDP exceeds 1 trillion",
+      "description": "常州成为江苏第五座万亿之城",
+      "descriptionEn": "Changzhou becomes Jiangsu's 5th trillion-yuan city",
+      "entityName": "常州",
+      "rank": 6
+    },
+    {
+      "id": "sz-3trillion",
+      "year": 2023,
+      "entityCode": "SZ",
+      "kind": "milestone",
+      "title": "深圳GDP超3.4万亿",
+      "titleEn": "Shenzhen GDP exceeds 3.4 trillion",
+      "description": "深圳GDP稳居全国第三，仅次于上海北京",
+      "descriptionEn": "Shenzhen ranks 3rd nationally, behind only Shanghai and Beijing",
+      "entityName": "深圳",
+      "rank": 1
+    },
+    {
+      "id": "sz-overtake-gz-in-guangdong",
+      "year": 2024,
+      "entityCode": "SZ",
+      "kind": "milestone",
+      "title": "深圳GDP达3.68万亿",
+      "titleEn": "Shenzhen GDP reaches 3.68 trillion",
+      "description": "2024年深圳GDP 36,802亿元，稳居广东第一、全国第三",
+      "descriptionEn": "2024 Shenzhen GDP reaches 3.68 trillion",
+      "entityName": "深圳",
+      "rank": 1
+    }
+  ]
+}

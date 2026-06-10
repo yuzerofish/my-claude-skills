@@ -1,0 +1,1077 @@
+{
+  "slug": "shenzhen-industry-race",
+  "title": "深圳各行业 GDP 排位赛",
+  "titleEn": "Shenzhen Industries GDP Race",
+  "summary": "从2000年到2024年，看深圳六大行业（工业、金融、房地产、建筑、批发零售、交通运输）增加值排位如何变迁。工业始终稳居第一，金融业从第五攀升至第二，IT服务业更在2023年异军突起。",
+  "summaryEn": "From 2000 to 2024, watch the GDP ranking battle among Shenzhen's six major industries. Industry stayed #1, Finance climbed from #5 to #2, and IT services surged in 2023.",
+  "showFlags": false,
+  "sourceLabel": "深圳市统计局 · 历年统计公报 · 2000-2024",
+  "sourceLabelEn": "Shenzhen Bureau of Statistics · Annual Reports · 2000-2024",
+  "sourceUrl": "https://tjj.sz.gov.cn/",
+  "sourcePages": [
+    {
+      "year": 2024,
+      "title": "2024年深圳经济运行情况",
+      "url": "https://tjj.sz.gov.cn/gkmlpt/content/11/11978/post_11978867.html"
+    },
+    {
+      "year": 2023,
+      "title": "深圳市2023年统计公报",
+      "url": "https://tjj.sz.gov.cn/gkmlpt/content/11/11264/mpost_11264245.html"
+    }
+  ],
+  "sourceNote": "数据来源于深圳市统计局历年统计公报及各行业增加值表。部分年份个别行业数据缺失。工业为全部工业增加值口径。",
+  "sourceNoteEn": "Data from Shenzhen Bureau of Statistics annual reports. Industry refers to total industrial value added.",
+  "unit": "亿元",
+  "unitShort": "亿元",
+  "valueKind": "currency-cny",
+  "startYear": 2000,
+  "endYear": 2024,
+  "entities": [
+    {
+      "code": "IND",
+      "iso2": "CN",
+      "name": "工业",
+      "nameEn": "Industry",
+      "region": "深圳"
+    },
+    {
+      "code": "FIN",
+      "iso2": "CN",
+      "name": "金融业",
+      "nameEn": "Finance",
+      "region": "深圳"
+    },
+    {
+      "code": "RES",
+      "iso2": "CN",
+      "name": "房地产业",
+      "nameEn": "Real Estate",
+      "region": "深圳"
+    },
+    {
+      "code": "CON",
+      "iso2": "CN",
+      "name": "建筑业",
+      "nameEn": "Construction",
+      "region": "深圳"
+    },
+    {
+      "code": "WRT",
+      "iso2": "CN",
+      "name": "批发和零售业",
+      "nameEn": "Wholesale & Retail",
+      "region": "深圳"
+    },
+    {
+      "code": "TRN",
+      "iso2": "CN",
+      "name": "交通运输·仓储·邮政",
+      "nameEn": "Transport & Logistics",
+      "region": "深圳"
+    }
+  ],
+  "frames": [
+    {
+      "year": 2000,
+      "total": 1665.24,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 727.97,
+          "rank": 1,
+          "share": 0.437156,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 212.97,
+          "rank": 2,
+          "share": 0.127891,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 161.72,
+          "rank": 3,
+          "share": 0.097115,
+          "rankDelta": 0
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 146.17,
+          "rank": 4,
+          "share": 0.087777,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 131.0,
+          "rank": 5,
+          "share": 0.078667,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "total": 4926.9,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 2432.16,
+          "rank": 1,
+          "share": 0.493649,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 587.93,
+          "rank": 2,
+          "share": 0.119331,
+          "rankDelta": 1
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 464.9,
+          "rank": 3,
+          "share": 0.09436,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 359.49,
+          "rank": 4,
+          "share": 0.072965,
+          "rankDelta": 1
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 307.3,
+          "rank": 5,
+          "share": 0.062372,
+          "rankDelta": -3
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "total": 9510.91,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 4233.22,
+          "rank": 1,
+          "share": 0.445091,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 1279.27,
+          "rank": 2,
+          "share": 0.134506,
+          "rankDelta": 3
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 1027.18,
+          "rank": 3,
+          "share": 0.108,
+          "rankDelta": -1
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 759.64,
+          "rank": 4,
+          "share": 0.07987,
+          "rankDelta": -1
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 389.31,
+          "rank": 5,
+          "share": 0.040933,
+          "rankDelta": -1
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 290.14,
+          "rank": 6,
+          "share": 0.030506,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "total": 17502.99,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 6785.01,
+          "rank": 1,
+          "share": 0.387649,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 2542.82,
+          "rank": 2,
+          "share": 0.145279,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2006.9,
+          "rank": 3,
+          "share": 0.11466,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 1627.77,
+          "rank": 4,
+          "share": 0.093,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 526.51,
+          "rank": 5,
+          "share": 0.030081,
+          "rankDelta": 0
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 479.72,
+          "rank": 6,
+          "share": 0.027408,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "total": 19492.6,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 7190.86,
+          "rank": 1,
+          "share": 0.368902,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 2876.89,
+          "rank": 2,
+          "share": 0.147589,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2103.05,
+          "rank": 3,
+          "share": 0.10789,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 1866.18,
+          "rank": 4,
+          "share": 0.095738,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 594.81,
+          "rank": 5,
+          "share": 0.030515,
+          "rankDelta": 0
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 525.32,
+          "rank": 6,
+          "share": 0.02695,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "total": 22438.39,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 8688.26,
+          "rank": 1,
+          "share": 0.387205,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 3059.98,
+          "rank": 2,
+          "share": 0.136373,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2324.35,
+          "rank": 3,
+          "share": 0.103588,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 1882.1,
+          "rank": 4,
+          "share": 0.083879,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 722.32,
+          "rank": 5,
+          "share": 0.032191,
+          "rankDelta": 0
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 596.5,
+          "rank": 6,
+          "share": 0.026584,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "total": 24221.98,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 9254.0,
+          "rank": 1,
+          "share": 0.38205,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 3067.21,
+          "rank": 2,
+          "share": 0.126629,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2508.7,
+          "rank": 3,
+          "share": 0.103571,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 2080.42,
+          "rank": 4,
+          "share": 0.08589,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 733.26,
+          "rank": 5,
+          "share": 0.030273,
+          "rankDelta": 0
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 724.46,
+          "rank": 6,
+          "share": 0.029909,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "total": 26927.09,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 9587.94,
+          "rank": 1,
+          "share": 0.35607,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 3667.63,
+          "rank": 2,
+          "share": 0.136206,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2536.04,
+          "rank": 3,
+          "share": 0.094182,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 2284.48,
+          "rank": 4,
+          "share": 0.084839,
+          "rankDelta": 0
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 930.01,
+          "rank": 5,
+          "share": 0.034538,
+          "rankDelta": 1
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 765.5,
+          "rank": 6,
+          "share": 0.028429,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "total": 27670.24,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 9528.12,
+          "rank": 1,
+          "share": 0.344345,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 4189.63,
+          "rank": 2,
+          "share": 0.151413,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 2573.95,
+          "rank": 3,
+          "share": 0.093022,
+          "rankDelta": 1
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2311.71,
+          "rank": 4,
+          "share": 0.083545,
+          "rankDelta": -1
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 946.61,
+          "rank": 5,
+          "share": 0.03421,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 713.84,
+          "rank": 6,
+          "share": 0.025798,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "total": 30664.85,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 10356.03,
+          "rank": 1,
+          "share": 0.337717,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 4738.81,
+          "rank": 2,
+          "share": 0.154536,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2667.0,
+          "rank": 3,
+          "share": 0.086973,
+          "rankDelta": 1
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 2554.77,
+          "rank": 4,
+          "share": 0.083313,
+          "rankDelta": -1
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 849.71,
+          "rank": 5,
+          "share": 0.02771,
+          "rankDelta": 1
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "total": 32387.68,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 11357.09,
+          "rank": 1,
+          "share": 0.350661,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 5137.98,
+          "rank": 2,
+          "share": 0.15864,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2757.07,
+          "rank": 3,
+          "share": 0.085127,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 2593.4,
+          "rank": 4,
+          "share": 0.080074,
+          "rankDelta": 0
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 1079.38,
+          "rank": 5,
+          "share": 0.033327,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 833.37,
+          "rank": 6,
+          "share": 0.025731,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "total": 34606.4,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 11818.61,
+          "rank": 1,
+          "share": 0.341515,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 5253.48,
+          "rank": 2,
+          "share": 0.151807,
+          "rankDelta": 0
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2913.66,
+          "rank": 3,
+          "share": 0.084194,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 2814.44,
+          "rank": 4,
+          "share": 0.081327,
+          "rankDelta": 0
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 1334.53,
+          "rank": 5,
+          "share": 0.038563,
+          "rankDelta": 1
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 1246.0,
+          "rank": 6,
+          "share": 0.036005,
+          "rankDelta": -1
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "total": 36801.87,
+      "items": [
+        {
+          "code": "IND",
+          "iso2": "CN",
+          "name": "工业",
+          "nameEn": "Industry",
+          "region": "深圳",
+          "value": 12409.13,
+          "rank": 1,
+          "share": 0.337187,
+          "rankDelta": 0
+        },
+        {
+          "code": "FIN",
+          "iso2": "CN",
+          "name": "金融业",
+          "nameEn": "Finance",
+          "region": "深圳",
+          "value": 4710.48,
+          "rank": 2,
+          "share": 0.127996,
+          "rankDelta": 0
+        },
+        {
+          "code": "RES",
+          "iso2": "CN",
+          "name": "房地产业",
+          "nameEn": "Real Estate",
+          "region": "深圳",
+          "value": 3028.43,
+          "rank": 3,
+          "share": 0.08229,
+          "rankDelta": 1
+        },
+        {
+          "code": "WRT",
+          "iso2": "CN",
+          "name": "批发和零售业",
+          "nameEn": "Wholesale & Retail",
+          "region": "深圳",
+          "value": 2913.66,
+          "rank": 4,
+          "share": 0.079172,
+          "rankDelta": -1
+        },
+        {
+          "code": "CON",
+          "iso2": "CN",
+          "name": "建筑业",
+          "nameEn": "Construction",
+          "region": "深圳",
+          "value": 1556.53,
+          "rank": 5,
+          "share": 0.042295,
+          "rankDelta": 1
+        },
+        {
+          "code": "TRN",
+          "iso2": "CN",
+          "name": "交通运输·仓储·邮政",
+          "nameEn": "Transport & Logistics",
+          "region": "深圳",
+          "value": 1334.53,
+          "rank": 6,
+          "share": 0.036263,
+          "rankDelta": -1
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "e01",
+      "year": 2001,
+      "entityCode": null,
+      "kind": "milestone",
+      "title": "加入 WTO",
+      "titleEn": "WTO Accession",
+      "description": "中国正式加入世界贸易组织，深圳出口进入爆发期",
+      "descriptionEn": "China joined WTO, Shenzhen exports boomed",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e02",
+      "year": 2005,
+      "entityCode": "IND",
+      "kind": "milestone",
+      "title": "工业占比达峰值",
+      "titleEn": "Industry share peaked",
+      "description": "工业占深圳GDP比重达到历史最高点约50%",
+      "descriptionEn": "Industry reached ~50% of Shenzhen GDP, its highest share",
+      "entityName": "工业",
+      "rank": 1
+    },
+    {
+      "id": "e03",
+      "year": 2008,
+      "entityCode": null,
+      "kind": "crisis",
+      "title": "全球金融危机",
+      "titleEn": "Global Financial Crisis",
+      "description": "国际金融危机冲击深圳出口导向型经济",
+      "descriptionEn": "Global financial crisis hit Shenzhen's export economy",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e04",
+      "year": 2010,
+      "entityCode": "FIN",
+      "kind": "milestone",
+      "title": "金融业突破千亿",
+      "titleEn": "Finance passed 100B",
+      "description": "金融业增加值首次突破1000亿元",
+      "descriptionEn": "Finance sector value added surpassed 100 billion yuan",
+      "entityName": "金融业",
+      "rank": 2
+    },
+    {
+      "id": "e05",
+      "year": 2016,
+      "entityCode": "FIN",
+      "kind": "milestone",
+      "title": "金融业超过批发零售",
+      "titleEn": "Finance overtook Wholesale & Retail",
+      "description": "金融业增加值达到2877亿元，超过批发零售业成为第二大行业",
+      "descriptionEn": "Finance surpassed wholesale & retail to become Shenzhen's 2nd largest industry",
+      "entityName": "金融业",
+      "rank": 2
+    },
+    {
+      "id": "e06",
+      "year": 2021,
+      "entityCode": "IND",
+      "kind": "milestone",
+      "title": "工业突破万亿",
+      "titleEn": "Industry passed 1T",
+      "description": "工业增加值首次突破1万亿元",
+      "descriptionEn": "Industry value added surpassed 1 trillion yuan",
+      "entityName": "工业",
+      "rank": 1
+    },
+    {
+      "id": "e07",
+      "year": 2023,
+      "entityCode": null,
+      "kind": "milestone",
+      "title": "IT服务业异军突起",
+      "titleEn": "IT Services surged",
+      "description": "信息传输、软件和信息技术服务业增加值达4169亿元，跃居第二",
+      "descriptionEn": "IT & software services reached 416.9B, becoming 2nd largest sector",
+      "entityName": null,
+      "rank": null
+    },
+    {
+      "id": "e08",
+      "year": 2024,
+      "entityCode": "IND",
+      "kind": "milestone",
+      "title": "工业12,409亿稳居第一",
+      "titleEn": "Industry 1.24T ranked #1",
+      "description": "工业增加值12409亿元，继续稳居深圳各行业之首",
+      "descriptionEn": "Industry maintained its #1 rank at 1.24 trillion yuan",
+      "entityName": "工业",
+      "rank": 1
+    }
+  ]
+}

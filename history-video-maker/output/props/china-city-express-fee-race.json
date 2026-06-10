@@ -1,0 +1,1892 @@
+{
+  "slug": "china-city-express-fee-race",
+  "data": {
+    "slug": "china-city-express-fee-race",
+    "title": "中国城市快递费排名变化",
+    "titleEn": "China City Express Fee Race",
+    "summary": "从2007年所有城市站同一起跑线，到产粮区和偏远城市差距拉到10倍，义乌跌破1元，再到2025年反内卷修复。",
+    "summaryEn": "From all cities starting together in 2007 to a 10x gap between production and remote cities, Yiwu below 1 yuan, then the 2025 recovery.",
+    "sourceLabel": "国家邮政局邮政行业运行情况 + 公开媒体报道",
+    "sourceLabelEn": "State Post Bureau statistics + public media reports",
+    "sourceUrl": "https://www.spb.gov.cn/",
+    "sourceNote": "数据为城市级近似估算值，基于国家邮政局各省快递单票收入和媒体报道的价格锚点。",
+    "sourceNoteEn": "City-level approximations based on SPB data and media reports.",
+    "sourcePages": [
+      {
+        "year": 2025,
+        "title": "北京广东浙江快递价格差2.5倍",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDY2NzkzNA==&mid=2247484405"
+      },
+      {
+        "year": 2025,
+        "title": "多地快递集体涨价",
+        "url": "http://www.cnautonews.com/shangyongcar/2026/04/09/detail_20260409388544.html"
+      },
+      {
+        "year": 2026,
+        "title": "5家快递企业联合调价",
+        "url": "http://finance.people.com.cn/BIG5/n1/2026/0326/c1004-40689361.html"
+      }
+    ],
+    "unit": "元/票",
+    "unitShort": "元",
+    "valueKind": "currency-cny",
+    "axisRetreatThreshold": 0.25,
+    "startYear": 2007,
+    "endYear": 2026,
+    "entities": [
+      {
+        "code": "LS",
+        "iso2": "CN",
+        "name": "拉萨",
+        "nameEn": "Lhasa",
+        "region": "西部"
+      },
+      {
+        "code": "WL",
+        "iso2": "CN",
+        "name": "乌鲁木齐",
+        "nameEn": "Urumqi",
+        "region": "西北"
+      },
+      {
+        "code": "BJ",
+        "iso2": "CN",
+        "name": "北京",
+        "nameEn": "Beijing",
+        "region": "华北"
+      },
+      {
+        "code": "SH",
+        "iso2": "CN",
+        "name": "上海",
+        "nameEn": "Shanghai",
+        "region": "华东"
+      },
+      {
+        "code": "HZ",
+        "iso2": "CN",
+        "name": "杭州",
+        "nameEn": "Hangzhou",
+        "region": "华东"
+      },
+      {
+        "code": "SZ",
+        "iso2": "CN",
+        "name": "深圳",
+        "nameEn": "Shenzhen",
+        "region": "华南"
+      },
+      {
+        "code": "GZ",
+        "iso2": "CN",
+        "name": "广州",
+        "nameEn": "Guangzhou",
+        "region": "华南"
+      },
+      {
+        "code": "YW",
+        "iso2": "CN",
+        "name": "义乌",
+        "nameEn": "Yiwu",
+        "region": "华东"
+      }
+    ],
+    "frames": [
+      {
+        "year": 2007,
+        "total": 227,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 38,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 35,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 30,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 28,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 26,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 25,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 23,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 22,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "total": 200,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 36,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 33,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 26,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 24,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 22,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 21,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 20,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 18,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2009,
+        "total": 171,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 34,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 30,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 22,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 20,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 18,
+            "rank": 5,
+            "rankDelta": 1
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 17,
+            "rank": 6,
+            "rankDelta": -1
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 16,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 14,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "total": 155,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 32,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 28,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 20,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 18,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 16,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 15,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 14,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 12,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2011,
+        "total": 139,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 30,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 27,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 18,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 16,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 14,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 13,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 12,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 9,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "total": 130,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 29,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 26,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 17,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 15,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 13,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 12,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 11,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 7,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2013,
+        "total": 123,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 29,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 26,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 16,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 14,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 12,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 11,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 10,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 5,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "total": 115,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 28,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 25,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 15,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 13,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 11,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 10,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 9,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 4,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "total": 111,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 28,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 25,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 15,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 13,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 10,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 9,
+            "rank": 6,
+            "rankDelta": 1
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 8,
+            "rank": 7,
+            "rankDelta": -1
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 3,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "total": 101,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 26,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 23,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 14,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 12,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 9,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 8,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 6.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 2.5,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "total": 94.5,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 26,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 22,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 13,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 11,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 8,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 7,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 5.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 2,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "total": 89.8,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 24,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 21,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 13,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 11,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 7.5,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 6.5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 1.8,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "total": 84.5,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 24,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 20,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 12,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 10.5,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 6.5,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 5.5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 4.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 1.5,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "total": 83.2,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 24,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 20,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 12,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 10,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 6,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 5.5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 4.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 1.2,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "total": 80.8,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 23,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 19,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 12,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 10,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 6,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 5.5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 4.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 0.8,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "total": 77.9,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 22,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 18,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 11.5,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 9.5,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 6,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 5.5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 4.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 0.9,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "total": 77,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 22,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 18,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 11.5,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 9.5,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 5.5,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 4.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 1,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "total": 77,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 22,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 18,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 11.5,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 9.5,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 5.5,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 4.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 1,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "total": 73.49,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 20,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 17,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 11.29,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 9,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 5.5,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 4.5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 1.2,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "total": 76,
+        "items": [
+          {
+            "code": "LS",
+            "iso2": "CN",
+            "name": "拉萨",
+            "nameEn": "Lhasa",
+            "region": "西部",
+            "value": 20,
+            "rank": 1,
+            "rankDelta": 0
+          },
+          {
+            "code": "WL",
+            "iso2": "CN",
+            "name": "乌鲁木齐",
+            "nameEn": "Urumqi",
+            "region": "西北",
+            "value": 17,
+            "rank": 2,
+            "rankDelta": 0
+          },
+          {
+            "code": "BJ",
+            "iso2": "CN",
+            "name": "北京",
+            "nameEn": "Beijing",
+            "region": "华北",
+            "value": 11.5,
+            "rank": 3,
+            "rankDelta": 0
+          },
+          {
+            "code": "SH",
+            "iso2": "CN",
+            "name": "上海",
+            "nameEn": "Shanghai",
+            "region": "华东",
+            "value": 9.5,
+            "rank": 4,
+            "rankDelta": 0
+          },
+          {
+            "code": "SZ",
+            "iso2": "CN",
+            "name": "深圳",
+            "nameEn": "Shenzhen",
+            "region": "华南",
+            "value": 6,
+            "rank": 5,
+            "rankDelta": 0
+          },
+          {
+            "code": "GZ",
+            "iso2": "CN",
+            "name": "广州",
+            "nameEn": "Guangzhou",
+            "region": "华南",
+            "value": 5.5,
+            "rank": 6,
+            "rankDelta": 0
+          },
+          {
+            "code": "HZ",
+            "iso2": "CN",
+            "name": "杭州",
+            "nameEn": "Hangzhou",
+            "region": "华东",
+            "value": 5,
+            "rank": 7,
+            "rankDelta": 0
+          },
+          {
+            "code": "YW",
+            "iso2": "CN",
+            "name": "义乌",
+            "nameEn": "Yiwu",
+            "region": "华东",
+            "value": 1.5,
+            "rank": 8,
+            "rankDelta": 0
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "e01",
+        "year": 2007,
+        "entityCode": null,
+        "kind": "milestone",
+        "title": "第一阶段：奢侈品时代",
+        "titleEn": "Phase 1: Luxury Era",
+        "description": "所有城市接近，均价28元，几乎全不包邮",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "e02",
+        "year": 2009,
+        "entityCode": null,
+        "kind": "milestone",
+        "title": "第二阶段：电商起量，价格分化",
+        "titleEn": "Phase 2: E-com Scale, Divergence",
+        "description": "新邮政法+淘宝起量，产粮区降价，京沪仍在高位",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "e03",
+        "year": 2015,
+        "entityCode": null,
+        "kind": "milestone",
+        "title": "第三阶段：自动化革命，义乌价格洼地",
+        "titleEn": "Phase 3: Automation, Yiwu Sink",
+        "description": "菜鸟+电子面单，义乌进入2元时代，差距拉到8倍",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "e04",
+        "year": 2020,
+        "entityCode": null,
+        "kind": "milestone",
+        "title": "第四阶段：8毛发全国，极致低价",
+        "titleEn": "Phase 4: 0.8 Yuan, Ultra-Low",
+        "description": "极兔入场价格战，义乌跌破1元，行业恶性竞争",
+        "entityName": null,
+        "rank": null
+      },
+      {
+        "id": "e05",
+        "year": 2025,
+        "entityCode": null,
+        "kind": "milestone",
+        "title": "第五阶段：反内卷，重新定价",
+        "titleEn": "Phase 5: Anti-Involution, Recovery",
+        "description": "邮管局整治低于成本价揽收，低价区开始修复回升",
+        "entityName": null,
+        "rank": null
+      }
+    ]
+  },
+  "copy": {
+    "platformTitle": "中国城市快递费20年：拉萨38元的时候义乌只要22元，2021年跌破1元",
+    "coverKicker": "2007 → 2026 · 8城市快递费",
+    "coverHeadline": "中国8城快递费\n差距越拉越大",
+    "coverSubline": "拉萨38元、义乌22元站同一起跑线；到义乌跌破1元时拉萨还要23元",
+    "coverBadge": "20 年五阶段：起步→分化→自动化→白热化→修复",
+    "hook": "中国城市快递费",
+    "intro": "2007年8个城市都在22~38元。2021年义乌跌到0.8元时拉萨还要23元——差距从不到2倍拉到近30倍。2025年反内卷后低价区开始修复。",
+    "insight": "第一阶段(2007-2008)所有城市接近。第二阶段(2009-2014)电商起量，产粮区降价，京沪坚挺。第三阶段(2015-2019)自动化+电子面单，义乌进入2元时代。第四阶段(2020-2024)极兔入场，义乌跌破1元，拉萨仍在22元。第五阶段(2025起)反内卷启动，低价区价格修复。",
+    "cta": "去 shapeof.world 打开互动数据，拖动时间线继续探索。",
+    "siteLine": "「世界的形状 Shape of World」把动态排名、时间轴和事件节点，做成可以探索的真实世界历史。",
+    "sourceLine": "原始数据：国家邮政局邮政行业运行情况 + 公开媒体报道"
+  },
+  "durationSeconds": 55,
+  "musicId": "hd235-bold-forward",
+  "musicSrc": "/music/HD235大气宣传勇往直前.mp3",
+  "themeId": "russian-north"
+}
